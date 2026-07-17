@@ -1,0 +1,12 @@
+{
+  "school": "COLORADO ST.",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://1998.ramline.com/sports/football/1998/roster.html",
+  "sourceType": "contemporaneous Colorado State football numerical roster archive (RamLine)",
+  "players": [
+    { "jersey": 18, "name": "Corey McCoy", "pos": "WR" },
+    { "jersey": 67, "name": "Donnie Forbes", "pos": "OL" }
+  ]
+}

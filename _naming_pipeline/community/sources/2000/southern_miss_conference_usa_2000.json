@@ -1,0 +1,552 @@
+{
+ "school": "SOUTHERN MISS",
+ "season": 2000,
+ "source": "https://conferenceusa.com/news/2000/6/27/Southern_Miss_Football_Roster.aspx",
+ "players": [
+  {
+   "jersey": 20,
+   "name": "Leo Barnes",
+   "pos": "DB"
+  },
+  {
+   "jersey": 8,
+   "name": "Balazik, Brian",
+   "pos": "QB"
+  },
+  {
+   "jersey": 36,
+   "name": "Barker, Patrick",
+   "pos": "TE"
+  },
+  {
+   "jersey": 20,
+   "name": "Barnes, Leo",
+   "pos": "DB"
+  },
+  {
+   "jersey": 19,
+   "name": "Belchar, Phillip",
+   "pos": "DB"
+  },
+  {
+   "jersey": 79,
+   "name": "Bell, Brian F.",
+   "pos": "OL"
+  },
+  {
+   "jersey": 46,
+   "name": "Bell, Royal",
+   "pos": "LB"
+  },
+  {
+   "jersey": 70,
+   "name": "Blackmon, Shederick",
+   "pos": "OL"
+  },
+  {
+   "jersey": 3,
+   "name": "Blanchard, Aaron",
+   "pos": "WR"
+  },
+  {
+   "jersey": 40,
+   "name": "Blanks, Kevin",
+   "pos": "TE"
+  },
+  {
+   "jersey": 50,
+   "name": "Bonis, Mark",
+   "pos": "LB"
+  },
+  {
+   "jersey": 34,
+   "name": "Bourquard, Steve",
+   "pos": "WR"
+  },
+  {
+   "jersey": 73,
+   "name": "Bridges, Jeremy",
+   "pos": "OL"
+  },
+  {
+   "jersey": 47,
+   "name": "Brown, Marvin",
+   "pos": "BAN"
+  },
+  {
+   "jersey": 12,
+   "name": "Brutley, Daryon",
+   "pos": "DB"
+  },
+  {
+   "jersey": 66,
+   "name": "Chambers, Tre'",
+   "pos": "OL"
+  },
+  {
+   "jersey": 39,
+   "name": "Chapman, Anthony",
+   "pos": "LB"
+  },
+  {
+   "jersey": 58,
+   "name": "Croley, Scott",
+   "pos": "DS"
+  },
+  {
+   "jersey": 38,
+   "name": "Daniel, Matt",
+   "pos": "WR"
+  },
+  {
+   "jersey": 84,
+   "name": "Dantzler, Orlando",
+   "pos": "TE"
+  },
+  {
+   "jersey": 7,
+   "name": "Davis, Cable",
+   "pos": "QB"
+  },
+  {
+   "jersey": 42,
+   "name": "Delmarter, Derek",
+   "pos": "LB"
+  },
+  {
+   "jersey": 35,
+   "name": "Donnelly, Sean",
+   "pos": "DB"
+  },
+  {
+   "jersey": 92,
+   "name": "Dorsey, Travis",
+   "pos": "DL"
+  },
+  {
+   "jersey": 27,
+   "name": "Duncan, Jackie",
+   "pos": "RB"
+  },
+  {
+   "jersey": 16,
+   "name": "Evans, Brian",
+   "pos": "LB"
+  },
+  {
+   "jersey": 63,
+   "name": "Evans, Dennis",
+   "pos": "OL"
+  },
+  {
+   "jersey": 1,
+   "name": "Floyd, John",
+   "pos": "WR"
+  },
+  {
+   "jersey": 81,
+   "name": "Fowler, Dannye",
+   "pos": "WR"
+  },
+  {
+   "jersey": 35,
+   "name": "Francis, Brandon",
+   "pos": "RB"
+  },
+  {
+   "jersey": 11,
+   "name": "Gideon, Sherrod",
+   "pos": "WR"
+  },
+  {
+   "jersey": 52,
+   "name": "Gildea, John",
+   "pos": "LB"
+  },
+  {
+   "jersey": 27,
+   "name": "Gill, Byron",
+   "pos": "DB"
+  },
+  {
+   "jersey": 68,
+   "name": "Grace, Nathan",
+   "pos": "OL"
+  },
+  {
+   "jersey": 39,
+   "name": "Green, Kwantrell",
+   "pos": "WR"
+  },
+  {
+   "jersey": 15,
+   "name": "Gulley, Josh",
+   "pos": "QB/WR"
+  },
+  {
+   "jersey": 82,
+   "name": "Handy, LeRoy",
+   "pos": "WR"
+  },
+  {
+   "jersey": 37,
+   "name": "Hanna, Brant",
+   "pos": "K"
+  },
+  {
+   "jersey": 49,
+   "name": "Harris, Michael",
+   "pos": "LB"
+  },
+  {
+   "jersey": 23,
+   "name": "Haulman, Mark",
+   "pos": "K"
+  },
+  {
+   "jersey": 85,
+   "name": "Hollins, Larry",
+   "pos": "WR"
+  },
+  {
+   "jersey": 57,
+   "name": "Holloway, Jimmy",
+   "pos": "LB"
+  },
+  {
+   "jersey": 17,
+   "name": "Holmes, Wendell",
+   "pos": "DB"
+  },
+  {
+   "jersey": 38,
+   "name": "Houston, Zaid",
+   "pos": "LB"
+  },
+  {
+   "jersey": 32,
+   "name": "Jefferson, Robert",
+   "pos": "DB"
+  },
+  {
+   "jersey": 16,
+   "name": "Jernigan, Ben",
+   "pos": "QB"
+  },
+  {
+   "jersey": 75,
+   "name": "Jimenez, Jason",
+   "pos": "OL"
+  },
+  {
+   "jersey": 20,
+   "name": "Johnson, Rodric",
+   "pos": "RB"
+  },
+  {
+   "jersey": 94,
+   "name": "Johnson, Will",
+   "pos": "DL"
+  },
+  {
+   "jersey": 17,
+   "name": "Kelly, Jeff",
+   "pos": "QB"
+  },
+  {
+   "jersey": 21,
+   "name": "Klibert, Jeff",
+   "pos": "K"
+  },
+  {
+   "jersey": 67,
+   "name": "Landers, Zeb",
+   "pos": "OL"
+  },
+  {
+   "jersey": 48,
+   "name": "Langston, Chris",
+   "pos": "LB"
+  },
+  {
+   "jersey": 26,
+   "name": "Lassic, Cornelius",
+   "pos": "RB"
+  },
+  {
+   "jersey": 25,
+   "name": "Magee, Roy",
+   "pos": "LB"
+  },
+  {
+   "jersey": 60,
+   "name": "Mayo, Samuel",
+   "pos": "OL"
+  },
+  {
+   "jersey": 2,
+   "name": "McCray, Dameon",
+   "pos": "DB"
+  },
+  {
+   "jersey": 33,
+   "name": "McCrory, Patrick",
+   "pos": "DS"
+  },
+  {
+   "jersey": 88,
+   "name": "Miciotto, Buck",
+   "pos": "TE"
+  },
+  {
+   "jersey": 83,
+   "name": "Mills, Shawn",
+   "pos": "WR"
+  },
+  {
+   "jersey": 23,
+   "name": "Montgomery, Charles",
+   "pos": "DB"
+  },
+  {
+   "jersey": 77,
+   "name": "Moore, Ernie",
+   "pos": "OL"
+  },
+  {
+   "jersey": 21,
+   "name": "Moore, Keon",
+   "pos": "DB"
+  },
+  {
+   "jersey": 28,
+   "name": "Mukes, Joseph",
+   "pos": "RB"
+  },
+  {
+   "jersey": 93,
+   "name": "Mumford, Gerald",
+   "pos": "DL"
+  },
+  {
+   "jersey": 32,
+   "name": "Nance, Kelby",
+   "pos": "RB"
+  },
+  {
+   "jersey": 43,
+   "name": "Nix, Derrick",
+   "pos": "RB"
+  },
+  {
+   "jersey": 98,
+   "name": "Nix, John",
+   "pos": "DL"
+  },
+  {
+   "jersey": 24,
+   "name": "Parrish, Terrance",
+   "pos": "DB"
+  },
+  {
+   "jersey": 3,
+   "name": "Pinkston, Joey",
+   "pos": "DB"
+  },
+  {
+   "jersey": 80,
+   "name": "Pinkston, Todd",
+   "pos": "WR"
+  },
+  {
+   "jersey": 18,
+   "name": "Purser, Jamie",
+   "pos": "P"
+  },
+  {
+   "jersey": 72,
+   "name": "Reber, Dan",
+   "pos": "OL"
+  },
+  {
+   "jersey": 29,
+   "name": "Reeves, Bryan",
+   "pos": "K"
+  },
+  {
+   "jersey": 24,
+   "name": "Revette, Adam",
+   "pos": "K"
+  },
+  {
+   "jersey": 45,
+   "name": "Rodgers, Josh",
+   "pos": "LB"
+  },
+  {
+   "jersey": 15,
+   "name": "Ruffin, Anwar",
+   "pos": "DB"
+  },
+  {
+   "jersey": 14,
+   "name": "Sanders, George",
+   "pos": "DB"
+  },
+  {
+   "jersey": 96,
+   "name": "Scott, Cedric",
+   "pos": "DL"
+  },
+  {
+   "jersey": 78,
+   "name": "Scott, DeQuincy",
+   "pos": "DL"
+  },
+  {
+   "jersey": 41,
+   "name": "Scott, Deric",
+   "pos": "DL"
+  },
+  {
+   "jersey": 40,
+   "name": "Scott, Eric",
+   "pos": "BAN"
+  },
+  {
+   "jersey": 34,
+   "name": "Slaughter, T.J.",
+   "pos": "LB"
+  },
+  {
+   "jersey": 90,
+   "name": "Stewart, Daleroy",
+   "pos": "DL"
+  },
+  {
+   "jersey": 43,
+   "name": "Suarez, Bon",
+   "pos": "BAN"
+  },
+  {
+   "jersey": 28,
+   "name": "Taylor, Larry",
+   "pos": "DB"
+  },
+  {
+   "jersey": 97,
+   "name": "Thomas, Adalius",
+   "pos": "BAN"
+  },
+  {
+   "jersey": 86,
+   "name": "Thompson, Kevin",
+   "pos": "WR"
+  },
+  {
+   "jersey": 25,
+   "name": "Thrasher, Taqua",
+   "pos": "WR"
+  },
+  {
+   "jersey": 13,
+   "name": "Townsend, Percy",
+   "pos": "DB"
+  },
+  {
+   "jersey": 16,
+   "name": "Trahan, Ty",
+   "pos": "LB"
+  },
+  {
+   "jersey": 12,
+   "name": "Trimm, Ferrell",
+   "pos": "QB"
+  },
+  {
+   "jersey": 76,
+   "name": "Tucker, Torrin",
+   "pos": "OL"
+  },
+  {
+   "jersey": 10,
+   "name": "Turner, Larry",
+   "pos": "DB"
+  },
+  {
+   "jersey": 14,
+   "name": "Turner, Matt",
+   "pos": "WR"
+  },
+  {
+   "jersey": 95,
+   "name": "Ulrich, Paul",
+   "pos": "DL"
+  },
+  {
+   "jersey": 30,
+   "name": "Urquhart, Don",
+   "pos": "K"
+  },
+  {
+   "jersey": 31,
+   "name": "Vanderford, Kyle",
+   "pos": "K"
+  },
+  {
+   "jersey": 51,
+   "name": "Vaughn, Chris",
+   "pos": "LB"
+  },
+  {
+   "jersey": 22,
+   "name": "Veit, Brandon",
+   "pos": "DB"
+  },
+  {
+   "jersey": 31,
+   "name": "Verdell, David",
+   "pos": "DB"
+  },
+  {
+   "jersey": 49,
+   "name": "Villalonga, Michael",
+   "pos": "RB"
+  },
+  {
+   "jersey": 19,
+   "name": "Walls, Raymond",
+   "pos": "DR"
+  },
+  {
+   "jersey": 6,
+   "name": "Wilkerson, Clint",
+   "pos": "QB"
+  },
+  {
+   "jersey": 9,
+   "name": "Williams, Chad",
+   "pos": "DB"
+  },
+  {
+   "jersey": 56,
+   "name": "Williams, James",
+   "pos": "LB"
+  },
+  {
+   "jersey": 91,
+   "name": "Williams, Roamie",
+   "pos": "DL"
+  },
+  {
+   "jersey": 22,
+   "name": "Woods, Dawayne",
+   "pos": "RB"
+  },
+  {
+   "jersey": 29,
+   "name": "Yates, Corey",
+   "pos": "DB"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+  "school": "BOWLING GREEN",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Aaron Alexander",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Marcus Allen",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Joe Alls",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Marlon Anderson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "David Bautista",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Darnell Bond-Awls",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Geno Burden",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Khary Campbell",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Eric Clark",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Jason Dailey",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 58,
+      "name": "Rodney Dawson",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Chris Della Vella",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Ryan Diepenbrock",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Ken Dobbs",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 60,
+      "name": "Ross Durham",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "D.J. Durkin",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Garry Fisher",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Joe Fisher",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Pat Fleming",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Kurt Gerling",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Cleon Ghant",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "John Gibson",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 93,
+      "name": "Alex Glantzis",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 91,
+      "name": "Chris Glantzis",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Chris Haneline",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Josh Harris",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Emmanuel Hendrix",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Mitch Hewitt",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "Brandon Hicks",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Craig Jarrett",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Mike Knapp",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Godfrey Lewis",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Chad Long",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Sergio Lund",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Michael Malone",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 72,
+      "name": "Jon Mazur",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Jason Morton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "D.J. Owchar",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Janssen Patton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Andre Pinchem",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Karl Rose",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Andy Sahm",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Ricky Schneider",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Chris Smiley",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Will Teague",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Kyle Turano",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Jason Van Dam",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Jerry Wagner",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Casey Williams",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Ryan Wingrove",
+      "pos": "DL"
+    }
+  ]
+}

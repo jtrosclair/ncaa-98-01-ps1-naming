@@ -1,0 +1,20 @@
+{
+  "school": "NORTHWESTERN",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://ohiostatebuckeyes.com/documents/download/2023/6/30/1997-8-Northwestern-1.pdf",
+  "sourceType": "Ohio State Athletics official 1997 gamebook starting lineup",
+  "players": [
+    {"jersey":84,"name":"Jay Tant","pos":"TE"}, {"jersey":79,"name":"Bryan LaBelle","pos":"TT"},
+    {"jersey":70,"name":"Brian Hemmerle","pos":"TG"}, {"jersey":69,"name":"Chris Leeder","pos":"SG"},
+    {"jersey":74,"name":"Paul Janus","pos":"ST"}, {"jersey":8,"name":"Tim Hughes","pos":"QB"},
+    {"jersey":32,"name":"Adrian Autry","pos":"RB"}, {"jersey":34,"name":"Levelle Brown","pos":"FB"},
+    {"jersey":87,"name":"Joel Stuart","pos":"TE"}, {"jersey":44,"name":"Keith Lozowski","pos":"LE"},
+    {"jersey":88,"name":"KeJaun DuBose","pos":"LT"}, {"jersey":98,"name":"Bobby Russ","pos":"RT"},
+    {"jersey":90,"name":"Thor Schmidt","pos":"RE"}, {"jersey":55,"name":"Barry Gardner","pos":"LB"},
+    {"jersey":53,"name":"Don Holmes","pos":"LB"}, {"jersey":9,"name":"Kevin Buck","pos":"LB"},
+    {"jersey":17,"name":"Josh Barnes","pos":"CB"}, {"jersey":26,"name":"Mike Nelson","pos":"FS"},
+    {"jersey":33,"name":"Eric Collier","pos":"SS"}, {"jersey":21,"name":"Fred Wilkerson","pos":"CB"}
+  ]
+}

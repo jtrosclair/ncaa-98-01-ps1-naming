@@ -1,0 +1,312 @@
+{
+  "school": "UTAH STATE",
+  "season": 2000,
+  "source": "https://utahstateaggies.com/news/2000/8/1/2000_Numerical_Football_Roster.aspx",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Tony Walker",
+      "pos": "CB"
+    },
+    {
+      "jersey": 2,
+      "name": "David Fiefia",
+      "pos": "WR"
+    },
+    {
+      "jersey": 3,
+      "name": "Ky Oday",
+      "pos": "WR"
+    },
+    {
+      "jersey": 6,
+      "name": "Desmond Watson",
+      "pos": "DB"
+    },
+    {
+      "jersey": 7,
+      "name": "Jeff Crosbie",
+      "pos": "QB"
+    },
+    {
+      "jersey": 8,
+      "name": "Maurice Caraway",
+      "pos": "LB"
+    },
+    {
+      "jersey": 9,
+      "name": "Aaron Jones",
+      "pos": "WR"
+    },
+    {
+      "jersey": 10,
+      "name": "Adebola Jimoh",
+      "pos": "CB"
+    },
+    {
+      "jersey": 12,
+      "name": "Steve Mullins",
+      "pos": "P/WR"
+    },
+    {
+      "jersey": 13,
+      "name": "Jose Fuentes",
+      "pos": "QB"
+    },
+    {
+      "jersey": 14,
+      "name": "Travis Cox",
+      "pos": "QB"
+    },
+    {
+      "jersey": 16,
+      "name": "Adam Colbert",
+      "pos": "WR"
+    },
+    {
+      "jersey": 18,
+      "name": "Brian Benza",
+      "pos": "QB"
+    },
+    {
+      "jersey": 19,
+      "name": "Tony Newson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 20,
+      "name": "JerRon Tatum",
+      "pos": "WR"
+    },
+    {
+      "jersey": 22,
+      "name": "Scott Goss",
+      "pos": "DB"
+    },
+    {
+      "jersey": 23,
+      "name": "Kyle Siever",
+      "pos": "DB"
+    },
+    {
+      "jersey": 24,
+      "name": "Aminifu Johnson",
+      "pos": "CB"
+    },
+    {
+      "jersey": 26,
+      "name": "Brad Bohn",
+      "pos": "PK"
+    },
+    {
+      "jersey": 29,
+      "name": "Shaun Healy",
+      "pos": "CB"
+    },
+    {
+      "jersey": 30,
+      "name": "Vaughn Jackson",
+      "pos": "DB"
+    },
+    {
+      "jersey": 31,
+      "name": "John Roberts",
+      "pos": "RB"
+    },
+    {
+      "jersey": 32,
+      "name": "Emmett White",
+      "pos": "RB/WR"
+    },
+    {
+      "jersey": 36,
+      "name": "Jamar Glasper",
+      "pos": "DB"
+    },
+    {
+      "jersey": 38,
+      "name": "Stephan Coleman",
+      "pos": "CB"
+    },
+    {
+      "jersey": 40,
+      "name": "Justin Oswald",
+      "pos": "LB"
+    },
+    {
+      "jersey": 41,
+      "name": "Joe Solosabal",
+      "pos": "LB"
+    },
+    {
+      "jersey": 42,
+      "name": "Cade Smith",
+      "pos": "LB"
+    },
+    {
+      "jersey": 43,
+      "name": "Keith Connors",
+      "pos": "LB"
+    },
+    {
+      "jersey": 44,
+      "name": "Brent Passey",
+      "pos": "LB"
+    },
+    {
+      "jersey": 45,
+      "name": "Nate Fredrick",
+      "pos": "LB"
+    },
+    {
+      "jersey": 46,
+      "name": "Jonathan Guenter",
+      "pos": "LB"
+    },
+    {
+      "jersey": 47,
+      "name": "Blake Eagal",
+      "pos": "LB"
+    },
+    {
+      "jersey": 48,
+      "name": "Rob Braniger",
+      "pos": "TE"
+    },
+    {
+      "jersey": 50,
+      "name": "K.C. Littlewood",
+      "pos": "DS"
+    },
+    {
+      "jersey": 51,
+      "name": "Nick Onaindia",
+      "pos": "DE"
+    },
+    {
+      "jersey": 53,
+      "name": "Junior Pututau",
+      "pos": "OC"
+    },
+    {
+      "jersey": 54,
+      "name": "Scott Hunt",
+      "pos": "LB"
+    },
+    {
+      "jersey": 55,
+      "name": "Ryan Solomona",
+      "pos": "LB"
+    },
+    {
+      "jersey": 56,
+      "name": "Jesse Busta",
+      "pos": "LB"
+    },
+    {
+      "jersey": 61,
+      "name": "Steve Canidate",
+      "pos": "OL"
+    },
+    {
+      "jersey": 63,
+      "name": "Matt Jenkins",
+      "pos": "OG"
+    },
+    {
+      "jersey": 64,
+      "name": "Tyler Olsen",
+      "pos": "DE"
+    },
+    {
+      "jersey": 67,
+      "name": "Jess Schuck",
+      "pos": "OG"
+    },
+    {
+      "jersey": 69,
+      "name": "Barry McLaughlin",
+      "pos": "OL"
+    },
+    {
+      "jersey": 72,
+      "name": "Jim Walker",
+      "pos": "OG"
+    },
+    {
+      "jersey": 75,
+      "name": "Jeff Long",
+      "pos": "OT"
+    },
+    {
+      "jersey": 76,
+      "name": "Eric Gwilliam",
+      "pos": "OL"
+    },
+    {
+      "jersey": 78,
+      "name": "Luis Trujillo",
+      "pos": "OG"
+    },
+    {
+      "jersey": 79,
+      "name": "James Newton",
+      "pos": "OT"
+    },
+    {
+      "jersey": 81,
+      "name": "Casey Poppinga",
+      "pos": "TE"
+    },
+    {
+      "jersey": 84,
+      "name": "Jeff Berg",
+      "pos": "WR"
+    },
+    {
+      "jersey": 87,
+      "name": "Dane Kidman",
+      "pos": "PK"
+    },
+    {
+      "jersey": 88,
+      "name": "Scott Collins",
+      "pos": "TE"
+    },
+    {
+      "jersey": 90,
+      "name": "Jared Solosabal",
+      "pos": "DL"
+    },
+    {
+      "jersey": 91,
+      "name": "Nate Putnam",
+      "pos": "DE"
+    },
+    {
+      "jersey": 92,
+      "name": "Nate Larsen",
+      "pos": "DE"
+    },
+    {
+      "jersey": 96,
+      "name": "Ryan Duncan",
+      "pos": "DE"
+    },
+    {
+      "jersey": 97,
+      "name": "Jorge Tapia",
+      "pos": "DT"
+    },
+    {
+      "jersey": 98,
+      "name": "Liua Fonua",
+      "pos": "DT"
+    },
+    {
+      "jersey": 99,
+      "name": "Jason Moore",
+      "pos": "DL"
+    }
+  ]
+}

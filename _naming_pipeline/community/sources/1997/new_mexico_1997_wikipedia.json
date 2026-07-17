@@ -1,0 +1,13 @@
+{
+  "school": "NEW MEXICO",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://en.wikipedia.org/wiki/1997_New_Mexico_Lobos_football_team",
+  "sourceType": "reputable tertiary exact-season roster",
+  "players": [
+    {"jersey":16,"name":"Billy Austin","pos":"FS"},
+    {"jersey":44,"name":"Brian Urlacher","pos":"LB"},
+    {"jersey":51,"name":"Bart Barnard","pos":"LB"}
+  ]
+}

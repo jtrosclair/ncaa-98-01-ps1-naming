@@ -1,0 +1,12 @@
+{
+  "school": "DELAWARE ST.",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://static.dsuhornets.com/custompages/statistics/football1999/9-25-99.htm",
+  "sourceType": "Delaware State University Athletics official September 25, 1999 Delaware State vs. Bucknell gamebook",
+  "evidenceRule": "The official gamebook's Game Starters table prints Delaware State's jersey number, full name, and position. Formation labels are normalized only within their unambiguous family (SE/FL as WR; SAM/WILL/MIKE as LB; NT as DL). The undefined MO defensive label is excluded. Each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":9,"name":"Tommie Mims","pos":"SE"},{"jersey":81,"name":"Corey Hutchins","pos":"TE"},{"jersey":79,"name":"Jamaal Jackson","pos":"LT"},{"jersey":73,"name":"Derrick Walker","pos":"LG"},{"jersey":77,"name":"Matt Nemeth","pos":"C"},{"jersey":70,"name":"Walter Gibbs","pos":"RG"},{"jersey":71,"name":"Jon Hoggard","pos":"RT"},{"jersey":8,"name":"Barry Mitchell","pos":"FL"},{"jersey":17,"name":"Rahsaa Matthews","pos":"QB"},{"jersey":25,"name":"Kevin Hanks","pos":"FB"},{"jersey":22,"name":"Grayland King","pos":"TB"},
+    {"jersey":31,"name":"Rick Mason","pos":"WILL"},{"jersey":66,"name":"David Carter","pos":"DT"},{"jersey":93,"name":"Ron Hovington","pos":"NT"},{"jersey":91,"name":"Leslie Dell","pos":"DT"},{"jersey":19,"name":"Richard Gaines","pos":"SAM"},{"jersey":2,"name":"Ato Polk","pos":"MIKE"},{"jersey":3,"name":"Dante Jones","pos":"SS"},{"jersey":21,"name":"DaShane Dennis","pos":"LCB"},{"jersey":24,"name":"Stephen Brown","pos":"RCB"},{"jersey":16,"name":"JoShaun Smith","pos":"FS"}
+  ]
+}

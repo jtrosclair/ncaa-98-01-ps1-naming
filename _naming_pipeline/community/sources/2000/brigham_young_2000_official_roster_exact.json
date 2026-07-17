@@ -1,0 +1,15 @@
+{
+  "school": "BRIGHAM YOUNG",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://byucougars.com/sports/football/roster/season/2000",
+  "sourceType": "BYU Athletics official 2000 football roster",
+  "players": [
+    { "jersey": 72, "name": "Hans Olsen", "pos": "Defensive Tackle" },
+    { "jersey": 58, "name": "Chris Hoke", "pos": "Defensive Tackle" },
+    { "jersey": 50, "name": "Kahau Enos", "pos": "Linebacker" },
+    { "jersey": 44, "name": "Mike Tanner", "pos": "Linebacker" },
+    { "jersey": 31, "name": "Kurt Elliott", "pos": "Safety" }
+  ]
+}

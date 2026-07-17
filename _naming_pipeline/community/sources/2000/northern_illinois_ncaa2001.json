@@ -1,0 +1,332 @@
+{
+  "school": "NORTHERN ILLINOIS",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/northern-illinois-huskies-683/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 81,
+      "name": "Mike Archie",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Steve Azar",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 58,
+      "name": "Joe Busald",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Trent Clemen",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Curtis Crossley",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Eric Didesch",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Justin Dole",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Randee Drew",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Nick Duffy",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Matt Dunker",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 60,
+      "name": "Joel Ellis",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Jimmy Erwin",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Anthony Falbo",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Chris Finlen",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "P.J. Fleck",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Jason Frank",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Anthony Gallagher",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 63,
+      "name": "Todd Ghilani",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Akil Grant",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Brian Grider",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Thomas Hammock",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Jermaine Hampton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Darrell Hill",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Jason Hogrefe",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "James Johnson",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Jon Lanum",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 46,
+      "name": "Ryan Laurenti",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Chris Maholy",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Justin McCareins",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "Lewis Miskowicz",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Rocky Newton",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Chauncy O'Neal",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Keith Perry",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Jon Peters",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Turner Pugh",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 84,
+      "name": "Joey Reed",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Vinson Reynolds",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Alan Rood",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Buster Sampson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Cameron Saulsby",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Mike Scaramella",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "Shaun Schroeder",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Kevin Selover",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Darian Tate",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Gerard Taylor",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Justin Taylor",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Wyatt Thomas",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Vince Thompson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Michael Turner",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Dan Urban",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 91,
+      "name": "Rashad Walker",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Marlon Watson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 29,
+      "name": "Demerist Whitfield",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Larry Williams",
+      "pos": "LB"
+    }
+  ]
+}

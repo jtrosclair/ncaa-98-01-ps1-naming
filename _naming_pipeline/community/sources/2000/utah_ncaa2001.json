@@ -1,0 +1,350 @@
+{
+  "school": "UTAH",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/utah-utes-993/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Mbe Agbor",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Darnell Arceneaux",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "Brian Bachhuber",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Brooks Bahr",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Andy Bowers",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Chris Christensen",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Kimball Christianson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "D'Shaun Crockett",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "T.D. Croshaw",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Brandon Dart",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Desmond Davis",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Sheldon Deckart",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Tony Dickamore",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Cr Dwinell",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Andre Dyson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Patrick Dyson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Bobby Enosa",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Thomas Fortune",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 69,
+      "name": "Jordan Gross",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Matt Hansen",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Dameon Hunter",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Ed Johnson",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Marcus Jones",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Ryan Kaneshiro",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 59,
+      "name": "Doug Kaufusi",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Jason Kaufusi",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Ma'ake Kemoeatu",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Jeremy Lyman",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Josh Lyman",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Nick Morgan",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Matt Nickel",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Kautai Olevao",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Arnold Parker",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Richard Peterson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Patrick Porter",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Jason Potter",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 81,
+      "name": "Scott Price",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Jeff Ray",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Dave Revill",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Lance Rice",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Michael Richardson",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 46,
+      "name": "John Rowbotham",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Cliff Russell",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Lauvale Sape",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Josh Savage",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Yohance Scott",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Dennis Smith",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 63,
+      "name": "Garrett Smith",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Steve Smith",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Adam Tate",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Wes Tufaga",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "Josh Vranes",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Matt Ward",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Quincy Watkins",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Philippe Wells",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Golden Whetman",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Anthony White",
+      "pos": "DB"
+    }
+  ]
+}

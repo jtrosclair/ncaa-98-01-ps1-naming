@@ -1,0 +1,296 @@
+{
+  "school": "UCONN",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/2000-connecticut-huskies-230/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 29,
+      "name": "Evan Benson",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Dwaun Black",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Carl Bradford",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Jeff Cammuso",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Chris Clarke",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Adam Coles",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Tommy Collins",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Justin Cook",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 79,
+      "name": "Steve Cully",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 68,
+      "name": "Steve Darby",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Dan Deignan",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Corey Derfuss",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Davion Dixon",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 83,
+      "name": "Rashad Drayton",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "John Fitzsimmons",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Chuck Freeland",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Marc Hickok",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Cliff Hill",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Roy Hopkins",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "Matt Jackson",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Trenton Jones",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Ronel Jumpp",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Hakeem Kashama",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Jamie Lenkaitis",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Jamal Lundy",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Terry McClowry",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Sean Mulcahy",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Bill Neumann",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Steve O'Connor",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 66,
+      "name": "Laurence Oliver",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Uyi Osunde",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Chandler Poole",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Robert Randall",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Luke Richmond",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 38,
+      "name": "Taber Small",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Terrance Smith",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Greg Smoot",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Ayo Sorrells",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Kamari Stroman",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 78,
+      "name": "Ryan Timko",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Wes Timko",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Ryan Tracey",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Joe Villapiano",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Razul Wallace",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Jon Wholley",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Jamar Wilkins",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Chris Willis",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Ken Wilson",
+      "pos": "DL"
+    }
+  ]
+}

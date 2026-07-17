@@ -1,0 +1,314 @@
+{
+  "school": "'75 ASU",
+  "season": 1975,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1975",
+  "players": [
+    {
+      "jersey": 75,
+      "name": "Scott Alden",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 45,
+      "name": "Frank Allen",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 78,
+      "name": "Robert Allison",
+      "pos": null,
+      "classYear": "SO"
+    },
+    {
+      "jersey": 47,
+      "name": "Gregg Anderson",
+      "pos": "K",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 25,
+      "name": "Gary Burl",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 88,
+      "name": "Kirk Carter",
+      "pos": "TE",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 70,
+      "name": "Steve Chambers",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 81,
+      "name": "Glenn Crawford",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 30,
+      "name": "Chip Dean",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 77,
+      "name": "Jim Denton",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 23,
+      "name": "Paul Ervin",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 66,
+      "name": "George Fadok",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 51,
+      "name": "Wayne Fonoimoana",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 44,
+      "name": "Gerry Geldien",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 53,
+      "name": "Larry Gordon",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 83,
+      "name": "Dave Hainlen",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 15,
+      "name": "Bruce Hardy",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 40,
+      "name": "Mike Haynes",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 82,
+      "name": "John Jefferson",
+      "pos": "WR",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 90,
+      "name": "Mark Jones",
+      "pos": "K",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 11,
+      "name": "Bill Kenney",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 87,
+      "name": "Brad Kiburz",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 14,
+      "name": "Dan Kush",
+      "pos": "K",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 41,
+      "name": "Tom Lee",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 65,
+      "name": "Chris Lorenzen",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 21,
+      "name": "Mark Lovett",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 26,
+      "name": "Jimmy Malone",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 34,
+      "name": "Mike Martinez",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 61,
+      "name": "Rocky Mataalii",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 79,
+      "name": "Randy Moore",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 80,
+      "name": "Larry Mucker",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 17,
+      "name": "Sly O'Dell",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 71,
+      "name": "Dave Orzell",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 31,
+      "name": "Dan Paschke",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 55,
+      "name": "Tim Petersen",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 56,
+      "name": "Mark Radovich",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 22,
+      "name": "Stanley Robinson",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 54,
+      "name": "Steve Rodriques",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 46,
+      "name": "Carl Russell",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 86,
+      "name": "Willie Scroggins",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 59,
+      "name": "Tom Sieper",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 16,
+      "name": "Dennis Sproul",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 43,
+      "name": "Alex Stencel",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 58,
+      "name": "Rick Torbert",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 62,
+      "name": "John Tyler",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 69,
+      "name": "Mark Vandevier",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 32,
+      "name": "Bill Walden",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 42,
+      "name": "Ainslie Washington",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 72,
+      "name": "Al Weigandt",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 36,
+      "name": "Freddie Williams",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 67,
+      "name": "Gary Winchester",
+      "pos": "OL",
+      "classYear": "JR"
+    }
+  ]
+}

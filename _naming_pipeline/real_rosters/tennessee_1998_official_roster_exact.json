@@ -1,0 +1,15 @@
+{
+  "school": "TENNESSEE",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://utsports.com/sports/football/roster/1998",
+  "sourceType": "University of Tennessee Athletics official numerical roster",
+  "players": [
+    { "jersey": 40, "name": "Billy Ratliff", "pos": "DE" },
+    { "jersey": 92, "name": "Jeff Coleman", "pos": "DE" },
+    { "jersey": 55, "name": "Ron Green", "pos": "DT" },
+    { "jersey": 58, "name": "Darwin Walker", "pos": "DE" },
+    { "jersey": 95, "name": "Fred Weary", "pos": "DT" }
+  ]
+}

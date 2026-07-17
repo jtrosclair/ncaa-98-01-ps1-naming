@@ -1,0 +1,1120 @@
+season,game_season,school,apply_mode,source_type,source_url,filename
+1946,2000,'46 ARMY,,"United States Military Academy Library, The Howitzer yearbook, Football page 408",https://usmalibrary.contentdm.oclc.org/digital/collection/howitzers/id/3825,sources/1946/historical_army_1946_usma_howitzer.json
+1946,2000,'46 NOTRE DAME,,Football Writers Association of America historical All-America teams,https://www.sportswriters.net/pdf/fwaa/alltime.pdf,sources/1946/historical_notre_dame_1946_fwaa_all_america.json
+1956,2001,56 OKLAHOMA,,SoonerStats reputable historical Oklahoma football statistics roster,https://soonerstats.com/football/players/roster.cfm?seasonid=1956&sortby=number,sources/1956/historical_oklahoma_1956_soonerstats_roster.json
+1957,1999,'57 NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1957,sources/1957/historical_statmuse_57_notre_dame_1957.json
+1957,1999,'57 OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1957&sortby=number,sources/1957/historical_oklahoma_1957.json
+1959,1999,'59 LSU,,,https://www.statmuse.com/cfb/team/lsu-tigers-505/roster/1959,sources/1959/59_lsu_ncaa2000.json
+1959,2000,'59 MISSISSIPPI,,Mississippi Today reproduction of a contemporaneous 1959 Ole Miss numerical roster,https://cdn.mississippitoday.org/wp-content/uploads/2019/03/07021806/1959-Ole-Miss-roster-1.pdf | https://mississippitoday.org/2019/03/05/bigger-stronger-faster-just-compare-metcalf-sweat-to-1959-ole-miss-titans/,sources/1959/historical_mississippi_1959_mississippi_today_roster.json
+1962,1999,'62 USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1962,sources/1962/historical_statmuse_62_usc_1962.json
+1962,1999,'62 WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1962,sources/1962/62_wisconsin_ncaa2000.json
+1965,1999,'65 MICH. STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1965,sources/1965/65_mich_state_ncaa2000.json
+1965,1999,'65 UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1965,sources/1965/historical_statmuse_65_ucla_1965.json
+1966,1999,'66 MICH STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1966,sources/1966/66_mich_state_ncaa2000.json
+1966,1999,'66 NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1966,sources/1966/historical_statmuse_66_notre_dame_1966.json
+1967,1999,'67 UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1967,sources/1967/historical_statmuse_67_ucla_1967.json
+1967,1999,'67 USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1967,sources/1967/historical_statmuse_67_usc_1967.json
+1968,1999,'68 OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1968,sources/1968/historical_statmuse_68_ohio_state_1968.json
+1968,1999,'68 USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1968,sources/1968/historical_statmuse_68_usc_1968.json
+1969,1999,'69 ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1969,sources/1969/69_arkansas_ncaa2000.json
+1969,1999,'69 TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/1969,sources/1969/historical_statmuse_69_texas_1969.json
+1969,2001,69 TEXAS,,University of Texas Athletics official 1969 football roster,https://texaslonghorns.com/sports/2013/6/28/FB_1969_Roster,sources/1969/historical_texas_1969_official_roster.json
+1970,1999,'70 OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1970,sources/1970/historical_statmuse_70_ohio_state_1970.json
+1970,1999,'70 STANFORD,,,https://www.statmuse.com/cfb/team/1970-stanford-cardinal-921/roster/1970,sources/1970/70_stanford_ncaa2000.json
+1971,1999,'71 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1971,sources/1971/historical_nebraska_1971.json
+1971,1999,'71 OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1971&sortby=number,sources/1971/historical_oklahoma_1971.json
+1971,2001,71 NEBRASKA,,University of Nebraska Athletics official 1971 football roster,https://huskers.com/sports/football/roster/season/1971,sources/1971/historical_nebraska_1971_official_roster.json
+1973,1999,'73 ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1973,sources/1973/historical_statmuse_73_alabama_1973.json
+1973,1999,'73 MICHIGAN,,,https://bentley.umich.edu/athdept/rosters/search.php?data=football&find=FIND&sortby=lastname%2C+firstname%2C+year&year=1973&year_option=equals,sources/1973/historical_michigan_1973.json
+1973,1999,'73 NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1973,sources/1973/historical_statmuse_73_notre_dame_1973.json
+1973,1999,'73 OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1973,sources/1973/historical_statmuse_73_ohio_state_1973.json
+1974,1999,'74 NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1974,sources/1974/historical_statmuse_74_notre_dame_1974.json
+1974,1999,'74 USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1974,sources/1974/historical_statmuse_74_usc_1974.json
+1975,1999,'75 ASU,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1975,sources/1975/75_asu_ncaa2000.json
+1975,1999,'75 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1975,sources/1975/historical_nebraska_1975.json
+1976,1999,'76 GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1976,sources/1976/historical_statmuse_76_georgia_1976.json
+1976,1999,'76 PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1976,sources/1976/76_pittsburgh_ncaa2000.json
+1978,1999,'78 ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1978,sources/1978/historical_statmuse_78_alabama_1978.json
+1978,1999,'78 PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1978,sources/1978/historical_statmuse_78_penn_state_1978.json
+1979,1999,'79 OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1979,sources/1979/historical_statmuse_79_ohio_state_1979.json
+1979,1999,'79 USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1979,sources/1979/historical_statmuse_79_usc_1979.json
+1980,2001,80 GEORGIA,,Sugar Bowl official 1981 game roster for Georgia's completed 1980 season,https://allstatesugarbowl.org/documents/2023/2/28/1981_Sugar_Bowl_Rosters_-_Georgia_vs._Notre_Dame.pdf | https://allstatesugarbowl.org/sports/2022/4/15/47th-annual-sugar-bowl-classic-january-1-1981.aspx,sources/1980/historical_georgia_1980_sugar_bowl_roster.json
+1981,1999,'81 CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/1981,sources/1981/81_clemson_ncaa2000.json
+1981,1999,'81 UNC,,,https://www.statmuse.com/cfb/team/north-carolina-tar-heels-665/roster/1981,sources/1981/81_unc_ncaa2000.json
+1982,1999,'82 CAL,,,https://www.statmuse.com/cfb/team/1982-california-golden-bears-139/roster/1982,sources/1982/82_cal_ncaa2000.json
+1982,1999,'82 GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1982,sources/1982/historical_statmuse_82_georgia_1982.json
+1982,1999,'82 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1982-83/,sources/1982/historical_miami_1982.json
+1982,1999,'82 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1982,sources/1982/historical_nebraska_1982.json
+1982,1999,'82 PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1982,sources/1982/historical_statmuse_82_penn_state_1982.json
+1982,1999,'82 STANFORD,,,https://www.statmuse.com/cfb/team/1982-stanford-cardinal-921/roster/1982,sources/1982/82_stanford_ncaa2000.json
+1983,1999,'83 MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1983,sources/1983/historical_miami_1983.json
+1983,1999,'83 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1983,sources/1983/historical_nebraska_1983.json
+1984,1999,'84 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1984-85/,sources/1984/historical_miami_1984.json
+1984,1999,84 BC,,,https://bceagles.com/sports/football/roster/1984,sources/1984/84_bc_ncaa2000.json
+1985,1999,'85 ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1985,sources/1985/historical_statmuse_85_alabama_1985.json
+1985,1999,'85 OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1985&sortby=number,sources/1985/historical_oklahoma_1985.json
+1985,1999,'85 PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1985,sources/1985/historical_statmuse_85_penn_state_1985.json
+1985,1999,85 AUBURN,,,https://auburntigers.com/sports/football/roster/season/1985,sources/1985/85_auburn_ncaa2000.json
+1985,2001,85 OKLAHOMA,,reputable-historical-stats-database,https://www.soonerstats.com/football/players/roster.cfm?seasonid=1985,sources/1985/historical_oklahoma_1985_soonerstats_roster.json
+1986,1999,'86 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1986-87/,sources/1986/historical_miami_1986.json
+1986,1999,'86 PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1986,sources/1986/historical_statmuse_86_penn_state_1986.json
+1986,2001,86 PENN STATE,,"Philadelphia Inquirer article with Associated Press photo caption dated January 3, 1987",https://www.inquirer.com/philly/sports/colleges/penn_state/20140523_Conlan_among_College_Football_HOF_inductees.html,sources/1986/historical_penn_state_1986_inquirer_ap_caption.json
+1987,1999,'87 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1987-88/,sources/1987/historical_miami_1987.json
+1987,1999,'87 OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1987&sortby=number,sources/1987/historical_oklahoma_1987.json
+1988,1999,'88 NOTRE DAME,,official university archive PDF player profiles,https://archives.nd.edu/football/Football-1988.pdf,sources/1988/official_notre_dame_1988_player_profiles.json
+1988,1999,'88 UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1988,sources/1988/historical_statmuse_88_ucla_1988.json
+1988,1999,'88 USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1988,sources/1988/historical_statmuse_88_usc_1988.json
+1988,1999,'88 W. VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1988,sources/1988/historical_statmuse_88_w_virginia_1988.json
+1989,1999,'89 ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1989,sources/1989/historical_statmuse_89_alabama_1989.json
+1989,1999,'89 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1989-90/,sources/1989/historical_miami_1989.json
+1989,2000,'89 NOTRE DAME,,"University of Notre Dame Archives, The Observer Irish Extra contemporaneous depth chart",https://archives.nd.edu/observer/1989-10-20_v23_040.pdf,sources/1989/historical_notre_dame_1989_archives_depth_chart.json
+1989,1999,89 COLORADO,,,https://cubuffs.com/sports/football/roster/1989,sources/1989/89_colorado_ncaa2000.json
+1991,1999,'91 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1991-92/,sources/1991/historical_miami_1991.json
+1991,1999,'91 MICHIGAN,,,https://bentley.umich.edu/athdept/rosters/search.php?data=football&find=FIND&sortby=lastname%2C+firstname%2C+year&year=1991&year_option=equals,sources/1991/historical_michigan_1991.json
+1991,1999,'91 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1991,sources/1991/historical_nebraska_1991.json
+1991,1999,'91 WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1991,sources/1991/historical_statmuse_91_washington_1991.json
+1991,2001,91 MIAMI,,University of Miami Athletics official 1991–92 football roster,https://miamihurricanes.com/sports/football/roster/season/1991-92/,sources/1991/historical_miami_1991_official_roster.json
+1992,2001,'92 ALABAMA,,Alabama Athletics official 1992 alphabetical roster PDF and 1992 schedule,https://rolltide.com/documents/download/2010/4/21/92-m-footbl-roster.pdf | https://rolltide.com/sports/football/schedule/text/1992,sources/1992/historical_alabama_1992_official_roster.json
+1992,1999,'92 ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1992,sources/1992/historical_statmuse_92_alabama_1992.json
+1992,1999,'92 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1992-93/,sources/1992/historical_miami_1992.json
+1993,1999,'93 FLORIDA ST.,,,https://www.nolefan.org/summary/f1993.html,sources/1993/historical_fsu_1993.json
+1993,1999,'93 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1993,sources/1993/historical_nebraska_1993.json
+1994,1999,'94 MIAMI,,,https://miamihurricanes.com/sports/football/roster/season/1994-95/,sources/1994/historical_miami_1994.json
+1994,1999,'94 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1994,sources/1994/historical_nebraska_1994.json
+1994,1999,'94 OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/1994,sources/1994/historical_statmuse_94_oregon_1994.json
+1994,1999,'94 PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1994,sources/1994/historical_statmuse_94_penn_state_1994.json
+1996,1999,'96 FLORIDA ST.,,,https://www.nolefan.org/summary/f1996.html,sources/1996/historical_fsu_1996.json
+1996,1999,96 FLORIDA,,,https://floridagators.com/sports/football/roster/1996,sources/1996/96_florida_ncaa2000.json
+1996,2001,96 FLORIDA,,University of Florida Athletics official 1996 football roster,https://floridagators.com/sports/football/roster/1996,sources/1996/historical_florida_1996_official_roster.json
+1997,1999,'97 MICHIGAN,,University of Michigan Bentley Historical Library official 1997 football roster,https://bentley.umich.edu/athdept/rosters/search.php?data=football&find=FIND&sortby=lastname%2C+firstname%2C+year&year=1997&year_option=equals,sources/1997/historical_michigan_1997_bentley_official.json
+1997,1999,'97 MICHIGAN,,,https://bentley.umich.edu/athdept/rosters/search.php?data=football&find=FIND&sortby=lastname%2C+firstname%2C+year&year=1997&year_option=equals,sources/1997/historical_michigan_1997.json
+1997,1999,'97 NEBRASKA,,,https://huskers.com/sports/football/roster/season/1997,sources/1997/historical_nebraska_1997.json
+1997,1999,'97 WASH ST.,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/1997,sources/1997/97_wash_st_ncaa2000.json
+1997,1999,97 TENNESSEE,,,https://utsports.com/sports/football/roster/1997,sources/1997/97_tennessee_ncaa2000.json
+1997,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1997,sources/1997/air_force_1997.json
+1997,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1997,sources/1997/air_force_official_1997.json
+1997,1997,AIR FORCE,,,https://www.statmuse.com/cfb/team/air-force-falcons-982/roster/1997,sources/1997/air_force_statmuse_1997.json
+1997,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1997,sources/1997/official_reparsed_air_force_1997.json
+1997,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1997,sources/1997/probe_official_air_force_1997.json
+1997,1997,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/1997,sources/1997/akron_ncaa98.json
+1997,1997,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/1997,sources/1997/akron_statmuse_1997.json
+1997,98,ALABAMA,supplemental-exact,Alabama Athletics official 1997 football numerical roster,https://rolltide.com/documents/download/2010/4/21/1997-m-footbl-numroster.pdf,sources/1997/alabama_1997_official_numerical_roster_exact.json
+1997,1997,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1997,sources/1997/alabama_ncaa98.json
+1997,1997,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1997,sources/1997/alabama_statmuse_1997.json
+1997,1997,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/1997,sources/1997/arizona_ncaa98.json
+1997,1997,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/1997,sources/1997/arizona_statmuse_1997.json
+1997,1997,ARIZONA STATE,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1997,sources/1997/arizona_state_ncaa98.json
+1997,1997,ARIZONA STATE,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1997,sources/1997/arizona_state_statmuse_1997.json
+1997,1997,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1997,sources/1997/arkansas_ncaa98.json
+1997,1997,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1997,sources/1997/arkansas_statmuse_1997.json
+1997,,ARKANSAS STATE,,,https://astateredwolves.com/sports/football/roster/1997,sources/1997/arkansas_state_1997.json
+1997,1997,ARKANSAS STATE,,,https://www.statmuse.com/cfb/team/arkansas-state-red-wolves-39/roster/1997,sources/1997/arkansas_state_ncaa98.json
+1997,1997,ARKANSAS STATE,,,https://www.statmuse.com/cfb/team/arkansas-state-red-wolves-39/roster/1997,sources/1997/arkansas_state_statmuse_1997.json
+1997,1997,ARMY,,,https://www.statmuse.com/cfb/team/army-black-knights-985/roster/1997,sources/1997/army_statmuse_1997.json
+1997,,AUBURN,,,https://auburntigers.com/sports/football/roster/season/1997,sources/1997/auburn_1997.json
+1997,,AUBURN,,,https://auburntigers.com/sports/football/roster/1997,sources/1997/auburn_official_1997.json
+1997,,AUBURN,,,https://auburntigers.com/sports/football/roster/1997,sources/1997/official_reparsed_auburn_1997.json
+1997,1997,BALL STATE,,,https://dmr.bsu.edu/digital/api/collection/CrdRcpPb/id/6667/download,sources/1997/ball_state_ncaa98.json
+1997,1997,BALL STATE,,,https://www.statmuse.com/cfb/team/ball-state-cardinals-61/roster/1997,sources/1997/ball_state_statmuse_1997.json
+1997,1997,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/1997,sources/1997/baylor_ncaa98.json
+1997,1997,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/1997,sources/1997/baylor_statmuse_1997.json
+1997,,BETHUNE-COOKMAN,,,https://bcuathletics.com/sports/football/roster/1997,sources/1997/probe_official_bethune_cookman_1997.json
+1997,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1997,sources/1997/boise_state_1997.json
+1997,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1997,sources/1997/boise_state_official_1997.json
+1997,1997,BOISE STATE,,,https://www.statmuse.com/cfb/team/boise-state-broncos-94/roster/1997,sources/1997/boise_state_statmuse_1997.json
+1997,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1997,sources/1997/official_reparsed_boise_state_1997.json
+1997,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1997,sources/1997/probe_official_boise_state_1997.json
+1997,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1997,sources/1997/boston_college_1997.json
+1997,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1997,sources/1997/boston_college_official_1997.json
+1997,1997,BOSTON COLLEGE,,,https://www.statmuse.com/cfb/team/boston-college-eagles-95/roster/1997,sources/1997/boston_college_statmuse_1997.json
+1997,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1997,sources/1997/official_reparsed_boston_college_1997.json
+1997,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1997,sources/1997/probe_official_boston_college_1997.json
+1997,1997,BOWLING GREEN,,,https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/1997,sources/1997/bowling_green_ncaa98.json
+1997,1997,BOWLING GREEN,,,https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/1997,sources/1997/bowling_green_statmuse_1997.json
+1997,98,BYU,supplemental-exact,BYU Athletics official 1997 football roster,https://byucougars.com/sports/football/roster/season/1997,sources/1997/byu_1997_official_roster_exact.json
+1997,1997,BYU,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/1997,sources/1997/byu_ncaa98.json
+1997,1997,BYU,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/1997,sources/1997/byu_statmuse_1997.json
+1997,1997,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/1997,sources/1997/california_ncaa98.json
+1997,1997,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/1997,sources/1997/california_statmuse_1997.json
+1997,1997,CENT. MICHIGAN,,,https://www.statmuse.com/cfb/team/central-michigan-chippewas-172/roster/1997,sources/1997/cent_michigan_statmuse_1997.json
+1997,98,CENT. MICHIGAN,supplemental-exact,official-athletics-roster-pdf,https://cmuchippewas.com/documents/2026/3/20/1997_CMU_Football_Roster.pdf,sources/1997/central_michigan_1997_official_roster.json
+1997,,CINCINNATI,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/cincinnati_conference_usa_1997.json
+1997,1997,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/1997,sources/1997/cincinnati_ncaa98.json
+1997,1997,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/1997,sources/1997/cincinnati_statmuse_1997.json
+1997,1997,CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/1997,sources/1997/clemson_ncaa98.json
+1997,1997,CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/1997,sources/1997/clemson_statmuse_1997.json
+1997,,COLORADO,,,https://cubuffs.com/sports/football/roster/1997,sources/1997/colorado_1997.json
+1997,,COLORADO,,,https://cubuffs.com/sports/football/roster/1997,sources/1997/colorado_official_1997.json
+1997,1997,COLORADO,,,https://www.statmuse.com/cfb/team/colorado-buffaloes-211/roster/1997,sources/1997/colorado_statmuse_1997.json
+1997,,COLORADO,,,https://cubuffs.com/sports/football/roster/1997,sources/1997/official_reparsed_colorado_1997.json
+1997,,COLORADO,,,https://cubuffs.com/sports/football/roster/1997,sources/1997/probe_official_colorado_1997.json
+1997,98,COLORADO STATE,supplemental-exact,contemporaneous Colorado State football numerical roster archive (RamLine),https://1998.ramline.com/sports/football/1997/roster.html,sources/1997/colorado_state_1997_ramline_exact.json
+1997,1997,COLORADO STATE,,,https://csurams.com/documents/2021/12/15/1997_Media_Guide.pdf,sources/1997/colorado_state_ncaa98.json
+1997,1997,COLORADO STATE,,,https://www.statmuse.com/cfb/team/colorado-state-rams-216/roster/1997,sources/1997/colorado_state_statmuse_1997.json
+1997,,CORNELL,,,https://cornellbigred.com/sports/football/roster/1997-98,sources/1997/cornell_official_1997.json
+1997,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1997,sources/1997/probe_official_dartmouth_1997.json
+1997,,DUKE,,,https://goduke.com/sports/football/roster/1997,sources/1997/duke_1997.json
+1997,1997,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/1997,sources/1997/duke_statmuse_1997.json
+1997,1997,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/1997,sources/1997/duke2_ncaa98.json
+1997,,DUKE,,,https://goduke.com/sports/football/roster/1997,sources/1997/official_reparsed_duke_1997.json
+1997,98,EAST CAROLINA,supplemental-exact,"Conference USA official 1997 football roster, p. 29",https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/east_carolina_1997_conference_usa_roster_exact.json
+1997,98,EAST CAROLINA,supplemental-exact,official-university-digital-archive-contemporary-newspaper,https://digital.lib.ecu.edu/encore/ncgre000/00000059/00058742/00058742.pdf,sources/1997/east_carolina_1997_ecu_archived_roster.json
+1997,,EAST CAROLINA,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/east_carolina_conference_usa_1997.json
+1997,1997,EAST CAROLINA,,,https://www.statmuse.com/cfb/team/east-carolina-pirates-275/roster/1997,sources/1997/east_carolina_statmuse_1997.json
+1997,1997,EAST. MICHIGAN,,,https://www.statmuse.com/cfb/team/eastern-michigan-eagles-284/roster/1997,sources/1997/east_michigan_statmuse_1997.json
+1997,,FLORIDA,,,https://floridagators.com/sports/football/roster/1997,sources/1997/florida_1997.json
+1997,,FLORIDA,,,https://floridagators.com/sports/football/roster/1997,sources/1997/florida_official_1997.json
+1997,1997,FLORIDA,,,https://www.statmuse.com/cfb/team/florida-gators-322/roster/1997,sources/1997/florida_statmuse_1997.json
+1997,,FLORIDA,,,https://floridagators.com/sports/football/roster/1997,sources/1997/official_reparsed_florida_1997.json
+1997,,FLORIDA,,,https://floridagators.com/sports/football/roster/1997,sources/1997/probe_official_florida_1997.json
+1997,,FLORIDA ST.,,,https://www.nolefan.org/summary/f1997.html,sources/1997/florida_st_1997.json
+1997,1997,FLORIDA ST.,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/1997,sources/1997/florida_st_statmuse_1997.json
+1997,98,FLORIDA STATE,supplemental-exact,NoleFan historical reproduction of the 1997 Florida State media-guide roster,https://www.nolefan.org/summary/f1997.html,sources/1997/florida_state_1997_nolefan_media_guide_exact.json
+1997,1997,FLORIDA STATE,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/1997,sources/1997/florida_state_statmuse_1997.json
+1997,1997,FRESNO STATE,,,https://www.statmuse.com/cfb/team/fresno-state-bulldogs-130/roster/1997,sources/1997/fresno_state_statmuse_1997.json
+1997,1997,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1997,sources/1997/georgia_ncaa98.json
+1997,1997,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1997,sources/1997/georgia_statmuse_1997.json
+1997,1997,GEORGIA TECH,,,https://www.statmuse.com/cfb/team/georgia-tech-yellow-jackets-356/roster/1997,sources/1997/georgia_tech_ncaa98.json
+1997,,HARVARD,,,https://gocrimson.com/sports/football/roster/1997,sources/1997/probe_official_harvard_1997.json
+1997,1997,HAWAII,,,https://www.statmuse.com/cfb/team/hawaii-rainbow-warriors-388/roster/1997,sources/1997/hawaii_statmuse_1997.json
+1997,,HOUSTON,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/houston_conference_usa_1997.json
+1997,1997,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/1997,sources/1997/houston_ncaa98.json
+1997,1997,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/1997,sources/1997/houston_statmuse_1997.json
+1997,,IDAHO,rejected-unverified-season,REJECTED: URL no longer verifies the claimed historical season,https://govandals.com/sports/football/roster/1997,sources/1997/idaho_1997.json
+1997,,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/1997,sources/1997/batch_illinois_ncaa98.json
+1997,NCAA 98,ILLINOIS,,,https://fightingillini.com/sports/2015/7/18/football_alltimerosters_1975_1999,sources/1997/illinois_ncaa98.json
+1997,1997,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/1997,sources/1997/illinois_statmuse_1997.json
+1997,1997,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/1997,sources/1997/indiana_ncaa98.json
+1997,1997,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/1997,sources/1997/indiana_statmuse_1997.json
+1997,1997,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/1997,sources/1997/iowa_ncaa98.json
+1997,1997,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/1997,sources/1997/iowa_statmuse_1997.json
+1997,,IOWA STATE,,,https://cyclones.com/sports/football/roster/1997,sources/1997/iowa_state_1997.json
+1997,,IOWA STATE,,,https://cyclones.com/sports/football/roster/1997,sources/1997/official_reparsed_iowa_state_1997.json
+1997,1997,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/1997,sources/1997/kansas_ncaa98.json
+1997,1997,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/1997,sources/1997/kansas_statmuse_1997.json
+1997,1997,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/1997,sources/1997/kansas_state_ncaa98.json
+1997,1997,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/1997,sources/1997/kansas_state_statmuse_1997.json
+1997,1997,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/1997,sources/1997/kentucky_ncaa98.json
+1997,1997,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/1997,sources/1997/kentucky_statmuse_1997.json
+1997,1997,LOUISIANA TECH,,,https://www.statmuse.com/cfb/team/louisiana-tech-bulldogs-506/roster/1997,sources/1997/louisiana_tech_statmuse_1997.json
+1997,,LOUISVILLE,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/louisville_conference_usa_1997.json
+1997,1997,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/1997,sources/1997/louisville_ncaa98.json
+1997,1997,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/1997,sources/1997/louisville_statmuse_1997.json
+1997,,LSU,,,https://lsusports.net/sports/fb/roster/season/1997/,sources/1997/lsu_1997.json
+1997,1997,MARSHALL,,,https://www.statmuse.com/cfb/team/marshall-thundering-herd-536/roster/1997,sources/1997/marshall_statmuse_1997.json
+1997,NCAA 98,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/1997,sources/1997/maryland_ncaa98.json
+1997,1997,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/1997,sources/1997/maryland_statmuse_1997.json
+1997,,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/1997,sources/1997/batch_memphis_ncaa98.json
+1997,,MEMPHIS,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/memphis_conference_usa_1997.json
+1997,1997,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/1997,sources/1997/memphis_statmuse_1997.json
+1997,98,MIAMI,supplemental-exact,University of Miami Athletics official 1997 football roster,https://miamihurricanes.com/sports/football/roster/season/1997-98/,sources/1997/miami_1997_official_roster_exact.json
+1997,1997,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1997,sources/1997/miami_ncaa98.json
+1997,1997,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1997,sources/1997/miami_statmuse_1997.json
+1997,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1997,sources/1997/michigan_1997.json
+1997,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1997,sources/1997/probe_official_michigan_1997.json
+1997,1997,MICHIGAN STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1997,sources/1997/michigan_state_ncaa98.json
+1997,1997,MICHIGAN STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1997,sources/1997/michigan_state_statmuse_1997.json
+1997,98,MINNESOTA,supplemental-exact,University of Minnesota Athletics official 1997 football roster,https://gophersports.com/sports/football/roster/1997,sources/1997/minnesota_1997_official_roster_exact.json
+1997,1997,MINNESOTA,,,https://www.statmuse.com/cfb/team/1997-minnesota-golden-gophers-589/roster/1997,sources/1997/minnesota_ncaa98.json
+1997,1997,MINNESOTA,,,https://www.statmuse.com/cfb/team/minnesota-golden-gophers-589/roster/1997,sources/1997/minnesota_statmuse_1997.json
+1997,,MISSISSIPPI ST.,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/1997,sources/1997/batch_mississippi_st__ncaa98.json
+1997,,MISSOURI,,,https://mutigers.com/sports/football/roster/1997,sources/1997/missouri_1997.json
+1997,,MISSOURI,,,https://mutigers.com/sports/football/roster/1997,sources/1997/missouri_official_1997.json
+1997,1997,MISSOURI,,,https://www.statmuse.com/cfb/team/missouri-tigers-601/roster/1997,sources/1997/missouri_statmuse_1997.json
+1997,1997,N. ILLINOIS,,,https://www.statmuse.com/cfb/team/northern-illinois-huskies-683/roster/1997,sources/1997/n_illinois_statmuse_1997.json
+1997,1997,N. ILLINOIS,,,https://niuhuskies.com/sports/football/roster/1997,sources/1997/niu_ncaa98.json
+1997,98,N. ILLINOIS,supplemental-exact,official-athletics-roster-page,https://niuhuskies.com/sports/football/roster/1997,sources/1997/northern_illinois_1997_official_roster.json
+1997,1997,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/1997,sources/1997/n_c_state_statmuse_1997.json
+1997,1997,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/1997,sources/1997/nc_state_ncaa98.json
+1997,,NAVY,,,https://navysports.com/sports/football/roster/1997,sources/1997/navy_1997.json
+1997,1997,NAVY,,,https://www.statmuse.com/cfb/team/navy-midshipmen-986/roster/1997,sources/1997/navy_statmuse_1997.json
+1997,,NEBRASKA,,,https://huskers.com/sports/football/roster/season/1997,sources/1997/nebraska_1997.json
+1997,,NEVADA,,,https://nevadawolfpack.com/sports/football/roster/1997,sources/1997/nevada_1997.json
+1997,1997,NEVADA,,,https://www.statmuse.com/cfb/team/nevada-wolf-pack-637/roster/1997,sources/1997/nevada_statmuse_1997.json
+1997,98,NEW MEXICO,supplemental-exact,reputable tertiary exact-season roster,https://en.wikipedia.org/wiki/1997_New_Mexico_Lobos_football_team,sources/1997/new_mexico_1997_wikipedia.json
+1997,1997,NEW MEXICO,,,https://www.statmuse.com/cfb/team/new-mexico-lobos-645/roster/1997,sources/1997/new_mexico_statmuse_1997.json
+1997,1997,NEW MEXICO ST.,,,https://www.statmuse.com/cfb/team/new-mexico-state-aggies-647/roster/1997,sources/1997/new_mexico_st_statmuse_1997.json
+1997,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1997,sources/1997/north_carolina_1997.json
+1997,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1997,sources/1997/north_carolina_official_1997.json
+1997,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1997,sources/1997/official_reparsed_north_carolina_1997.json
+1997,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1997,sources/1997/probe_official_north_carolina_1997.json
+1997,1997,NORTH TEXAS,,,https://www.statmuse.com/cfb/team/north-texas-mean-green-677/roster/1997,sources/1997/north_texas_statmuse_1997.json
+1997,,NORTHEAST LA.,,,https://ulmwarhawks.com/sports/football/roster/1997,sources/1997/northeast_la__1997.json
+1997,98,NORTHWESTERN,supplemental-exact,Ohio State Athletics official 1997 gamebook starting lineup,https://ohiostatebuckeyes.com/documents/download/2023/6/30/1997-8-Northwestern-1.pdf,sources/1997/northwestern_1997_ohio_state_official_gamebook.json
+1997,1997,NORTHWESTERN,,,https://www.statmuse.com/cfb/team/northwestern-wildcats-694/roster/1997,sources/1997/northwestern_statmuse_1997.json
+1997,1997,NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1997,sources/1997/notre_dame_statmuse_1997.json
+1997,1997,OHIO,,,https://www.statmuse.com/cfb/team/ohio-bobcats-712/roster/1997,sources/1997/ohio_statmuse_1997.json
+1997,,OHIO STATE,,official_pdf_numerical_roster,https://ohiostatebuckeyes.com/documents/download/2023/5/20/1997_Roster.pdf,sources/1997/official_pdf_ohio_state_1997.json
+1997,,OHIO STATE,,,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ohiostatebuckeyes.com/documents/2023/5/20/1997_Roster.pdf?timestamp=20230520073612,sources/1997/ohio_state_1997.json
+1997,,OHIO STATE,,,https://ohiostatebuckeyes.com/documents/download/2023/5/20/1997_Roster.pdf,sources/1997/ohio_state_official_1997.json
+1997,1997,OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1997,sources/1997/ohio_state_statmuse_1997.json
+1997,,OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1997&sortby=number,sources/1997/oklahoma_1997.json
+1997,1997,OKLAHOMA,,,https://www.statmuse.com/cfb/team/oklahoma-sooners-715/roster/1997,sources/1997/oklahoma_statmuse_1997.json
+1997,1997,OKLAHOMA ST.,,,https://www.statmuse.com/cfb/team/oklahoma-state-cowboys-718/roster/1997,sources/1997/oklahoma_st__ncaa98.json
+1997,1997,OLE MISS,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/1997,sources/1997/ole_miss_ncaa98.json
+1997,98,OREGON,supplemental-exact,"University of Oregon Athletics official October 25, 1997 USC game book, Oregon traveling-squad roster (PDF page 28)",https://goducks.com/documents/download/2022/7/28/8-USC_Game_Book_10.25.97.pdf,sources/1997/oregon_1997_official_usc_gamebook_exact.json
+1997,1997,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/1997,sources/1997/oregon_ncaa98.json
+1997,1997,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/1997,sources/1997/oregon_statmuse_1997.json
+1997,1997,OREGON STATE,,,https://www.statmuse.com/cfb/team/oregon-state-beavers-725/roster/1997,sources/1997/oregon_state_statmuse_1997.json
+1997,,OREGON_STATE,,,https://www.statmuse.com/cfb/team/oregon-state-beavers-725/roster/1997,sources/1997/oregon_state_ncaa98.json
+1997,1997,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1997,sources/1997/penn_state_ncaa98.json
+1997,1997,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1997,sources/1997/penn_state_statmuse_1997.json
+1997,1997,PITT,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1997,sources/1997/pitt_ncaa98.json
+1997,1997,PITT,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1997,sources/1997/pitt_statmuse_1997.json
+1997,1997,PURDUE,,,,sources/1997/purdue_ncaa98.json
+1997,1997,PURDUE,,,https://www.statmuse.com/cfb/team/purdue-boilermakers-773/roster/1997,sources/1997/purdue_statmuse_1997.json
+1997,98,RICE,supplemental-exact,University of Texas Athletics official 1997 gamebook starting lineup,https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/97/ut-rice.htm,sources/1997/rice_1997_texas_official_gamebook.json
+1997,1997,RICE,,,https://www.statmuse.com/cfb/team/rice-owls-790/roster/1997,sources/1997/rice_statmuse_1997.json
+1997,1997,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/1997,sources/1997/rutgers_1997.json
+1997,1997,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/1997,sources/1997/rutgers_statmuse_1997.json
+1997,1997,SAN DIEGO ST.,,,https://www.statmuse.com/cfb/team/san-diego-state-aztecs-825/roster/1997,sources/1997/san_diego_st_statmuse_1997.json
+1997,1997,SAN JOSE STATE,,,https://www.statmuse.com/cfb/team/san-jos%C3%A9-state-spartans-828/roster/1997,sources/1997/san_jose_state_statmuse_1997.json
+1997,,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/1997,sources/1997/batch_smu_ncaa98.json
+1997,1997,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/1997,sources/1997/smu_statmuse_1997.json
+1997,1997,SOUTH CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/1997,sources/1997/south_carolina_ncaa98.json
+1997,1997,SOUTH CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/1997,sources/1997/south_carolina_statmuse_1997.json
+1997,,SOUTHERN MISS,rejected-garbled-ocr,REJECTED: OCR-garbled extraction from official conference guide,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/southern_miss_conference_usa_1997.json
+1997,1997,SOUTHERN MISS,,,https://www.statmuse.com/cfb/team/southern-miss-golden-eagles-874/roster/1997,sources/1997/southern_miss_statmuse_1997.json
+1997,1997,STANFORD,,,https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/1997,sources/1997/stanford_ncaa98.json
+1997,1997,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orangemen-935/roster/1997,sources/1997/syracuse_ncaa98.json
+1997,1997,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orange-935/roster/1997,sources/1997/syracuse_statmuse_1997.json
+1997,,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/1997,sources/1997/batch_tcu_ncaa98.json
+1997,1997,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/1997,sources/1997/tcu_statmuse_1997.json
+1997,1997,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/1997,sources/1997/temple_ncaa98.json
+1997,1997,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/1997,sources/1997/temple_statmuse_1997.json
+1997,,TENNESSEE,,,https://utsports.com/sports/football/roster/1997,sources/1997/official_reparsed_tennessee_1997.json
+1997,,TENNESSEE,,,https://utsports.com/sports/football/roster/1997,sources/1997/probe_official_tennessee_1997.json
+1997,,TENNESSEE,,,https://utsports.com/sports/football/roster/1997,sources/1997/tennessee_1997.json
+1997,,TENNESSEE,,,https://utsports.com/sports/football/roster/1997,sources/1997/tennessee_official_1997.json
+1997,1997,TENNESSEE,,,https://www.statmuse.com/cfb/team/tennessee-volunteers-942/roster/1997,sources/1997/tennessee_statmuse_1997.json
+1997,,TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/1997,sources/1997/batch_texas_ncaa98.json
+1997,1997,TEXAS,,,https://texaslonghorns.com/sports/2013/6/28/FB_1997_Roster,sources/1997/texas_ncaa98.json
+1997,1997,TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/1997,sources/1997/texas_statmuse_1997.json
+1997,1997,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-a%26m-aggies-944/roster/1997,sources/1997/texas_a_m_ncaa98.json
+1997,1997,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-a&m-aggies-944/roster/1997,sources/1997/texas_a_m_statmuse_1997.json
+1997,1997,TEXAS TECH,,,https://www.statmuse.com/cfb/team/texas-tech-red-raiders-956/roster/1997,sources/1997/texas_tech_ncaa98.json
+1997,1997,TEXAS TECH,,,https://www.statmuse.com/cfb/team/texas-tech-red-raiders-956/roster/1997,sources/1997/texas_tech_statmuse_1997.json
+1997,1997,TOLEDO,,,https://www.statmuse.com/cfb/team/toledo-rockets-967/roster/1997,sources/1997/toledo_ncaa98.json
+1997,98,TULANE,supplemental-exact,Conference USA official 1997 football guide spring-signees table,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/tulane_1997_conference_usa_signees.json
+1997,,TULANE,rejected-garbled-ocr,REJECTED: OCR-garbled extraction from official conference guide,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf,sources/1997/tulane_conference_usa_1997.json
+1997,1997,TULANE,,,https://www.statmuse.com/cfb/team/tulane-green-wave-978/roster/1997,sources/1997/tulane_statmuse_1997.json
+1997,1997,TULSA,,,https://www.statmuse.com/cfb/team/tulsa-golden-hurricane-979/roster/1997,sources/1997/tulsa_statmuse_1997.json
+1997,1997,UAB,,,https://www.statmuse.com/cfb/team/uab-blazers-12/roster/1997,sources/1997/uab_statmuse_1997.json
+1997,1997,UCF,,,https://www.statmuse.com/cfb/team/ucf-golden-knights-171/roster/1997,sources/1997/ucf_ncaa98.json
+1997,1997,UCF,,,https://www.statmuse.com/cfb/team/ucf-knights-171/roster/1997,sources/1997/ucf_statmuse_1997.json
+1997,1997,UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1997,sources/1997/ucla_ncaa98.json
+1997,,UNLV,,,https://unlvrebels.com/sports/football/roster/1997,sources/1997/unlv_1997.json
+1997,1997,UNLV,,,https://www.statmuse.com/cfb/team/unlv-rebels-636/roster/1997,sources/1997/unlv_statmuse_1997.json
+1997,1997,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1997,sources/1997/usc_ncaa98.json
+1997,1997,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1997,sources/1997/usc_statmuse_1997.json
+1997,1997,UTAH,,,https://collections.lib.utah.edu/details?id=769165,sources/1997/utah_ncaa98.json
+1997,,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/1997,sources/1997/batch_utah_state_ncaa98.json
+1997,1997,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/1997,sources/1997/utah_state_statmuse_1997.json
+1997,,UTEP,,,https://utepminers.com/sports/football/roster/1997,sources/1997/utep_1997.json
+1997,1997,UTEP,,,https://www.statmuse.com/cfb/team/utep-miners-960/roster/1997,sources/1997/utep_statmuse_1997.json
+1997,,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/1997,sources/1997/batch_vanderbilt_ncaa98.json
+1997,1997,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/1997,sources/1997/vanderbilt_statmuse_1997.json
+1997,1997,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/1997,sources/1997/virginia_ncaa98.json
+1997,1997,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/1997,sources/1997/virginia_statmuse_1997.json
+1997,1997,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/1997,sources/1997/virginia_tech_ncaa98.json
+1997,1997,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/1997,sources/1997/virginia_tech_statmuse_1997.json
+1997,1997,W. VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1997,sources/1997/w_virginia_statmuse_1997.json
+1997,98,W. VIRGINIA,supplemental-exact,"University of Notre Dame Archives, The Observer contemporaneous November 21, 1997 West Virginia roster table",https://archives.nd.edu/observer/1997-11-20_v31_058.pdf,sources/1997/west_virginia_1997_notre_dame_archives_exact.json
+1997,1997,WAKE FOREST,,,https://www.statmuse.com/cfb/team/wake-forest-demon-deacons-1014/roster/1997,sources/1997/wake_1997.json
+1997,1997,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1997,sources/1997/washington_ncaa98.json
+1997,1997,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1997,sources/1997/washington_statmuse_1997.json
+1997,1997,WASHINGTON ST.,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/1997,sources/1997/washington_st_ncaa98.json
+1997,1997,WASHINGTON ST.,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/1997,sources/1997/washington_st_statmuse_1997.json
+1997,98,WEST VIRGINIA,supplemental-exact,reputable tertiary exact-season roster,https://en.wikipedia.org/wiki/1997_West_Virginia_Mountaineers_football_team,sources/1997/west_virginia_1997_wikipedia.json
+1997,1997,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1997,sources/1997/west_virginia_ncaa98.json
+1997,1997,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1997,sources/1997/west_virginia_statmuse_1997.json
+1997,,WEST. MICHIGAN,,,https://wmubroncos.com/sports/football/roster/1997,sources/1997/west_michigan_1997.json
+1997,1997,WEST. MICHIGAN,,,https://www.statmuse.com/cfb/team/western-michigan-broncos-1049/roster/1997,sources/1997/west_michigan_statmuse_1997.json
+1997,1997,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1997,sources/1997/wisconsin_ncaa98.json
+1997,1997,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1997,sources/1997/wisconsin_statmuse_1997.json
+1997,1997,WYOMING,,,https://www.statmuse.com/cfb/team/wyoming-cowboys-1100/roster/1997,sources/1997/wyoming_statmuse_1997.json
+1998,1998,'98 TENNESSEE,,,https://www.statmuse.com/cfb/team/tennessee-volunteers-942/roster/1998 (historical label overlay),sources/1998/historical_98_tennessee.json
+1998,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1998,sources/1998/air_force_1998.json
+1998,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1998,sources/1998/air_force_official_1998.json
+1998,1998,AIR FORCE,,,https://www.statmuse.com/cfb/team/air-force-falcons-982/roster/1998,sources/1998/air_force_statmuse_1998.json
+1998,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1998,sources/1998/official_reparsed_air_force_1998.json
+1998,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1998,sources/1998/probe_official_air_force_1998.json
+1998,1998,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/1998,sources/1998/akron_ncaa99.json
+1998,1998,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1998,sources/1998/alabama_ncaa99.json
+1998,1998,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1998,sources/1998/alabama_statmuse_1998.json
+1998,1998,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/1998,sources/1998/arizona_ncaa99.json
+1998,1998,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/1998,sources/1998/arizona_statmuse_1998.json
+1998,1998,ARIZONA ST.,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1998,sources/1998/arizona_state_ncaa99.json
+1998,99,ARKANSAS,supplemental-exact,Arkansas Athletics official 1998 Arkansas vs. Tennessee football game book,https://arkansasrazorbacks.com/stats/football/1998/09.pdf,sources/1998/arkansas_1998_official_tennessee_gamebook_exact.json
+1998,1998,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1998,sources/1998/arkansas_ncaa99.json
+1998,1998,ARKANSAS ST.,,,https://www.statmuse.com/cfb/team/arkansas-state-red-wolves-39/roster/1998,sources/1998/arkansas_state_ncaa99.json
+1998,,ARKANSAS STATE,,,https://astateredwolves.com/sports/football/roster/1998,sources/1998/arkansas_state_1998.json
+1998,1998,ARMY,,,https://www.statmuse.com/cfb/team/army-black-knights-985/roster/1998,sources/1998/army_statmuse_1998.json
+1998,1998,ASU,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1998,sources/1998/asu_statmuse_1998.json
+1998,,AUBURN,,,https://auburntigers.com/sports/football/roster/season/1998,sources/1998/auburn_1998.json
+1998,,AUBURN,,,https://auburntigers.com/sports/football/roster/1998,sources/1998/auburn_official_1998.json
+1998,,AUBURN,,,https://auburntigers.com/sports/football/roster/1998,sources/1998/official_reparsed_auburn_1998.json
+1998,1998,BALL STATE,,,https://www.statmuse.com/cfb/team/ball-state-cardinals-61/roster/1998,sources/1998/ball_state_statmuse_1998.json
+1998,1998,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/1998,sources/1998/baylor_ncaa99.json
+1998,1998,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/1998,sources/1998/baylor_statmuse_1998.json
+1998,,BETHUNE-COOKMAN,,,https://bcuathletics.com/sports/football/roster/1998,sources/1998/probe_official_bethune_cookman_1998.json
+1998,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1998,sources/1998/boise_state_1998.json
+1998,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1998,sources/1998/boise_state_official_1998.json
+1998,1998,BOISE STATE,,,https://www.statmuse.com/cfb/team/boise-state-broncos-94/roster/1998,sources/1998/boise_state_statmuse_1998.json
+1998,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1998,sources/1998/official_reparsed_boise_state_1998.json
+1998,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1998,sources/1998/probe_official_boise_state_1998.json
+1998,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1998,sources/1998/boston_college_1998.json
+1998,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1998,sources/1998/boston_college_official_1998.json
+1998,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1998,sources/1998/official_reparsed_boston_college_1998.json
+1998,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1998,sources/1998/probe_official_boston_college_1998.json
+1998,1998,BOWL. GREEN,,,https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/1998,sources/1998/bowling_green_ncaa99.json
+1998,99,BYU,supplemental-exact,BYU Athletics official 1998 football roster,https://byucougars.com/sports/football/roster/season/1998,sources/1998/byu_1998_official_roster_exact.json
+1998,1998,BYU,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/1998,sources/1998/byu_ncaa99.json
+1998,1998,BYU,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/1998,sources/1998/byu_statmuse_1998.json
+1998,1998,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/1998,sources/1998/california_ncaa99.json
+1998,1998,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/1998,sources/1998/california_statmuse_1998.json
+1998,1998,CENT. MICH.,,,https://www.statmuse.com/cfb/team/central-michigan-chippewas-172/roster/1998,sources/1998/cent_mich_statmuse_1998.json
+1998,1998,CENT. MICH.,,,https://www.statmuse.com/cfb/team/toledo-rockets-967/roster/1998,sources/1998/central_mich_ncaa99.json
+1998,1998,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/1998,sources/1998/cincinnati_ncaa99.json
+1998,1998,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/1998,sources/1998/cincinnati_statmuse_1998.json
+1998,1998,CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/1998,sources/1998/clemson_ncaa99.json
+1998,,COLORADO,,,https://cubuffs.com/sports/football/roster/1998,sources/1998/colorado_1998.json
+1998,,COLORADO,,,https://cubuffs.com/sports/football/roster/1998,sources/1998/colorado_official_1998.json
+1998,1998,COLORADO,,,https://www.statmuse.com/cfb/team/colorado-buffaloes-211/roster/1998,sources/1998/colorado_statmuse_1998.json
+1998,,COLORADO,,,https://cubuffs.com/sports/football/roster/1998,sources/1998/official_reparsed_colorado_1998.json
+1998,,COLORADO,,,https://cubuffs.com/sports/football/roster/1998,sources/1998/probe_official_colorado_1998.json
+1998,99,COLORADO ST.,supplemental-exact,contemporaneous Colorado State football numerical roster archive (RamLine),https://1998.ramline.com/sports/football/1998/roster.html,sources/1998/colorado_state_1998_ramline_exact.json
+1998,1998,COLORADO STATE,,,https://csurams.com/documents/2022/1/24/1998_Media_Guide.pdf?id=22992,sources/1998/colorado_state_ncaa99.json
+1998,,CORNELL,,,https://cornellbigred.com/sports/football/roster/1998-99,sources/1998/cornell_official_1998.json
+1998,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1998,sources/1998/dartmouth_official_1998_v2.json
+1998,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1998,sources/1998/dartmouth_official_1998.json
+1998,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1998,sources/1998/official_reparsed_dartmouth_1998.json
+1998,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1998,sources/1998/probe_official_dartmouth_1998.json
+1998,1998,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/1998,sources/1998/duke_ncaa99.json
+1998,1998,E. CAROLINA,,,https://www.statmuse.com/cfb/team/east-carolina-pirates-275/roster/1998,sources/1998/e_carolina_statmuse_1998.json
+1998,1998,EAST. MICH.,,,https://www.statmuse.com/cfb/team/eastern-michigan-eagles-284/roster/1998,sources/1998/east_mich_statmuse_1998.json
+1998,1998,FLA. ST.,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/1998,sources/1998/fla_st_statmuse_1998.json
+1998,,FLORIDA,,,https://floridagators.com/sports/football/roster/1998,sources/1998/florida_1998.json
+1998,,FLORIDA,,,https://floridagators.com/sports/football/roster/1998,sources/1998/florida_official_1998.json
+1998,1998,FLORIDA,,,https://www.statmuse.com/cfb/team/florida-gators-322/roster/1998,sources/1998/florida_statmuse_1998.json
+1998,,FLORIDA,,,https://floridagators.com/sports/football/roster/1998,sources/1998/official_reparsed_florida_1998.json
+1998,,FLORIDA,,,https://floridagators.com/sports/football/roster/1998,sources/1998/probe_official_florida_1998.json
+1998,,FLORIDA ST.,,,https://www.nolefan.org/summary/f1998.html,sources/1998/florida_st_1998.json
+1998,1998,FLORIDA ST.,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/1998,sources/1998/florida_st_ncaa99.json
+1998,1998,FLORIDA STATE,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/1998,sources/1998/florida_state_statmuse_1998.json
+1998,1998,FRESNO STATE,,,https://gobulldogs.com/news/1999/6/21/1998_depth_chart.aspx,sources/1998/fresno_state_ncaa99.json
+1998,1998,FRESNO STATE,,,https://www.statmuse.com/cfb/team/fresno-state-bulldogs-130/roster/1998,sources/1998/fresno_state_statmuse_1998.json
+1998,1998,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1998,sources/1998/georgia_ncaa99.json
+1998,1998,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1998,sources/1998/georgia_statmuse_1998.json
+1998,1998,GEORGIA TECH,,,https://www.statmuse.com/cfb/team/georgia-tech-yellow-jackets-356/roster/1998,sources/1998/georgia_tech_ncaa99.json
+1998,,HARVARD,,,https://gocrimson.com/sports/football/roster/1998,sources/1998/harvard_official_1998.json
+1998,,HARVARD,,,https://gocrimson.com/sports/football/roster/1998,sources/1998/official_reparsed_harvard_1998.json
+1998,,HARVARD,,,https://gocrimson.com/sports/football/roster/1998,sources/1998/probe_official_harvard_1998.json
+1998,1998,HAWAII,,,https://www.statmuse.com/cfb/team/hawaii-rainbow-warriors-388/roster/1998,sources/1998/hawaii_statmuse_1998.json
+1998,1998,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/1998,sources/1998/houston_ncaa99.json
+1998,1998,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/1998,sources/1998/houston_statmuse_1998.json
+1998,,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/1998,sources/1998/batch_illinois_ncaa99.json
+1998,NCAA 99,ILLINOIS,,,https://fightingillini.com/sports/2015/7/18/football_alltimerosters_1975_1999,sources/1998/illinois_ncaa99.json
+1998,1998,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/1998,sources/1998/illinois_statmuse_1998.json
+1998,1998,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/1998,sources/1998/indiana_ncaa99.json
+1998,1998,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/1998,sources/1998/iowa_ncaa99.json
+1998,1998,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/1998,sources/1998/iowa_statmuse_1998.json
+1998,1998,IOWA STATE,,,https://cyclones.com/sports/football/roster/1998,sources/1998/iowa_state_ncaa99.json
+1998,1998,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/1998,sources/1998/kansas_ncaa99.json
+1998,1998,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/1998,sources/1998/kansas_statmuse_1998.json
+1998,1998,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/1998,sources/1998/kansas_state_ncaa99.json
+1998,1998,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/1998,sources/1998/kansas_state_statmuse_1998.json
+1998,1998,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/1998,sources/1998/kentucky_ncaa99.json
+1998,1998,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/1998,sources/1998/kentucky_statmuse_1998.json
+1998,1998,LA. TECH,,,https://www.statmuse.com/cfb/team/louisiana-tech-bulldogs-506/roster/1998,sources/1998/la_tech_statmuse_1998.json
+1998,99,LOUISVILLE,supplemental-exact,Louisville Athletics official 1998 football guide roster (PDF pages 48-49),https://gocards.com/documents/download/2022/10/12/New_folder_Footballl_1998.pdf,sources/1998/louisville_1998_official_roster_exact.json
+1998,1998,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/1998,sources/1998/louisville_ncaa99.json
+1998,1998,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/1998,sources/1998/louisville_statmuse_1998.json
+1998,,LSU,,,https://lsusports.net/sports/fb/roster/season/1998/,sources/1998/lsu_1998.json
+1998,1998,LSU,,,https://www.statmuse.com/cfb/team/lsu-tigers-505/roster/1998,sources/1998/lsu_statmuse_1998.json
+1998,1998,MARSHALL,,,https://www.statmuse.com/cfb/team/marshall-thundering-herd-536/roster/1998,sources/1998/marshall_statmuse_1998.json
+1998,NCAA 99,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/1998,sources/1998/maryland_ncaa99.json
+1998,1998,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/1998,sources/1998/maryland_statmuse_1998.json
+1998,,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/1998,sources/1998/batch_memphis_ncaa99.json
+1998,1998,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1998,sources/1998/miami_ncaa99.json
+1998,1998,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1998,sources/1998/miami_statmuse_1998.json
+1998,1998,MICH STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1998,sources/1998/mich_state_statmuse_1998.json
+1998,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1998,sources/1998/michigan_1998.json
+1998,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1998,sources/1998/michigan_official_1998.json
+1998,1998,MICHIGAN,,,https://www.statmuse.com/cfb/team/michigan-wolverines-573/roster/1998,sources/1998/michigan_statmuse_1998.json
+1998,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1998,sources/1998/official_reparsed_michigan_1998.json
+1998,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1998,sources/1998/probe_official_michigan_1998.json
+1998,99,MICHIGAN ST.,supplemental-exact,Michigan State Athletics official 1998 spring football numerical roster,https://msuspartans.com/news/1999/6/21/1998_spring_football_information,sources/1998/michigan_state_1998_official_spring_roster.json
+1998,1998,MICHIGAN STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1998,sources/1998/michigan_state_ncaa99.json
+1998,99,MINNESOTA,supplemental-exact,University of Minnesota Athletics official 1998 football roster,https://gophersports.com/sports/football/roster/1998,sources/1998/minnesota_1998_official_roster_exact.json
+1998,1998,MINNESOTA,,,https://www.statmuse.com/cfb/team/1997-minnesota-golden-gophers-589/roster/1998,sources/1998/minnesota_ncaa99.json
+1998,1998,MINNESOTA,,,https://www.statmuse.com/cfb/team/minnesota-golden-gophers-589/roster/1998,sources/1998/minnesota_statmuse_1998.json
+1998,1998,MISS. STATE,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/1998,sources/1998/miss_state_ncaa99.json
+1998,1998,MISS. STATE,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/1998,sources/1998/miss_state_statmuse_1998.json
+1998,1998,MISSISSIPPI,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/1998,sources/1998/mississippi_ncaa99.json
+1998,1998,MISSISSIPPI,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/1998,sources/1998/mississippi_statmuse_1998.json
+1998,,MISSISSIPPI ST.,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/1998,sources/1998/batch_mississippi_st__ncaa99.json
+1998,,MISSOURI,,,https://mutigers.com/sports/football/roster/1998,sources/1998/missouri_1998.json
+1998,1998,N. ILLINOIS,,,https://www.statmuse.com/cfb/team/northern-illinois-huskies-683/roster/1998,sources/1998/n_illinois_statmuse_1998.json
+1998,99,N. ILLINOIS,supplemental-exact,official-athletics-roster-page,https://niuhuskies.com/sports/football/roster/1998,sources/1998/northern_illinois_1998_official_roster.json
+1998,1998,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/1998,sources/1998/n_c_state_statmuse_1998.json
+1998,1998,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/1998,sources/1998/nc_state_ncaa99.json
+1998,1998,NAVY,,,https://www.statmuse.com/cfb/team/navy-midshipmen-986/roster/1998,sources/1998/navy_statmuse_1998.json
+1998,1998,NEBRASKA,,,https://www.statmuse.com/cfb/team/nebraska-cornhuskers-634/roster/1998,sources/1998/nebraska_ncaa99.json
+1998,1998,NEBRASKA,,,https://www.statmuse.com/cfb/team/nebraska-cornhuskers-634/roster/1998,sources/1998/nebraska_statmuse_1998.json
+1998,1998,NEVADA,,,https://www.statmuse.com/cfb/team/nevada-wolf-pack-637/roster/1998,sources/1998/nevada_statmuse_1998.json
+1998,1998,NEW MEX. ST.,,,https://www.statmuse.com/cfb/team/new-mexico-state-aggies-647/roster/1998,sources/1998/new_mex_st_statmuse_1998.json
+1998,1998,NEW MEXICO,,,https://www.statmuse.com/cfb/team/new-mexico-lobos-645/roster/1998,sources/1998/new_mexico_statmuse_1998.json
+1998,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1998,sources/1998/north_carolina_1998.json
+1998,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1998,sources/1998/north_carolina_official_1998.json
+1998,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1998,sources/1998/official_reparsed_north_carolina_1998.json
+1998,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1998,sources/1998/probe_official_north_carolina_1998.json
+1998,1998,NORTH TEXAS,,,https://www.statmuse.com/cfb/team/north-texas-mean-green-677/roster/1998,sources/1998/north_texas_statmuse_1998.json
+1998,1998,NORTHWESTERN,,,https://www.statmuse.com/cfb/team/northwestern-wildcats-694/roster/1998,sources/1998/northwestern_statmuse_1998.json
+1998,1998,NOTRE DAME,,,https://fightingirish.com/wp-content/uploads/2022/05/1998-NDFB-Baylor-Final-Stats.pdf,sources/1998/notre_dame_ncaa99.json
+1998,1998,NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1998,sources/1998/notre_dame_statmuse_1998.json
+1998,1998,OHIO,,,https://www.statmuse.com/cfb/team/ohio-bobcats-712/roster/1998,sources/1998/ohio_statmuse_1998.json
+1998,1998,OHIO ST.,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1998,sources/1998/ohio_st_statmuse_1998.json
+1998,99,OHIO STATE,supplemental-exact,official athletics exact-season roster PDF,https://ohiostatebuckeyes.com/documents/download/2023/5/20/1998_Roster-1.pdf,sources/1998/ohio_state_1998_official_roster.json
+1998,1998,OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1998,sources/1998/ohio_state_ncaa99.json
+1998,1998,OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1998,sources/1998/ohio_state_statmuse_1998.json
+1998,,OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1998&sortby=number,sources/1998/oklahoma_1998.json
+1998,1998,OKLAHOMA ST.,,,https://www.statmuse.com/cfb/team/oklahoma-state-cowboys-718/roster/1998,sources/1998/oklahoma_state_ncaa99.json
+1998,99,OLE MISS,supplemental-exact,Ole Miss Athletics official 1998 football depth chart,https://olemisssports.com/news/1999/6/21/1998_ole_miss_football_depth_chart,sources/1998/ole_miss_1998_official_depth_chart.json
+1998,1998,OLE MISS,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/1998,sources/1998/ole_miss_statmuse_1998.json
+1998,1998,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/1998,sources/1998/oregon_ncaa99.json
+1998,1998,OREGON STATE,,,https://www.statmuse.com/cfb/team/oregon-state-beavers-725/roster/1998,sources/1998/oregon_state_ncaa99.json
+1998,1998,OREGON STATE,,,https://www.statmuse.com/cfb/team/oregon-state-beavers-725/roster/1998,sources/1998/oregon_state_statmuse_1998.json
+1998,1998,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1998,sources/1998/penn_state_ncaa99.json
+1998,1998,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1998,sources/1998/penn_state_statmuse_1998.json
+1998,1998,PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1998,sources/1998/pittsburgh_ncaa99.json
+1998,1998,PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1998,sources/1998/pittsburgh_statmuse_1998.json
+1998,1998,PURDUE,,,https://www.statmuse.com/cfb/team/purdue-boilermakers-773/roster/1998,sources/1998/purdue_ncaa99.json
+1998,1998,RICE,,,https://riceowls.com/sports/2018/8/7/1998-alphabetical-roster-football,sources/1998/rice_ncaa99.json
+1998,1998,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/1998,sources/1998/rutgers_1998.json
+1998,1998,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/1998,sources/1998/rutgers_statmuse_1998.json
+1998,1998,S. CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/1998,sources/1998/s_carolina_statmuse_1998.json
+1998,1998,S. CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/1998,sources/1998/south_carolina_ncaa99.json
+1998,1998,S.D. STATE,,,https://www.statmuse.com/cfb/team/san-diego-state-aztecs-825/roster/1998,sources/1998/s_d_state_statmuse_1998.json
+1998,1998,SAN JOSE ST.,,,https://www.statmuse.com/cfb/team/san-jos%C3%A9-state-spartans-828/roster/1998,sources/1998/san_jose_st_statmuse_1998.json
+1998,,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/1998,sources/1998/batch_smu_ncaa99.json
+1998,1998,SOUTH. MISS,,,https://www.statmuse.com/cfb/team/southern-miss-golden-eagles-874/roster/1998,sources/1998/south_miss_statmuse_1998.json
+1998,1998,STANFORD,,,https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/1998,sources/1998/stanford_ncaa99.json
+1998,1998,STANFORD,,,https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/1998,sources/1998/stanford_statmuse_1998.json
+1998,1998,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orangemen-935/roster/1998,sources/1998/syracuse_ncaa99.json
+1998,1998,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orange-935/roster/1998,sources/1998/syracuse_statmuse_1998.json
+1998,,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/1998,sources/1998/batch_tcu_ncaa99.json
+1998,,TCU,,,https://gofrogs.com/sports/football/roster/1998,sources/1998/official_reparsed_tcu_1998.json
+1998,,TCU,,,https://gofrogs.com/sports/football/roster/1998,sources/1998/probe_official_tcu_1998.json
+1998,99,TCU,supplemental-exact,TCU Athletics official numerical roster,https://gofrogs.com/sports/football/roster/1998,sources/1998/tcu_1998_official_roster_exact.json
+1998,1998,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/1998,sources/1998/temple_ncaa99.json
+1998,1998,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/1998,sources/1998/temple_statmuse_1998.json
+1998,,TENNESSEE,,,https://utsports.com/sports/football/roster/1998,sources/1998/probe_official_tennessee_1998.json
+1998,99,TENNESSEE,supplemental-exact,University of Tennessee Athletics official numerical roster,https://utsports.com/sports/football/roster/1998,sources/1998/tennessee_1998_official_roster_exact.json
+1998,1998,TENNESSEE,,,https://www.statmuse.com/cfb/team/tennessee-volunteers-942/roster/1998,sources/1998/tennessee_ncaa99.json
+1998,,TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/1998,sources/1998/batch_texas_ncaa99.json
+1998,1998,TEXAS,,,https://texaslonghorns.com/sports/2013/6/28/FB_1998_Roster,sources/1998/texas_ncaa99.json
+1998,,TEXAS A&M,,,https://12thman.com/sports/football/roster/1998,sources/1998/official_reparsed_texas_am_1998.json
+1998,1998,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-a&m-aggies-944/roster/1998,sources/1998/texas_a_m_statmuse_1998.json
+1998,1998,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-am-aggies-944/roster/1998,sources/1998/texas_am_ncaa99.json
+1998,,TEXAS A&M,,,https://12thman.com/sports/football/roster/season/1998,sources/1998/texas_am_official_1998.json
+1998,1998,TEXAS TECH,,,https://www.statmuse.com/cfb/team/texas-tech-red-raiders-956/roster/1998,sources/1998/texas_tech_ncaa99.json
+1998,1998,TOLEDO,,,https://www.statmuse.com/cfb/team/toledo-rockets-967/roster/1998,sources/1998/toledo_statmuse_1998.json
+1998,1998,TULANE,,,https://www.statmuse.com/cfb/team/tulane-green-wave-978/roster/1998,sources/1998/tulane_statmuse_1998.json
+1998,1998,TULSA,,,https://www.statmuse.com/cfb/team/tulsa-golden-hurricane-979/roster/1998,sources/1998/tulsa_statmuse_1998.json
+1998,1998,UAB,,,https://www.statmuse.com/cfb/team/uab-blazers-12/roster/1998,sources/1998/uab_statmuse_1998.json
+1998,1998,UCF,,,https://www.statmuse.com/cfb/team/ucf-golden-knights-171/roster/1998,sources/1998/ucf_ncaa99.json
+1998,1998,UCF,,,https://www.statmuse.com/cfb/team/ucf-knights-171/roster/1998,sources/1998/ucf_statmuse_1998.json
+1998,1998,UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1998,sources/1998/ucla_ncaa99.json
+1998,99,UNC,supplemental-exact,University of North Carolina Athletics official 1998 football roster,https://goheels.com/sports/football/roster/1998,sources/1998/north_carolina_1998_official_roster_exact.json
+1998,99,UNC,supplemental-exact,University of North Carolina Athletics official 1998 football roster,https://goheels.com/sports/football/roster/1998,sources/1998/unc_1998_official_roster_exact.json
+1998,1998,UNC,,,https://www.statmuse.com/cfb/team/north-carolina-tar-heels-665/roster/1998,sources/1998/unc_statmuse_1998.json
+1998,1998,UNLV,,,https://www.statmuse.com/cfb/team/unlv-rebels-636/roster/1998,sources/1998/unlv_statmuse_1998.json
+1998,1998,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1998,sources/1998/usc_ncaa99.json
+1998,1998,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1998,sources/1998/usc_statmuse_1998.json
+1998,,UTAH,,,https://www.statmuse.com/cfb/team/utah-utes-993/roster/1998,sources/1998/batch_utah_ncaa99.json
+1998,,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/1998,sources/1998/batch_utah_state_ncaa99.json
+1998,1998,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/1998,sources/1998/utah_state_statmuse_1998.json
+1998,1998,UTEP,,,https://www.statmuse.com/cfb/team/utep-miners-960/roster/1998,sources/1998/utep_statmuse_1998.json
+1998,,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/1998,sources/1998/batch_vanderbilt_ncaa99.json
+1998,1998,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/1998,sources/1998/virginia_ncaa99.json
+1998,1998,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/1998,sources/1998/virginia_statmuse_1998.json
+1998,1998,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/1998,sources/1998/virginia_tech_ncaa99.json
+1998,1998,W. MICHIGAN,,,https://www.statmuse.com/cfb/team/western-michigan-broncos-1049/roster/1998,sources/1998/w_michigan_statmuse_1998.json
+1998,1998,W. VA.,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1998,sources/1998/w_va_statmuse_1998.json
+1998,1998,WAKE FOREST,,,https://www.statmuse.com/cfb/team/wake-forest-demon-deacons-1014/roster/1998,sources/1998/wake_1998.json
+1998,1998,WASH.,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1998,sources/1998/wash_statmuse_1998.json
+1998,1998,WASH. ST.,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/1998,sources/1998/wash_st_statmuse_1998.json
+1998,1998,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1998,sources/1998/washington_ncaa99.json
+1998,1998,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1998,sources/1998/washington_statmuse_1998.json
+1998,1998,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1998,sources/1998/west_virginia_ncaa99.json
+1998,1998,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1998,sources/1998/west_virginia_statmuse_1998.json
+1998,1998,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1998,sources/1998/wisconsin_ncaa99.json
+1998,1998,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1998,sources/1998/wisconsin_statmuse_1998.json
+1998,1998,WYOMING,,,https://www.statmuse.com/cfb/team/wyoming-cowboys-1100/roster/1998,sources/1998/wyoming_statmuse_1998.json
+1999,2000,'99 FLORIDA ST.,,reputable historical archive transcribing 1999 FSU media guide,https://www.nolefan.org/summary/f1999.html,sources/1999/historical_fsu_1999_nolefan_media_guide.json
+1999,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1999,sources/1999/air_force_1999.json
+1999,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1999,sources/1999/air_force_official_1999.json
+1999,1999,AIR FORCE,,,https://www.statmuse.com/cfb/team/air-force-falcons-982/roster/1999,sources/1999/air_force_statmuse_1999.json
+1999,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1999,sources/1999/official_reparsed_air_force_1999.json
+1999,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/1999,sources/1999/probe_official_air_force_1999.json
+1999,1999,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/1999,sources/1999/akron_ncaa2000.json
+1999,1999,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/1999,sources/1999/akron_statmuse_1999.json
+1999,1999,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/1999,sources/1999/alabama_statmuse_1999.json
+1999,2000,ALABAMA,,ESPN contemporaneous September 1999 numerical roster,https://a.espncdn.com/ncf/s/1999/0929/85619.html,sources/1999/espn_alabama_1999_numerical_roster.json
+1999,1999,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/1999,sources/1999/arizona_ncaa2000.json
+1999,1999,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/1999,sources/1999/arizona_statmuse_1999.json
+1999,1999,ARIZONA ST.,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/1999,sources/1999/arizona_state_ncaa2000.json
+1999,1999,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1999,sources/1999/arkansas_ncaa2000.json
+1999,1999,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1999,sources/1999/arkansas_statmuse_1999.json
+1999,1999,ARKANSAS ST.,,,https://www.statmuse.com/cfb/team/arkansas-state-red-wolves-39/roster/1999,sources/1999/arkansas_state_ncaa2000.json
+1999,,ARKANSAS STATE,,,https://astateredwolves.com/sports/football/roster/1999,sources/1999/arkansas_state_1999.json
+1999,,ARMY,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/army_official_1999.json
+1999,1999,ARMY,,,https://www.statmuse.com/cfb/team/army-black-knights-985/roster/1999,sources/1999/army_statmuse_1999.json
+1999,,AUBURN,,,https://auburntigers.com/sports/football/roster/season/1999,sources/1999/auburn_1999.json
+1999,,AUBURN,,,https://auburntigers.com/sports/football/roster/1999,sources/1999/auburn_official_1999.json
+1999,1999,AUBURN,,,https://www.statmuse.com/cfb/team/auburn-tigers-48/roster/1999,sources/1999/auburn_statmuse_1999.json
+1999,,AUBURN,,,https://auburntigers.com/sports/football/roster/1999,sources/1999/official_reparsed_auburn_1999.json
+1999,2000,BALL STATE,,"Ball State University Libraries, Cardinal Recap 1999-2000 official football roster",https://dmr.bsu.edu/digital/collection/CrdRcpPb/id/6836 | https://dmr.bsu.edu/digital/collection/CrdRcpPb/id/6837,sources/1999/ball_state_1999_official_cardinal_recap_roster.json
+1999,1999,BALL STATE,,,https://www.statmuse.com/cfb/team/ball-state-cardinals-61/roster/1999,sources/1999/ball_state_statmuse_1999.json
+1999,2000,BAYLOR,supplemental-exact,Baylor Athletics official 1999 football numerical roster,https://baylorbears.com/news/2000/6/27/1999_Football_Roster,sources/1999/baylor_1999_official_numerical_roster_exact.json
+1999,1999,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/1999,sources/1999/baylor_ncaa2000.json
+1999,1999,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/1999,sources/1999/baylor_statmuse_1999.json
+1999,2000,BETH COOKMAN,,Bethune-Cookman University Athletics official 1999 football roster,https://bcuathletics.com/sports/football/roster/1999,sources/1999/bethune_cookman_1999_official_roster.json
+1999,,BETHUNE-COOKMAN,,,https://bcuathletics.com/sports/football/roster/1999,sources/1999/probe_official_bethune_cookman_1999.json
+1999,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1999,sources/1999/boise_state_1999.json
+1999,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1999,sources/1999/boise_state_official_1999.json
+1999,1999,BOISE STATE,,,https://www.statmuse.com/cfb/team/boise-state-broncos-94/roster/1999,sources/1999/boise_state_statmuse_1999.json
+1999,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1999,sources/1999/official_reparsed_boise_state_1999.json
+1999,,BOISE STATE,,,https://broncosports.com/sports/football/roster/1999,sources/1999/probe_official_boise_state_1999.json
+1999,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1999,sources/1999/boston_college_1999.json
+1999,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1999,sources/1999/boston_college_official_1999.json
+1999,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1999,sources/1999/official_reparsed_boston_college_1999.json
+1999,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/1999,sources/1999/probe_official_boston_college_1999.json
+1999,1999,BOWL. GREEN,,,https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/1999,sources/1999/bowling_green_ncaa2000.json
+1999,1999,BUFFALO,,,https://www.statmuse.com/cfb/team/colorado-buffaloes-211/roster/1999,sources/1999/buffalo_statmuse_1999.json
+1999,1999,BYU,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/1999,sources/1999/byu_ncaa2000.json
+1999,1999,BYU,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/1999,sources/1999/byu_statmuse_1999.json
+1999,1999,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/1999,sources/1999/california_ncaa2000.json
+1999,1999,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/1999,sources/1999/california_statmuse_1999.json
+1999,1999,CENT. MICH.,,,https://www.statmuse.com/cfb/team/central-michigan-chippewas-172/roster/1999,sources/1999/cent_mich_statmuse_1999.json
+1999,1999,CENT. MICH.,,,https://www.statmuse.com/cfb/team/toledo-rockets-967/roster/1999,sources/1999/central_mich_ncaa2000.json
+1999,2000,CENT. MICH.,supplemental-exact,archived contemporaneous Central Michigan Athletics numerical roster (revised 1999-09-03),https://geocities.ws/cmufootball/99roster.html,sources/1999/central_michigan_1999_archived_official_roster.json
+1999,1999,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/1999,sources/1999/cincinnati_ncaa2000.json
+1999,,CINCINNATI,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/cincinnati_official_1999.json
+1999,1999,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/1999,sources/1999/cincinnati_statmuse_1999.json
+1999,1999,CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/1999,sources/1999/clemson_ncaa2000.json
+1999,,COLORADO,,,https://cubuffs.com/sports/football/roster/1999,sources/1999/colorado_1999.json
+1999,,COLORADO,,,https://cubuffs.com/sports/football/roster/1999,sources/1999/colorado_official_1999.json
+1999,1999,COLORADO,,,https://www.statmuse.com/cfb/team/colorado-buffaloes-211/roster/1999,sources/1999/colorado_statmuse_1999.json
+1999,,COLORADO,,,https://cubuffs.com/sports/football/roster/1999,sources/1999/official_reparsed_colorado_1999.json
+1999,,COLORADO,,,https://cubuffs.com/sports/football/roster/1999,sources/1999/probe_official_colorado_1999.json
+1999,1999,COLORADO STATE,,,https://csurams.com/documents/2022/1/26/1999_Media_Guide.pdf?id=23004,sources/1999/colorado_state_ncaa2000.json
+1999,,CORNELL,,,https://cornellbigred.com/sports/football/roster/1999-2000,sources/1999/cornell_official_1999.json
+1999,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1999,sources/1999/dartmouth_official_1999_v2.json
+1999,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1999,sources/1999/dartmouth_official_1999.json
+1999,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1999,sources/1999/official_reparsed_dartmouth_1999.json
+1999,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/1999,sources/1999/probe_official_dartmouth_1999.json
+1999,2000,DELAWARE ST.,,"Delaware State University Athletics official September 25, 1999 Delaware State vs. Bucknell gamebook",https://static.dsuhornets.com/custompages/statistics/football1999/9-25-99.htm,sources/1999/delaware_state_1999_official_gamebook.json
+1999,1999,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/1999,sources/1999/duke_ncaa2000.json
+1999,1999,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/1999,sources/1999/duke_statmuse_1999.json
+1999,1999,E. CAROLINA,,,https://www.statmuse.com/cfb/team/east-carolina-pirates-275/roster/1999,sources/1999/e_carolina_statmuse_1999.json
+1999,,EAST CAROLINA,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/east_carolina_official_1999.json
+1999,1999,EAST. MICH.,,,https://www.statmuse.com/cfb/team/eastern-michigan-eagles-284/roster/1999,sources/1999/east_mich_statmuse_1999.json
+1999,2000,EAST. MICH.,supplemental-exact,official-athletics-roster-page,https://emueagles.com/sports/football/roster/1999,sources/1999/eastern_michigan_1999_official_roster.json
+1999,,EAST. MICH.,,,https://emueagles.com/sports/football/roster/1999,sources/1999/eastern_michigan_official_1999.json
+1999,,EAST. MICHIGAN,,,https://emueagles.com/sports/football/roster/1999,sources/1999/eastern_michigan_official_exact_1999.json
+1999,1999,EAST. MICHIGAN,,,https://emueagles.com/sports/football/roster/1999,sources/1999/emu_ncaa2000.json
+1999,,EASTERN MICHIGAN,,,https://emueagles.com/sports/football/roster/1999,sources/1999/official_reparsed_eastern_michigan_1999.json
+1999,,EASTERN MICHIGAN,,,https://emueagles.com/sports/football/roster/1999,sources/1999/probe_official_eastern_michigan_1999.json
+1999,,FLORIDA,,,https://floridagators.com/sports/football/roster/1999,sources/1999/florida_1999.json
+1999,,FLORIDA,,,https://floridagators.com/sports/football/roster/1999,sources/1999/florida_official_1999.json
+1999,,FLORIDA,,,https://floridagators.com/sports/football/roster/1999,sources/1999/official_reparsed_florida_1999.json
+1999,,FLORIDA,,,https://floridagators.com/sports/football/roster/1999,sources/1999/probe_official_florida_1999.json
+1999,1999,FLORIDA A&M,,official 1999 game participation report,https://static.famuathletics.com/stats/football/1999/miami.htm,sources/1999/official_famu_1999_miami_participation.json
+1999,1999,FLORIDA A&M,,official 1999 game participation reports,https://static.famuathletics.com/custompages/stats/football/1999/howard.htm,sources/1999/official_famu_1999_participation_multi.json
+1999,,FLORIDA ST.,,,https://www.nolefan.org/summary/f1999.html,sources/1999/florida_st_1999.json
+1999,1999,FLORIDA STATE,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/1999,sources/1999/florida_state_statmuse_1999.json
+1999,1999,FRESNO STATE,,,https://www.statmuse.com/cfb/team/fresno-state-bulldogs-130/roster/1999,sources/1999/fresno_state_statmuse_1999.json
+1999,,FRESNO STATE,,official_depth_chart_partial,https://gobulldogs.com/news/1999/6/21/football_depth_chart.aspx,sources/1999/official_depth_chart_fresno_state_1999.json
+1999,1999,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/1999,sources/1999/georgia_ncaa2000.json
+1999,1999,GEORGIA TECH,,,https://www.statmuse.com/cfb/team/georgia-tech-yellow-jackets-356/roster/1999,sources/1999/georgia_tech_statmuse_1999.json
+1999,,HARVARD,,,https://gocrimson.com/sports/football/roster/1999,sources/1999/harvard_official_1999.json
+1999,,HARVARD,,,https://gocrimson.com/sports/football/roster/1999,sources/1999/official_reparsed_harvard_1999.json
+1999,,HARVARD,,,https://gocrimson.com/sports/football/roster/1999,sources/1999/probe_official_harvard_1999.json
+1999,2000,HAWAII,,Honolulu Star-Bulletin contemporaneous University of Hawaii 1999 preseason depth-chart coverage,https://archives.starbulletin.com/1999/09/03/special/story3.html | https://archives.starbulletin.com/1999/09/03/special/story5.html,sources/1999/hawaii_1999_starbulletin_depth_chart.json
+1999,1999,HAWAII,,,https://www.statmuse.com/cfb/team/hawaii-rainbow-warriors-388/roster/1999,sources/1999/hawaii_statmuse_1999.json
+1999,1999,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/1999,sources/1999/houston_ncaa2000.json
+1999,,HOUSTON,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/houston_official_1999.json
+1999,1999,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/1999,sources/1999/houston_statmuse_1999.json
+1999,2000,HOWARD,,"Florida A&M Athletics official October 9, 1999 Florida A&M at Howard gamebook",https://static.famuathletics.com/custompages/stats/football/1999/howard.htm,sources/1999/howard_1999_famu_official_gamebook.json
+1999,2000,IDAHO,rejected-cross-source,REJECTED: cross-source construction (not eligible for strict roster naming),https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/govandals.com/documents/2026/5/16/Football_Record_Book_2026__GOOD__88_.pdf | https://wsucougars.com/news/1999/9/18/207859963,sources/1999/idaho_1999_official_cross_source.json
+1999,,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/1999,sources/1999/batch_illinois_ncaa2000.json
+1999,NCAA 2000,ILLINOIS,,,https://fightingillini.com/sports/2015/7/18/football_alltimerosters_1975_1999,sources/1999/illinois_ncaa2000.json
+1999,1999,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/1999,sources/1999/indiana_ncaa2000.json
+1999,1999,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/1999,sources/1999/indiana_statmuse_1999.json
+1999,1999,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/1999,sources/1999/iowa_ncaa2000.json
+1999,1999,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/1999,sources/1999/iowa_statmuse_1999.json
+1999,,IOWA STATE,,,https://www.statmuse.com/cfb/team/iowa-state-cyclones-433/roster/1999,sources/1999/batch_iowa_state_ncaa2000.json
+1999,1999,IOWA STATE,,,https://www.statmuse.com/cfb/team/iowa-state-cyclones-433/roster/1999,sources/1999/iowa_state_statmuse_1999.json
+1999,1999,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/1999,sources/1999/kansas_ncaa2000.json
+1999,,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/1999,sources/1999/batch_kansas_state_ncaa2000.json
+1999,1999,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/1999,sources/1999/kansas_state_statmuse_1999.json
+1999,1999,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/1999,sources/1999/kentucky_ncaa2000.json
+1999,1999,LA. TECH,,,https://www.statmuse.com/cfb/team/louisiana-tech-bulldogs-506/roster/1999,sources/1999/la_tech_statmuse_1999.json
+1999,2000,LA. TECH,supplemental-exact,official-athletics-gamebook-and-depth-chart,https://latechsports.com/sports/football/stats/1999/florida-state/boxscore/1799; https://usctrojans.com/news/1999/11/22/football_closes_1999_season_friday,sources/1999/louisiana_tech_1999_official_roster.json
+1999,2000,LOUISIANA LAFAYETTE,,"Louisiana Tech Athletics official October 2, 1999 Louisiana-Lafayette gamebook",https://latechsports.com/sports/football/stats/1999/louisiana-lafayette/boxscore/1803,sources/1999/louisiana_lafayette_1999_latech_gamebook.json
+1999,1999,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/1999,sources/1999/louisville_ncaa2000.json
+1999,,LOUISVILLE,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/louisville_official_1999.json
+1999,1999,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/1999,sources/1999/louisville_statmuse_1999.json
+1999,,LSU,,,https://lsusports.net/sports/fb/roster/season/1999/,sources/1999/lsu_1999.json
+1999,1999,MARSHALL,,,https://www.statmuse.com/cfb/team/marshall-thundering-herd-536/roster/1999,sources/1999/marshall_statmuse_1999.json
+1999,2000,MARSHALL,,Clemson University Libraries contemporaneous 1999 game program,https://open.clemson.edu/fball_prgms/258/,sources/1999/official_marshall_1999_clemson_program_full.json
+1999,2000,MARSHALL,,Clemson University Libraries contemporaneous 1999 game program,https://open.clemson.edu/fball_prgms/258/,sources/1999/official_marshall_1999_clemson_program_starters.json
+1999,NCAA 2000,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/1999,sources/1999/maryland_ncaa2000.json
+1999,1999,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/1999,sources/1999/maryland_statmuse_1999.json
+1999,,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/1999,sources/1999/batch_memphis_ncaa2000.json
+1999,,MEMPHIS,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/memphis_official_1999.json
+1999,1999,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/1999,sources/1999/memphis_statmuse_1999.json
+1999,,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1999,sources/1999/batch_miami_ncaa2000.json
+1999,2000,MIAMI,supplemental-exact,University of Miami Athletics official 1999 football roster,https://miamihurricanes.com/sports/football/roster/season/1999-00/,sources/1999/miami_1999_official_roster_exact.json
+1999,1999,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/1999,sources/1999/miami_statmuse_1999.json
+1999,2000,MIAMI UNIV.,supplemental-exact,Miami University Athletics historical football feature,https://miamiredhawks.com/news/2014/9/4/Touchdown_Travis_A_Legend_on_the_Gridiron,sources/1999/miami_ohio_1999_official_feature_exact.json
+1999,2000,MIAMI UNIV.,,Miami University Athletics official football history,https://miamiredhawks.com/news/2014/9/4/Touchdown_Travis_A_Legend_on_the_Gridiron,sources/1999/miami_university_1999_prentice_official.json
+1999,2000,MIAMI UNIV.,supplemental-exact,reputable tertiary exact-season roster,https://en.wikipedia.org/wiki/1999_Miami_RedHawks_football_team,sources/1999/miami_university_1999_wikipedia.json
+1999,2000,MICHIGAN,supplemental-exact,University of Michigan Bentley Historical Library official 1999 football roster database,https://bentley.umich.edu/athdept/rosters/search.php?data=football&find=FIND&sortby=lastname%2C+firstname%2C+year&year=1999&year_option=equals,sources/1999/michigan_1999_bentley_historical_library_exact.json
+1999,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1999,sources/1999/michigan_1999.json
+1999,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1999,sources/1999/michigan_official_1999.json
+1999,1999,MICHIGAN,,,https://www.statmuse.com/cfb/team/michigan-wolverines-573/roster/1999,sources/1999/michigan_statmuse_1999.json
+1999,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1999,sources/1999/official_reparsed_michigan_1999.json
+1999,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/1999,sources/1999/probe_official_michigan_1999.json
+1999,1999,MICHIGAN STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1999,sources/1999/michigan_state_ncaa2000.json
+1999,1999,MID TENN ST,,,https://www.statmuse.com/cfb/team/middle-tennessee-blue-raiders-576/roster/1999,sources/1999/mid_tenn_st_statmuse_1999.json
+1999,,MINNESOTA,,,https://gophersports.com/sports/football/roster/1999,sources/1999/minnesota_1999.json
+1999,1999,MINNESOTA,,,https://www.statmuse.com/cfb/team/1997-minnesota-golden-gophers-589/roster/1999,sources/1999/minnesota_ncaa2000.json
+1999,,MINNESOTA,,,https://gophersports.com/sports/football/roster/1999,sources/1999/official_reparsed_minnesota_1999.json
+1999,1999,MISS. STATE,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/1999,sources/1999/miss_state_statmuse_1999.json
+1999,1999,MISS. STATE,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/1999,sources/1999/miss_state2_ncaa2000.json
+1999,,MISSOURI,,,https://mutigers.com/sports/football/roster/1999,sources/1999/missouri_1999.json
+1999,1999,N. ILLINOIS,,,https://www.statmuse.com/cfb/team/northern-illinois-huskies-683/roster/1999,sources/1999/n_illinois_statmuse_1999.json
+1999,2000,N. ILLINOIS,supplemental-exact,official-athletics-roster-page,https://niuhuskies.com/sports/football/roster/1999,sources/1999/northern_illinois_1999_official_roster.json
+1999,1999,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/1999,sources/1999/n_c_state_statmuse_1999.json
+1999,1999,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/1999,sources/1999/nc_state_ncaa2000.json
+1999,2000,NAVY,,Notre Dame Archives contemporaneous Observer Irish Insider 1999 Navy roster,https://archives.nd.edu/observer/v33/1999-10-29_v33_041.pdf,sources/1999/navy_1999_notre_dame_archives_roster.json
+1999,1999,NAVY,,,https://www.statmuse.com/cfb/team/navy-midshipmen-986/roster/1999,sources/1999/navy_statmuse_1999.json
+1999,2000,NE LOUISIANA,,University of Minnesota Athletics official 1999 Louisiana-Monroe gamebook,https://gophersports.com/news/2006/4/17/minnesota_ul_monroe_1999_fb_box_score,sources/1999/northeast_louisiana_1999_minnesota_gamebook.json
+1999,1999,NEBRASKA,,,https://www.statmuse.com/cfb/team/nebraska-cornhuskers-634/roster/1999,sources/1999/nebraska_ncaa2000.json
+1999,2000,NEVADA,supplemental-exact,Wikipedia season roster,https://en.wikipedia.org/wiki/1999_Nevada_Wolf_Pack_football_team#Roster,sources/1999/nevada_1999_wikipedia_roster.json
+1999,1999,NEVADA,,,https://www.statmuse.com/cfb/team/nevada-wolf-pack-637/roster/1999,sources/1999/nevada_statmuse_1999.json
+1999,1999,NEW MEX. ST.,,,https://www.statmuse.com/cfb/team/new-mexico-state-aggies-647/roster/1999,sources/1999/new_mex_st_statmuse_1999.json
+1999,1999,NEW MEXICO,,,https://www.statmuse.com/cfb/team/new-mexico-lobos-645/roster/1999,sources/1999/new_mexico_statmuse_1999.json
+1999,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1999,sources/1999/north_carolina_1999.json
+1999,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1999,sources/1999/north_carolina_official_1999.json
+1999,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1999,sources/1999/official_reparsed_north_carolina_1999.json
+1999,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/1999,sources/1999/probe_official_north_carolina_1999.json
+1999,2000,NORTH TEXAS,rejected-cross-source,REJECTED: cross-source construction (not eligible for strict roster naming),https://static.lsusports.net/assets/docs/fb/99stats/ls02.htm | https://www.sports-reference.com/cfb/schools/north-texas/1999-roster.html | https://meangreensports.com/sports/football/schedule/1999,sources/1999/north_texas_1999_lsu_gamebook_sports_reference.json
+1999,1999,NORTH TEXAS,,,https://www.statmuse.com/cfb/team/north-texas-mean-green-677/roster/1999,sources/1999/north_texas_statmuse_1999.json
+1999,2000,NORTHERN ILLINOIS,,Northern Illinois University official archived 1999 football roster,https://niuhuskies.com/sports/football/roster/1999,sources/1999/official_niu_1999_roster.json
+1999,,NORTHWESTERN,,,https://www.statmuse.com/cfb/team/2000-northwestern-wildcats-694/roster/1999,sources/1999/batch_northwestern_ncaa2000.json
+1999,1999,NORTHWESTERN,,,https://www.statmuse.com/cfb/team/northwestern-wildcats-694/roster/1999,sources/1999/northwestern_statmuse_1999.json
+1999,NCAA 2000,NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1999,sources/1999/notre_dame_ncaa2000.json
+1999,1999,NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1999,sources/1999/notre_dame_statmuse_1999.json
+1999,2000,OHIO,,Ohio State Athletics official 1999 Ohio University vs. Ohio State gamebook,https://ohiostatebuckeyes.com/news/1999/9/18/ohio-state-football-box-score-ohio-state-football-box-score,sources/1999/ohio_1999_ohio_state_gamebook.json
+1999,1999,OHIO,,,https://www.statmuse.com/cfb/team/ohio-bobcats-712/roster/1999,sources/1999/ohio_statmuse_1999.json
+1999,1999,OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/1999,sources/1999/ohio_state_ncaa2000.json
+1999,,OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=1999&sortby=number,sources/1999/oklahoma_1999.json
+1999,1999,OKLAHOMA,,,https://www.statmuse.com/cfb/team/oklahoma-sooners-715/roster/1999,sources/1999/oklahoma_statmuse_1999.json
+1999,1999,OKLAHOMA ST.,,,https://www.statmuse.com/cfb/team/oklahoma-state-cowboys-718/roster/1999,sources/1999/oklahoma_state_ncaa2000.json
+1999,1999,OLE MISS,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/1999,sources/1999/ole_miss_ncaa2000.json
+1999,1999,OLE MISS,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/1999,sources/1999/ole_miss_statmuse_1999.json
+1999,1999,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/1999,sources/1999/oregon_ncaa2000.json
+1999,1999,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/1999,sources/1999/oregon_statmuse_1999.json
+1999,1999,OREGON STATE,,,https://www.statmuse.com/cfb/team/oregon-state-beavers-725/roster/1999,sources/1999/oregon_state_statmuse_1999.json
+1999,1999,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1999,sources/1999/penn_state_ncaa2000.json
+1999,1999,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/1999,sources/1999/penn_state_statmuse_1999.json
+1999,2000,PITTSBURGH,supplemental-exact,"University of Notre Dame Archives, The Observer contemporaneous November 12, 1999 Pittsburgh roster table",https://archives.nd.edu/Observer/1999-11-12_v33_051.pdf,sources/1999/pittsburgh_1999_notre_dame_archives_exact.json
+1999,1999,PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1999,sources/1999/pittsburgh_ncaa2000.json
+1999,1999,PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/1999,sources/1999/pittsburgh_statmuse_1999.json
+1999,2000,PRINCETON,,Princeton Athletics official November 1999 final-week depth chart,https://goprincetontigers.com/news/1999/11/16/737743,sources/1999/princeton_1999_official_depth_chart.json
+1999,1999,PURDUE,,,https://www.statmuse.com/cfb/team/purdue-boilermakers-773/roster/1999,sources/1999/purdue_ncaa2000.json
+1999,1999,PURDUE,,,https://www.statmuse.com/cfb/team/purdue-boilermakers-773/roster/1999,sources/1999/purdue_statmuse_1999.json
+1999,2000,RICE,,Official TCU Athletics 1999 Rice gamebook cross-checked with Sports-Reference 1999 roster and Rice Athletics schedule,https://gofrogs.com/sports/football/stats/1999/rice/boxscore/4048 | https://www.sports-reference.com/cfb/schools/rice/1999-roster.html | https://riceowls.com/sports/football/schedule/1999,sources/1999/rice_1999_tcu_gamebook_sports_reference.json
+1999,1999,RICE,,,https://www.statmuse.com/cfb/team/rice-owls-790/roster/1999,sources/1999/rice_statmuse_1999.json
+1999,1999,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/1999,sources/1999/rutgers_1999.json
+1999,1999,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/1999,sources/1999/rutgers_statmuse_1999.json
+1999,1999,S. CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/1999,sources/1999/s_carolina_statmuse_1999.json
+1999,1999,S. CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/1999,sources/1999/south_carolina_ncaa2000.json
+1999,1999,S.D. STATE,,,https://www.statmuse.com/cfb/team/san-diego-state-aztecs-825/roster/1999,sources/1999/s_d_state_statmuse_1999.json
+1999,2000,S.D. STATE,supplemental-exact,official-university-media-guide,https://openprairie.sdstate.edu/football-guides/48/,sources/1999/south_dakota_state_1999_official_media_guide.json
+1999,1999,SAN JOSE ST.,,,https://www.statmuse.com/cfb/team/san-jos%C3%A9-state-spartans-828/roster/1999,sources/1999/san_jose_st_statmuse_1999.json
+1999,2000,SAN JOSE ST.,,San Francisco Chronicle/SFGATE contemporaneous numerical roster; 1999 season corroborated by SJSU Athletics archive,https://www.sfgate.com/sports/article/san-jose-state-roster-2910563.php | https://sjsuspartans.com/news/2018/08/03/1999-composite-schedule,sources/1999/san_jose_state_1999_sfgate_roster.json
+1999,,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/1999,sources/1999/batch_smu_ncaa2000.json
+1999,1999,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/1999,sources/1999/smu_statmuse_1999.json
+1999,,SOUTHERN MISS,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/southern_miss_official_1999.json
+1999,1999,SOUTHERN MISS,,,https://www.statmuse.com/cfb/team/southern-miss-golden-eagles-874/roster/1999,sources/1999/southern_miss_statmuse_1999.json
+1999,1999,STANFORD,,,https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/1999,sources/1999/stanford_ncaa2000.json
+1999,1999,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orangemen-935/roster/1999,sources/1999/syracuse_ncaa2000.json
+1999,,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/1999,sources/1999/batch_tcu_ncaa2000.json
+1999,,TCU,,,https://gofrogs.com/sports/football/roster/1999,sources/1999/official_reparsed_tcu_1999.json
+1999,,TCU,,,https://gofrogs.com/sports/football/roster/1999,sources/1999/probe_official_tcu_1999.json
+1999,1999,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/1999,sources/1999/tcu_statmuse_1999.json
+1999,1999,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/1999,sources/1999/temple_ncaa2000.json
+1999,1999,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/1999,sources/1999/temple_statmuse_1999.json
+1999,,TENNESSEE,,,https://www.statmuse.com/cfb/team/tennessee-volunteers-942/roster/1999,sources/1999/batch_tennessee_ncaa2000.json
+1999,,TENNESSEE,,,https://utsports.com/sports/football/roster/1999,sources/1999/probe_official_tennessee_1999.json
+1999,1999,TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/1999,sources/1999/texas_ncaa2000.json
+1999,,TEXAS A&M,,,https://12thman.com/sports/football/roster/1999,sources/1999/official_reparsed_texas_am_1999.json
+1999,1999,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-am-aggies-944/roster/1999,sources/1999/texas_am_ncaa2000.json
+1999,,TEXAS A&M,,,https://12thman.com/sports/football/roster/season/1999,sources/1999/texas_am_official_1999.json
+1999,1999,TEXAS TECH,,,https://www.statmuse.com/cfb/team/texas-tech-red-raiders-956/roster/1999,sources/1999/texas_tech_ncaa2000.json
+1999,1999,TOLEDO,,,https://www.statmuse.com/cfb/team/toledo-rockets-967/roster/1999,sources/1999/toledo_statmuse_1999.json
+1999,1999,TULANE,,,https://tulanegreenwave.com/news/1999/6/21/Tulane_Football_1999_Quick_Facts,sources/1999/tulane_ncaa2000.json
+1999,,TULANE,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/tulane_official_1999.json
+1999,1999,TULSA,,,https://www.statmuse.com/cfb/team/tulsa-golden-hurricane-979/roster/1999,sources/1999/tulsa_statmuse_1999.json
+1999,,UAB,,,https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf,sources/1999/uab_official_1999.json
+1999,1999,UAB,,,https://www.statmuse.com/cfb/team/uab-blazers-12/roster/1999,sources/1999/uab_statmuse_1999.json
+1999,1999,UCF,,,https://www.statmuse.com/cfb/team/ucf-golden-knights-171/roster/1999,sources/1999/ucf_ncaa2000.json
+1999,1999,UCF,,,https://www.statmuse.com/cfb/team/ucf-knights-171/roster/1999,sources/1999/ucf_statmuse_1999.json
+1999,,UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1999,sources/1999/batch_ucla_ncaa2000.json
+1999,1999,UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/1999,sources/1999/ucla_statmuse_1999.json
+1999,2000,UNLV,,San Diego State Athletics official November 1999 UNLV depth chart,https://goaztecs.com/news/1999/11/15/football-on-road-for-final-time-in-99,sources/1999/unlv_1999_sdsu_depth_chart.json
+1999,1999,UNLV,,,https://www.statmuse.com/cfb/team/unlv-rebels-636/roster/1999,sources/1999/unlv_statmuse_1999.json
+1999,1999,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1999,sources/1999/usc_ncaa2000.json
+1999,1999,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/1999,sources/1999/usc_statmuse_1999.json
+1999,,UTAH,,,https://www.statmuse.com/cfb/team/utah-utes-993/roster/1999,sources/1999/batch_utah_ncaa2000.json
+1999,,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/1999,sources/1999/batch_utah_state_ncaa2000.json
+1999,1999,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/1999,sources/1999/utah_state_statmuse_1999.json
+1999,1999,UTEP,,,https://www.statmuse.com/cfb/team/utep-miners-960/roster/1999,sources/1999/utep_statmuse_1999.json
+1999,,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/1999,sources/1999/batch_vanderbilt_ncaa2000.json
+1999,1999,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/1999,sources/1999/vanderbilt_statmuse_1999.json
+1999,1999,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/1999,sources/1999/virginia_ncaa2000.json
+1999,1999,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/1999,sources/1999/virginia_statmuse_1999.json
+1999,1999,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/1999,sources/1999/virginia_tech_ncaa2000.json
+1999,1999,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/1999,sources/1999/virginia_tech_statmuse_1999.json
+1999,1999,WAKE FOREST,,,https://www.statmuse.com/cfb/team/wake-forest-demon-deacons-1014/roster/1999,sources/1999/wake_1999.json
+1999,1999,WASH. ST.,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/1999,sources/1999/wash_st_statmuse_1999.json
+1999,2000,WASHINGTON,supplemental-exact,University of Washington Athletics historical 1999 football roster,https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/washington.sidearmsports.com/documents/2020/3/3/1991_2000_UW_FB_Rosters.pdf,sources/1999/washington_1999_official_roster_exact.json
+1999,1999,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1999,sources/1999/washington_ncaa2000.json
+1999,1999,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1999,sources/1999/washington_statmuse_1999.json
+1999,1999,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/1999,sources/1999/washington2_ncaa2000.json
+1999,,WASHINGTON STATE,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/1999,sources/1999/batch_washington_state_ncaa2000.json
+1999,1999,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1999,sources/1999/west_virginia_ncaa2000.json
+1999,1999,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/1999,sources/1999/west_virginia_statmuse_1999.json
+1999,,WESTERN MICHIGAN,,,https://www.statmuse.com/cfb/team/western-michigan-broncos-1049/roster/1999,sources/1999/batch_western_michigan_ncaa2000.json
+1999,2000,WISCONSIN,,Wisconsin Athletics official 1999 numerical roster PDF,https://uwbadgers.com/documents/download/2019/8/15/1999_Football_Roster_001.pdf,sources/1999/official_wisconsin_1999_roster_pdf.json
+1999,1999,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1999,sources/1999/wisconsin_ncaa2000.json
+1999,2000,WYOMING,,University of Wyoming Athletics official 1999 football depth chart,https://gowyo.com/news/2016/6/29/5773f067e4b0bdd131abf95d_131478159141437571,sources/1999/wyoming_1999_official_depth_chart.json
+1999,1999,WYOMING,,,https://www.statmuse.com/cfb/team/wyoming-cowboys-1100/roster/1999,sources/1999/wyoming_statmuse_1999.json
+2000,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/2000,sources/2000/air_force_2000.json
+2000,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/2000,sources/2000/air_force_official_2000.json
+2000,2000,AIR FORCE,,,https://www.statmuse.com/cfb/team/air-force-falcons-982/roster/2000,sources/2000/air_force_statmuse_2000.json
+2000,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/2000,sources/2000/official_reparsed_air_force_2000.json
+2000,,AIR FORCE,,,https://goairforcefalcons.com/sports/football/roster/2000,sources/2000/probe_official_air_force_2000.json
+2000,2000,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/2000,sources/2000/akron_ncaa2001.json
+2000,2000,AKRON,,,https://www.statmuse.com/cfb/team/akron-zips-7/roster/2000,sources/2000/akron_statmuse_2000.json
+2000,2000,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/2000,sources/2000/alabama_ncaa2001.json
+2000,2000,ALABAMA,,,https://www.statmuse.com/cfb/team/alabama-crimson-tide-8/roster/2000,sources/2000/alabama_statmuse_2000.json
+2000,2001,ALABAMA STATE,,"Troy University Athletics official September 16, 2000 Alabama State vs. Troy State gamebook",https://static.troytrojans.com/custompages/stats/fb/2000/game3.htm,sources/2000/alabama_state_2000_troy_official_gamebook.json
+2000,2000,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/2000,sources/2000/arizona_ncaa2001.json
+2000,,ARIZONA,,,https://arizonawildcats.com/sports/2013/4/18/208224696,sources/2000/arizona_official_2000.json
+2000,2000,ARIZONA,,,https://www.statmuse.com/cfb/team/arizona-wildcats-37/roster/2000,sources/2000/arizona_statmuse_2000.json
+2000,,ARIZONA,,,https://arizonawildcats.com/sports/football/roster/2000,sources/2000/probe_official_arizona_2000.json
+2000,2000,ARIZONA STATE,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/2000,sources/2000/arizona_state_ncaa2001.json
+2000,2000,ARIZONA STATE,,,https://www.statmuse.com/cfb/team/arizona-state-sun-devils-38/roster/2000,sources/2000/arizona_state_statmuse_2000.json
+2000,2000,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/2000,sources/2000/arkansas_ncaa2001.json
+2000,2000,ARKANSAS,,,https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/2000,sources/2000/arkansas_statmuse_2000.json
+2000,,ARKANSAS STATE,,,https://astateredwolves.com/sports/football/roster/2000,sources/2000/arkansas_state_2000.json
+2000,2000,ARKANSAS STATE,,,https://www.statmuse.com/cfb/team/arkansas-state-red-wolves-39/roster/2000,sources/2000/arkansas_state_ncaa2001.json
+2000,2000,ARKANSAS STATE,,,https://www.statmuse.com/cfb/team/arkansas-state-red-wolves-39/roster/2000,sources/2000/arkansas_state_statmuse_2000.json
+2000,,ARMY,,,https://conferenceusa.com/news/2000/6/27/Army_Football_Roster.aspx,sources/2000/army_conference_usa_2000.json
+2000,2000,ARMY,,,https://www.statmuse.com/cfb/team/army-black-knights-985/roster/2000,sources/2000/army_ncaa2001.json
+2000,2000,ARMY,,,https://www.statmuse.com/cfb/team/army-black-knights-985/roster/2000,sources/2000/army_statmuse_2000.json
+2000,,AUBURN,,,https://auburntigers.com/sports/football/roster/season/2000,sources/2000/auburn_2000.json
+2000,,AUBURN,,,https://auburntigers.com/sports/football/roster/2000,sources/2000/auburn_official_2000.json
+2000,2000,AUBURN,,,https://www.statmuse.com/cfb/team/auburn-tigers-48/roster/2000,sources/2000/auburn_statmuse_2000.json
+2000,,AUBURN,,,https://auburntigers.com/sports/football/roster/2000,sources/2000/official_reparsed_auburn_2000.json
+2000,2000,BALL STATE,,,https://www.statmuse.com/cfb/team/2000-ball-state-cardinals-61/roster/2000,sources/2000/ball_state_ncaa2001.json
+2000,2000,BALL STATE,,,https://www.statmuse.com/cfb/team/ball-state-cardinals-61/roster/2000,sources/2000/ball_state_statmuse_2000.json
+2000,2000,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/2000,sources/2000/baylor_ncaa2001.json
+2000,2000,BAYLOR,,,https://www.statmuse.com/cfb/team/baylor-bears-68/roster/2000,sources/2000/baylor_statmuse_2000.json
+2000,,BETH COOKMAN,,,https://bcuathletics.com/sports/football/roster/2000,sources/2000/bethune_cookman_ncaa2001.json
+2000,,BETHUNE-COOKMAN,,,https://bcuathletics.com/sports/football/roster/2000,sources/2000/bethune_cookman_official_2000.json
+2000,,BETHUNE-COOKMAN,,,https://bcuathletics.com/sports/football/roster/2000,sources/2000/probe_official_bethune_cookman_2000.json
+2000,,BOISE STATE,,,https://broncosports.com/sports/football/roster/2000,sources/2000/boise_state_2000.json
+2000,,BOISE STATE,,,https://broncosports.com/sports/football/roster/2000,sources/2000/boise_state_official_2000.json
+2000,,BOISE STATE,,,https://broncosports.com/sports/football/roster/2000,sources/2000/official_reparsed_boise_state_2000.json
+2000,,BOISE STATE,,,https://broncosports.com/sports/football/roster/2000,sources/2000/probe_official_boise_state_2000.json
+2000,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/2000,sources/2000/boston_college_2000.json
+2000,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/2000,sources/2000/boston_college_official_2000.json
+2000,2000,BOSTON COLLEGE,,,https://www.statmuse.com/cfb/team/boston-college-eagles-95/roster/2000,sources/2000/boston_college_statmuse_2000.json
+2000,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/2000,sources/2000/official_reparsed_boston_college_2000.json
+2000,,BOSTON COLLEGE,,,https://bceagles.com/sports/football/roster/2000,sources/2000/probe_official_boston_college_2000.json
+2000,2000,BOWLING GREEN,,,https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/2000,sources/2000/bowling_green_ncaa2001.json
+2000,2000,BOWLING GREEN,,,https://www.statmuse.com/cfb/team/bowling-green-falcons-99/roster/2000,sources/2000/bowling_green_statmuse_2000.json
+2000,2001,BRIGHAM YOUNG,supplemental-exact,BYU Athletics official 2000 football roster,https://byucougars.com/sports/football/roster/season/2000,sources/2000/brigham_young_2000_official_roster_exact.json
+2000,2000,BRIGHAM YOUNG,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/2000,sources/2000/brigham_young_statmuse_2000.json
+2000,2000,BRIGHAM YOUNG,,,https://www.statmuse.com/cfb/team/byu-cougars-106/roster/2000,sources/2000/byu_ncaa2001.json
+2000,2000,BUFFALO,,,https://www.statmuse.com/cfb/team/buffalo-bulls-116/roster/2000,sources/2000/buffalo_ncaa2001.json
+2000,2000,BUFFALO,,,https://www.statmuse.com/cfb/team/colorado-buffaloes-211/roster/2000,sources/2000/buffalo_statmuse_2000.json
+2000,2000,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/2000,sources/2000/california_ncaa2001.json
+2000,2000,CALIFORNIA,,,https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/2000,sources/2000/california_statmuse_2000.json
+2000,2000,CENTRAL FLORIDA,,,https://www.statmuse.com/cfb/team/ucf-golden-knights-171/roster/2000,sources/2000/ucf_ncaa2001.json
+2000,2000,CENTRAL MICHIGAN,,,https://www.statmuse.com/cfb/team/central-michigan-chippewas-172/roster/2000,sources/2000/central_mich_ncaa2001.json
+2000,2000,CENTRAL MICHIGAN,,,https://www.statmuse.com/cfb/team/central-michigan-chippewas-172/roster/2000,sources/2000/central_michigan_statmuse_2000.json
+2000,,CINCINNATI,,,https://conferenceusa.com/news/2000/6/27/Cincinnati_Football_Roster.aspx,sources/2000/cincinnati_conference_usa_2000.json
+2000,2000,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/2000,sources/2000/cincinnati_ncaa2001.json
+2000,2000,CINCINNATI,,,https://www.statmuse.com/cfb/team/cincinnati-bearcats-191/roster/2000,sources/2000/cincinnati_statmuse_2000.json
+2000,2000,CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/2000,sources/2000/clemson_ncaa2001.json
+2000,2000,CLEMSON,,,https://www.statmuse.com/cfb/team/clemson-tigers-202/roster/2000,sources/2000/clemson_statmuse_2000.json
+2000,,COLORADO,,,https://cubuffs.com/sports/football/roster/2000,sources/2000/colorado_2000.json
+2000,,COLORADO,,,https://cubuffs.com/sports/football/roster/2000,sources/2000/colorado_official_2000.json
+2000,2000,COLORADO,,,https://www.statmuse.com/cfb/team/colorado-buffaloes-211/roster/2000,sources/2000/colorado_statmuse_2000.json
+2000,,COLORADO,,,https://cubuffs.com/sports/football/roster/2000,sources/2000/official_reparsed_colorado_2000.json
+2000,,COLORADO,,,https://cubuffs.com/sports/football/roster/2000,sources/2000/probe_official_colorado_2000.json
+2000,2000,COLORADO STATE,,,https://www.statmuse.com/cfb/team/2000-colorado-state-rams-216/roster/2000,sources/2000/colorado_state_ncaa2001.json
+2000,2000,COLORADO STATE,,,https://www.statmuse.com/cfb/team/colorado-state-rams-216/roster/2000,sources/2000/colorado_state_statmuse_2000.json
+2000,,COLORADO STATE,,,https://csurams.com/sports/football/roster/2000,sources/2000/official_reparsed_colorado_state_2000.json
+2000,,COLORADO STATE,,,https://csurams.com/sports/football/roster/2000,sources/2000/probe_official_colorado_state_2000.json
+2000,2001,COLUMBIA,,"Bucknell University Athletics official September 23, 2000 Columbia vs. Bucknell gamebook",https://bucknellbison.com/news/2000/9/29/209020460,sources/2000/columbia_2000_bucknell_official_gamebook.json
+2000,,CORNELL,,,https://cornellbigred.com/sports/football/roster/2000-01,sources/2000/cornell_official_2000.json
+2000,,CSU,,,https://csurams.com/sports/football/roster/2000,sources/2000/colorado_state_official_2000.json
+2000,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/2000,sources/2000/dartmouth_official_2000.json
+2000,,DARTMOUTH,,,https://dartmouthsports.com/sports/football/roster/2000,sources/2000/probe_official_dartmouth_2000.json
+2000,2001,DUKE,supplemental-exact,Duke Athletics official numerical roster,https://goduke.com/sports/football/roster/2000,sources/2000/duke_2000_official_roster_exact.json
+2000,2000,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/2000,sources/2000/duke_ncaa2001.json
+2000,2000,DUKE,,,https://www.statmuse.com/cfb/team/duke-blue-devils-272/roster/2000,sources/2000/duke_statmuse_2000.json
+2000,,EAST CAROLINA,,,https://conferenceusa.com/news/2000/6/27/East_Carolina_Football_Roster.aspx,sources/2000/east_carolina_conference_usa_2000.json
+2000,2000,EAST CAROLINA,,,https://www.statmuse.com/cfb/team/2000-east-carolina-pirates-275/roster/2000,sources/2000/east_carolina_ncaa2001.json
+2000,2000,EAST CAROLINA,,,https://www.statmuse.com/cfb/team/east-carolina-pirates-275/roster/2000,sources/2000/east_carolina_statmuse_2000.json
+2000,,EAST. MICH.,,,https://emueagles.com/sports/football/roster/2000,sources/2000/eastern_michigan_official_2000.json
+2000,2000,EASTERN MICHIGAN,,,https://www.statmuse.com/cfb/team/eastern-michigan-eagles-284/roster/2000,sources/2000/eastern_mich_ncaa2001.json
+2000,2001,EASTERN MICHIGAN,supplemental-exact,official-athletics-roster-page,https://emueagles.com/sports/football/roster/2000,sources/2000/eastern_michigan_2000_official_roster.json
+2000,,EASTERN MICHIGAN,,,https://emueagles.com/sports/football/roster/2000,sources/2000/eastern_michigan_official_exact_2000.json
+2000,2000,EASTERN MICHIGAN,,,https://www.statmuse.com/cfb/team/eastern-michigan-eagles-284/roster/2000,sources/2000/eastern_michigan_statmuse_2000.json
+2000,,EASTERN MICHIGAN,,,https://emueagles.com/sports/football/roster/2000,sources/2000/official_reparsed_eastern_michigan_2000.json
+2000,,EASTERN MICHIGAN,,,https://emueagles.com/sports/football/roster/2000,sources/2000/probe_official_eastern_michigan_2000.json
+2000,2000,FLORIDA,,,https://www.statmuse.com/cfb/team/florida-gators-322/roster/2000,sources/2000/florida_ncaa2001.json
+2000,,FLORIDA,,,https://floridagators.com/sports/football/roster/2000,sources/2000/florida_official_2000.json
+2000,2000,FLORIDA,,,https://www.statmuse.com/cfb/team/florida-gators-322/roster/2000,sources/2000/florida_statmuse_2000.json
+2000,,FLORIDA,,,https://floridagators.com/sports/football/roster/2000,sources/2000/official_reparsed_florida_2000.json
+2000,,FLORIDA,,,https://floridagators.com/sports/football/roster/2000,sources/2000/probe_official_florida_2000.json
+2000,,FLORIDA ST.,,,https://www.nolefan.org/summary/f2000.html,sources/2000/florida_st_2000.json
+2000,2000,FLORIDA STATE,,,https://www.statmuse.com/cfb/team/florida-state-seminoles-329/roster/2000,sources/2000/florida_state_statmuse_2000.json
+2000,2001,FLORIDA STATE,,reputable historical archive transcribing 2000 FSU media guide,https://www.nolefan.org/summary/f2000.html,sources/2000/official_fsu_2000_nolefan_media_guide.json
+2000,2000,FRESNO STATE,,,https://www.statmuse.com/cfb/team/fresno-state-bulldogs-130/roster/2000,sources/2000/fresno_ncaa2001.json
+2000,2000,FRESNO STATE,,,https://www.statmuse.com/cfb/team/fresno-state-bulldogs-130/roster/2000,sources/2000/fresno_state_statmuse_2000.json
+2000,2000,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/2000,sources/2000/georgia_ncaa2001.json
+2000,2000,GEORGIA,,,https://www.statmuse.com/cfb/team/georgia-bulldogs-354/roster/2000,sources/2000/georgia_statmuse_2000.json
+2000,2000,GEORGIA TECH,,,https://www.statmuse.com/cfb/team/2000-georgia-tech-yellow-jackets-356/roster/2000,sources/2000/georgia_tech_ncaa2001.json
+2000,2000,GEORGIA TECH,,,https://www.statmuse.com/cfb/team/georgia-tech-yellow-jackets-356/roster/2000,sources/2000/georgia_tech_statmuse_2000.json
+2000,,HARVARD,,,https://gocrimson.com/sports/football/roster/2000,sources/2000/harvard_official_2000.json
+2000,,HARVARD,,,https://gocrimson.com/sports/football/roster/2000,sources/2000/probe_official_harvard_2000.json
+2000,2000,HAWAII,,,https://www.statmuse.com/cfb/team/hawaii-rainbow-warriors-388/roster/2000,sources/2000/hawaii_ncaa2001.json
+2000,2000,HAWAII,,,https://www.statmuse.com/cfb/team/hawaii-rainbow-warriors-388/roster/2000,sources/2000/hawaii_statmuse_2000.json
+2000,,HOUSTON,,,https://conferenceusa.com/news/2000/6/27/Houston_Football_Roster.aspx,sources/2000/houston_conference_usa_2000.json
+2000,2000,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/2000,sources/2000/houston_ncaa2001.json
+2000,2000,HOUSTON,,,https://www.statmuse.com/cfb/team/houston-cougars-407/roster/2000,sources/2000/houston_statmuse_2000.json
+2000,2000,IDAHO,,,https://www.statmuse.com/cfb/team/idaho-vandals-415/roster/2000,sources/2000/idaho_ncaa2001.json
+2000,2000,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/2000,sources/2000/illinois_ncaa2001.json
+2000,2000,ILLINOIS,,,https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/2000,sources/2000/illinois_statmuse_2000.json
+2000,2000,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/2000,sources/2000/indiana_ncaa2001.json
+2000,2000,INDIANA,,,https://www.statmuse.com/cfb/team/indiana-hoosiers-428/roster/2000,sources/2000/indiana_statmuse_2000.json
+2000,2000,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/2000,sources/2000/iowa_ncaa2001.json
+2000,2000,IOWA,,,https://www.statmuse.com/cfb/team/iowa-hawkeyes-432/roster/2000,sources/2000/iowa_statmuse_2000.json
+2000,2001,IOWA STATE,supplemental-exact,Iowa State Athletics official 2000 roster,https://cyclones.com/sports/football/roster/2000?path=football,sources/2000/iowa_state_2000_official_roster_exact.json
+2000,2000,IOWA STATE,,,https://www.statmuse.com/cfb/team/iowa-state-cyclones-433/roster/2000,sources/2000/iowa_state_ncaa2001.json
+2000,2000,IOWA STATE,,,https://www.statmuse.com/cfb/team/iowa-state-cyclones-433/roster/2000,sources/2000/iowa_state_statmuse_2000.json
+2000,2001,KANSAS,supplemental-exact,reputable-contemporary-sports-publication,https://www2.kusports.com/news/2000/aug/11/kansas_football_roster/,sources/2000/kansas_2000_ku_sports_roster.json
+2000,2000,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/2000,sources/2000/kansas_ncaa2001.json
+2000,2000,KANSAS,,,https://www.statmuse.com/cfb/team/kansas-jayhawks-447/roster/2000,sources/2000/kansas_statmuse_2000.json
+2000,2000,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/2000,sources/2000/kansas_state_ncaa2001.json
+2000,2000,KANSAS STATE,,,https://www.statmuse.com/cfb/team/kansas-state-wildcats-448/roster/2000,sources/2000/kansas_state_statmuse_2000.json
+2000,2000,KENT STATE,,,https://www.statmuse.com/cfb/team/kent-state-golden-flashes-452/roster/2000,sources/2000/kent_state_ncaa2001.json
+2000,2000,KENT STATE,,,https://www.statmuse.com/cfb/team/kent-state-golden-flashes-452/roster/2000,sources/2000/kent_state_statmuse_2000.json
+2000,2000,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/2000,sources/2000/kentucky_ncaa2001.json
+2000,2000,KENTUCKY,,,https://www.statmuse.com/cfb/team/kentucky-wildcats-453/roster/2000,sources/2000/kentucky_statmuse_2000.json
+2000,2000,LOUISIANA TECH,,,https://www.statmuse.com/cfb/team/louisiana-tech-bulldogs-506/roster/2000,sources/2000/la_tech_ncaa2001.json
+2000,2000,LOUISIANA TECH,,,https://www.statmuse.com/cfb/team/louisiana-tech-bulldogs-506/roster/2000,sources/2000/louisiana_tech_statmuse_2000.json
+2000,,LOUISVILLE,,,https://conferenceusa.com/news/2000/6/27/Louisville_Football_Roster.aspx,sources/2000/louisville_conference_usa_2000.json
+2000,2000,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/2000,sources/2000/louisville_ncaa2001.json
+2000,2000,LOUISVILLE,,,https://www.statmuse.com/cfb/team/louisville-cardinals-509/roster/2000,sources/2000/louisville_statmuse_2000.json
+2000,,LSU,,,https://lsusports.net/sports/fb/roster/season/2000/,sources/2000/lsu_2000.json
+2000,2000,MARSHALL,,,https://www.statmuse.com/cfb/team/marshall-thundering-herd-536/roster/2000,sources/2000/marshall_ncaa2001.json
+2000,2000,MARSHALL,,,https://www.statmuse.com/cfb/team/marshall-thundering-herd-536/roster/2000,sources/2000/marshall_statmuse_2000.json
+2000,NCAA 2001,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/2000,sources/2000/maryland_ncaa2001.json
+2000,2000,MARYLAND,,,https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/2000,sources/2000/maryland_statmuse_2000.json
+2000,,MEMPHIS,,,https://conferenceusa.com/news/2000/6/27/Memphis_Football_Roster.aspx,sources/2000/memphis_conference_usa_2000.json
+2000,2000,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/2000,sources/2000/memphis_ncaa2001.json
+2000,2000,MEMPHIS,,,https://www.statmuse.com/cfb/team/memphis-tigers-562/roster/2000,sources/2000/memphis_statmuse_2000.json
+2000,2001,MIAMI,supplemental-exact,University of Miami Athletics official 2000 football roster,https://miamihurricanes.com/sports/football/roster/season/2000-01/,sources/2000/miami_2000_official_roster_exact.json
+2000,2000,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/2000,sources/2000/miami_ncaa2001.json
+2000,2000,MIAMI,,,https://www.statmuse.com/cfb/team/miami-hurricanes-571/roster/2000,sources/2000/miami_statmuse_2000.json
+2000,2000,MIAMI UNIVERSITY,,,https://www.statmuse.com/cfb/team/2000-miami-%28oh%29-redhawks-572/roster/2000,sources/2000/miami_university_ncaa2001.json
+2000,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/2000,sources/2000/michigan_2000.json
+2000,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/2000,sources/2000/michigan_official_2000.json
+2000,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/2000,sources/2000/official_reparsed_michigan_2000.json
+2000,,MICHIGAN,,,https://mgoblue.com/sports/football/roster/2000,sources/2000/probe_official_michigan_2000.json
+2000,2001,MICHIGAN STATE,supplemental-exact,"University of Notre Dame Archives, The Observer Irish Insider contemporaneous September 22, 2000 Michigan State roster table",https://archives.nd.edu/observer/2000-09-22_v34_024.pdf,sources/2000/michigan_state_2000_notre_dame_archives_exact.json
+2000,2000,MICHIGAN STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/2000,sources/2000/michigan_state_ncaa2001.json
+2000,2000,MICHIGAN STATE,,,https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/2000,sources/2000/michigan_state_statmuse_2000.json
+2000,2000,MID. TENN. ST.,,,https://www.statmuse.com/cfb/team/middle-tennessee-blue-raiders-576/roster/2000,sources/2000/mid_tenn_st_statmuse_2000.json
+2000,2000,MID. TENN. ST.,,,https://www.statmuse.com/cfb/team/middle-tennessee-blue-raiders-576/roster/2000,sources/2000/middle_tenn_ncaa2001.json
+2000,2000,MINNESOTA,,,https://www.statmuse.com/cfb/team/1997-minnesota-golden-gophers-589/roster/2000,sources/2000/minnesota_ncaa2001.json
+2000,,MINNESOTA,,,https://gophersports.com/sports/football/roster/2000,sources/2000/minnesota_official_2000.json
+2000,2000,MINNESOTA,,,https://www.statmuse.com/cfb/team/minnesota-golden-gophers-589/roster/2000,sources/2000/minnesota_statmuse_2000.json
+2000,,MINNESOTA,,,https://gophersports.com/sports/football/roster/2000,sources/2000/official_reparsed_minnesota_2000.json
+2000,2000,MISSISSIPPI,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/2000,sources/2000/mississippi_ncaa2001.json
+2000,2000,MISSISSIPPI,,,https://www.statmuse.com/cfb/team/ole-miss-rebels-593/roster/2000,sources/2000/mississippi_statmuse_2000.json
+2000,2000,MISSISSIPPI STATE,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/2000,sources/2000/miss_state2_ncaa2001.json
+2000,2000,MISSISSIPPI STATE,,,https://www.statmuse.com/cfb/team/mississippi-state-bulldogs-595/roster/2000,sources/2000/mississippi_state_statmuse_2000.json
+2000,2001,MISSOURI,supplemental-exact,official-athletics-roster-page,https://mutigers.com/sports/football/roster/season/2000,sources/2000/missouri_2000_official_roster.json
+2000,,MISSOURI,,,https://mutigers.com/sports/football/roster/2000,sources/2000/missouri_2000.json
+2000,2000,MISSOURI,,,https://www.statmuse.com/cfb/team/missouri-tigers-601/roster/2000,sources/2000/missouri_statmuse_2000.json
+2000,2000,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/2000,sources/2000/n_c_state_statmuse_2000.json
+2000,2000,N.C. STATE,,,https://www.statmuse.com/cfb/team/nc-state-wolfpack-662/roster/2000,sources/2000/nc_state_ncaa2001.json
+2000,2000,NAVY,,,https://www.statmuse.com/cfb/team/2000-navy-midshipmen-986/roster/2000,sources/2000/navy_ncaa2001.json
+2000,2000,NAVY,,,https://www.statmuse.com/cfb/team/navy-midshipmen-986/roster/2000,sources/2000/navy_statmuse_2000.json
+2000,2000,NEBRASKA,,,https://huskers.com/sports/football/roster/season/2000,sources/2000/nebraska_ncaa2001.json
+2000,2000,NEVADA,,,https://www.statmuse.com/cfb/team/nevada-wolf-pack-637/roster/2000,sources/2000/nevada_ncaa2001.json
+2000,2000,NEVADA,,,https://www.statmuse.com/cfb/team/nevada-wolf-pack-637/roster/2000,sources/2000/nevada_statmuse_2000.json
+2000,2000,NEW MEXICO,,,https://www.statmuse.com/cfb/team/new-mexico-lobos-645/roster/2000,sources/2000/new_mexico_ncaa2001.json
+2000,2000,NEW MEXICO,,,https://www.statmuse.com/cfb/team/new-mexico-lobos-645/roster/2000,sources/2000/new_mexico_statmuse_2000.json
+2000,2000,NEW MEXICO STATE,,,https://www.statmuse.com/cfb/team/2000-new-mexico-state-aggies-647/roster/2000,sources/2000/new_mexico_state_ncaa2001.json
+2000,2000,NEW MEXICO STATE,,,https://www.statmuse.com/cfb/team/new-mexico-state-aggies-647/roster/2000,sources/2000/new_mexico_state_statmuse_2000.json
+2000,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/2000,sources/2000/north_carolina_2000.json
+2000,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/2000,sources/2000/north_carolina_official_2000.json
+2000,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/2000,sources/2000/official_reparsed_north_carolina_2000.json
+2000,,NORTH CAROLINA,,,https://goheels.com/sports/football/roster/2000,sources/2000/probe_official_north_carolina_2000.json
+2000,2000,NORTH TEXAS,,,https://www.statmuse.com/cfb/team/north-texas-mean-green-677/roster/2000,sources/2000/north_texas_ncaa2001.json
+2000,2000,NORTH TEXAS,,,https://www.statmuse.com/cfb/team/north-texas-mean-green-677/roster/2000,sources/2000/north_texas_statmuse_2000.json
+2000,2001,NORTHERN ILLINOIS,supplemental-exact,official-athletics-roster-page,https://niuhuskies.com/sports/football/roster/2000,sources/2000/northern_illinois_2000_official_roster.json
+2000,2000,NORTHERN ILLINOIS,,,https://www.statmuse.com/cfb/team/northern-illinois-huskies-683/roster/2000,sources/2000/northern_illinois_ncaa2001.json
+2000,2000,NORTHERN ILLINOIS,,,https://www.statmuse.com/cfb/team/northern-illinois-huskies-683/roster/2000,sources/2000/northern_illinois_statmuse_2000.json
+2000,2000,NORTHWESTERN,,,https://www.statmuse.com/cfb/team/2000-northwestern-wildcats-694/roster/2000,sources/2000/northwestern_ncaa2001.json
+2000,2000,NORTHWESTERN,,,https://www.statmuse.com/cfb/team/northwestern-wildcats-694/roster/2000,sources/2000/northwestern_statmuse_2000.json
+2000,NCAA 2001,NOTRE DAME,,,https://www.statmuse.com/cfb/team/2000-notre-dame-fighting-irish-698/roster/2000,sources/2000/notre_dame_ncaa2001.json
+2000,2000,NOTRE DAME,,,https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/2000,sources/2000/notre_dame_statmuse_2000.json
+2000,2000,OHIO,,,https://www.statmuse.com/cfb/team/2000-ohio-bobcats-712/roster/2000,sources/2000/ohio_ncaa2001.json
+2000,2000,OHIO,,,https://www.statmuse.com/cfb/team/ohio-bobcats-712/roster/2000,sources/2000/ohio_statmuse_2000.json
+2000,2000,OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/2000,sources/2000/ohio_state_ncaa2001.json
+2000,2000,OHIO STATE,,,https://www.statmuse.com/cfb/team/ohio-state-buckeyes-711/roster/2000,sources/2000/ohio_state_statmuse_2000.json
+2000,,OKLAHOMA,,,https://soonerstats.com/football/players/roster.cfm?seasonid=2000&sortby=number,sources/2000/oklahoma_2000.json
+2000,2000,OKLAHOMA,,,https://www.statmuse.com/cfb/team/oklahoma-sooners-715/roster/2000,sources/2000/oklahoma_ncaa2001.json
+2000,2000,OKLAHOMA,,,https://www.statmuse.com/cfb/team/oklahoma-sooners-715/roster/2000,sources/2000/oklahoma_statmuse_2000.json
+2000,2000,OKLAHOMA STATE,,,https://www.statmuse.com/cfb/team/oklahoma-state-cowboys-718/roster/2000,sources/2000/oklahoma_state_ncaa2001.json
+2000,2000,OKLAHOMA STATE,,,https://www.statmuse.com/cfb/team/oklahoma-state-cowboys-718/roster/2000,sources/2000/oklahoma_state_statmuse_2000.json
+2000,2000,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/2000,sources/2000/oregon_ncaa2001.json
+2000,2000,OREGON,,,https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/2000,sources/2000/oregon_statmuse_2000.json
+2000,2000,OREGON STATE,,,https://osubeavers.com/sports/2000/6/12/207854532,sources/2000/oregon_state_ncaa2001.json
+2000,2000,OREGON STATE,,,https://www.statmuse.com/cfb/team/oregon-state-beavers-725/roster/2000,sources/2000/oregon_state_statmuse_2000.json
+2000,2000,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/2000,sources/2000/penn_state_ncaa2001.json
+2000,2000,PENN STATE,,,https://www.statmuse.com/cfb/team/penn-state-nittany-lions-743/roster/2000,sources/2000/penn_state_statmuse_2000.json
+2000,2000,PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/2000,sources/2000/pittsburgh_ncaa2001.json
+2000,2000,PITTSBURGH,,,https://www.statmuse.com/cfb/team/pittsburgh-panthers-749/roster/2000,sources/2000/pittsburgh_statmuse_2000.json
+2000,2001,PRINCETON,,"Princeton Athletics official September 20, 2000 game-week two-deep",https://goprincetontigers.com/news/2000/9/20/737638?path=football,sources/2000/princeton_2000_official_two_deep.json
+2000,2001,PURDUE,supplemental-exact,"University of Notre Dame Archives, The Observer Irish Insider contemporaneous September 15, 2000 Purdue roster table",https://archives.nd.edu/observer/2000-09-15_v34_019.pdf,sources/2000/purdue_2000_notre_dame_archives_exact.json
+2000,2000,PURDUE,,,https://www.statmuse.com/cfb/team/purdue-boilermakers-773/roster/2000,sources/2000/purdue_ncaa2001.json
+2000,2000,PURDUE,,,https://www.statmuse.com/cfb/team/purdue-boilermakers-773/roster/2000,sources/2000/purdue_statmuse_2000.json
+2000,2000,RICE,,,https://www.statmuse.com/cfb/team/rice-owls-790/roster/2000,sources/2000/rice_ncaa2001.json
+2000,,RICE,,,https://riceowls.com/sports/2018/8/7/2000-football-roster,sources/2000/rice_official_2000.json
+2000,2000,RICE,,,https://www.statmuse.com/cfb/team/rice-owls-790/roster/2000,sources/2000/rice_statmuse_2000.json
+2000,2001,RUTGERS,supplemental-exact,"University of Notre Dame Archives, The Observer contemporaneous November 17, 2000 Rutgers roster table",https://archives.nd.edu/observer/2000-11-17_v34_057.pdf,sources/2000/rutgers_2000_notre_dame_archives_exact.json
+2000,2000,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/2000,sources/2000/rutgers_ncaa2001.json
+2000,2000,RUTGERS,,,https://www.statmuse.com/cfb/team/rutgers-scarlet-knights-810/roster/2000,sources/2000/rutgers_statmuse_2000.json
+2000,2000,SAN DIEGO STATE,,,https://www.statmuse.com/cfb/team/san-diego-state-aztecs-825/roster/2000,sources/2000/san_diego_state_ncaa2001.json
+2000,,SAN DIEGO STATE,,,https://goaztecs.com/documents/5c0ec49e-3b1e-4b5f-a621-4be4b4b475ac.pdf,sources/2000/san_diego_state_official_archive_2000.json
+2000,2000,SAN DIEGO STATE,,,https://www.statmuse.com/cfb/team/san-diego-state-aztecs-825/roster/2000,sources/2000/san_diego_state_statmuse_2000.json
+2000,2000,SAN JOSE STATE,,,https://www.statmuse.com/cfb/team/san-jos%C3%A9-state-spartans-828/roster/2000,sources/2000/san_jose_state_ncaa2001.json
+2000,2000,SAN JOSE STATE,,,https://www.statmuse.com/cfb/team/san-jos%C3%A9-state-spartans-828/roster/2000,sources/2000/san_jose_state_statmuse_2000.json
+2000,2000,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/2000,sources/2000/smu_ncaa2001.json
+2000,2000,SMU,,,https://www.statmuse.com/cfb/team/smu-mustangs-873/roster/2000,sources/2000/smu_statmuse_2000.json
+2000,2000,SOUTH CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/2000,sources/2000/south_carolina_ncaa2001.json
+2000,2000,SOUTH CAROLINA,,,https://www.statmuse.com/cfb/team/south-carolina-gamecocks-855/roster/2000,sources/2000/south_carolina_statmuse_2000.json
+2000,,SOUTHERN MISS,,,https://conferenceusa.com/news/2000/6/27/Southern_Miss_Football_Roster.aspx,sources/2000/southern_miss_conference_usa_2000.json
+2000,2000,SOUTHERN MISS,,,https://www.statmuse.com/cfb/team/southern-miss-golden-eagles-874/roster/2000,sources/2000/southern_miss_ncaa2001.json
+2000,2000,SOUTHERN MISS,,,https://www.statmuse.com/cfb/team/southern-miss-golden-eagles-874/roster/2000,sources/2000/southern_miss_statmuse_2000.json
+2000,2001,STANFORD,supplemental-exact,SFGATE contemporary 2000 Stanford football roster,https://www.sfgate.com/sports/article/stanford-university-roster-2741606.php,sources/2000/stanford_2000_sfgate_roster_exact.json
+2000,2000,STANFORD,,,https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/2000,sources/2000/stanford_ncaa2001.json
+2000,2000,STANFORD,,,https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/2000,sources/2000/stanford_statmuse_2000.json
+2000,2000,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orangemen-935/roster/2000,sources/2000/syracuse_ncaa2001.json
+2000,,SYRACUSE,,,https://cuse.com/sports/2002/1/1/200roster,sources/2000/syracuse_official_2000.json
+2000,2000,SYRACUSE,,,https://www.statmuse.com/cfb/team/syracuse-orange-935/roster/2000,sources/2000/syracuse_statmuse_2000.json
+2000,,TCU,,,https://gofrogs.com/sports/football/roster/2000,sources/2000/official_reparsed_tcu_2000.json
+2000,,TCU,,,https://gofrogs.com/sports/football/roster/2000,sources/2000/probe_official_tcu_2000.json
+2000,2001,TCU,supplemental-exact,TCU Athletics official numerical roster,https://gofrogs.com/sports/football/roster/2000,sources/2000/tcu_2000_official_roster_exact.json
+2000,1999,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/2000,sources/2000/tcu_ncaa2000.json
+2000,2000,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/2000,sources/2000/tcu_ncaa2001.json
+2000,,TCU,,,https://gofrogs.com/sports/football/roster/2000,sources/2000/tcu_official_2000.json
+2000,2000,TCU,,,https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/2000,sources/2000/tcu_statmuse_2000.json
+2000,,Temple,,,https://owlsports.com/documents/2012/8/17/2000_FB_Roster.pdf,sources/2000/temple_ncaa2001.json
+2000,2000,TEMPLE,,,https://www.statmuse.com/cfb/team/temple-owls-938/roster/2000,sources/2000/temple_statmuse_2000.json
+2000,,TENNESSEE,,,https://utsports.com/sports/football/roster/2000,sources/2000/probe_official_tennessee_2000.json
+2000,2001,TENNESSEE,supplemental-exact,University of Tennessee Athletics official numerical roster,https://utsports.com/sports/football/roster/2000,sources/2000/tennessee_2000_official_roster_exact.json
+2000,2000,TENNESSEE,,,https://www.statmuse.com/cfb/team/tennessee-volunteers-942/roster/2000,sources/2000/tennessee_ncaa2001.json
+2000,2000,TENNESSEE,,,https://www.statmuse.com/cfb/team/tennessee-volunteers-942/roster/2000,sources/2000/tennessee_statmuse_2000.json
+2000,2001,TEXAS,supplemental-exact,University of Texas Athletics official 2000 numerical roster,https://texaslonghorns.com/sports/2013/6/28/FB_2000_Roster.aspx,sources/2000/texas_2000_official_roster_exact.json
+2000,2000,TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/2000,sources/2000/texas_ncaa2001.json
+2000,,TEXAS,,,https://texaslonghorns.com/sports/2013/6/28/FB_2000_Roster.aspx,sources/2000/texas_official_2000.json
+2000,2000,TEXAS,,,https://www.statmuse.com/cfb/team/texas-longhorns-958/roster/2000,sources/2000/texas_statmuse_2000.json
+2000,,TEXAS A&M,,,https://12thman.com/sports/football/roster/2000,sources/2000/official_reparsed_texas_am_2000.json
+2000,2000,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-a&m-aggies-944/roster/2000,sources/2000/texas_a_m_statmuse_2000.json
+2000,2000,TEXAS A&M,,,https://www.statmuse.com/cfb/team/texas-am-aggies-944/roster/2000,sources/2000/texas_am_ncaa2001.json
+2000,,TEXAS A&M,,,https://12thman.com/sports/football/roster/season/2000,sources/2000/texas_am_official_2000.json
+2000,2001,TEXAS TECH,supplemental-exact,Texas Tech Athletics official October 2000 football dress roster,https://texastech.com/news/2000/10/6/texas_tech_dress_roster,sources/2000/texas_tech_2000_official_dress_roster_exact.json
+2000,2000,TEXAS TECH,,,https://www.statmuse.com/cfb/team/texas-tech-red-raiders-956/roster/2000,sources/2000/texas_tech_ncaa2001.json
+2000,2000,TEXAS TECH,,,https://www.statmuse.com/cfb/team/texas-tech-red-raiders-956/roster/2000,sources/2000/texas_tech_statmuse_2000.json
+2000,2000,TOLEDO,,,https://www.statmuse.com/cfb/team/idaho-vandals-415/roster/2000,sources/2000/toledo_ncaa2001.json
+2000,2000,TOLEDO,,,https://www.statmuse.com/cfb/team/toledo-rockets-967/roster/2000,sources/2000/toledo_statmuse_2000.json
+2000,,TULANE,,,https://conferenceusa.com/news/2000/6/27/Tulane_Football_Roster.aspx,sources/2000/tulane_conference_usa_2000.json
+2000,2000,TULANE,,,https://www.statmuse.com/cfb/team/tulane-green-wave-978/roster/2000,sources/2000/tulane_ncaa2001.json
+2000,2000,TULANE,,,https://www.statmuse.com/cfb/team/tulane-green-wave-978/roster/2000,sources/2000/tulane_statmuse_2000.json
+2000,2000,TULSA,,,https://www.statmuse.com/cfb/team/tulsa-golden-hurricane-979/roster/2000,sources/2000/tulsa_ncaa2001.json
+2000,,TULSA,,,https://tulsahurricane.com/news/2000/6/14/2001_Tulsa_Numerical_Football_Roster,sources/2000/tulsa_official_2000.json
+2000,2000,TULSA,,,https://www.statmuse.com/cfb/team/tulsa-golden-hurricane-979/roster/2000,sources/2000/tulsa_statmuse_2000.json
+2000,2001,UAB,supplemental-exact,official UAB Athletics exact-season roster (uncontested rows only),https://uabsports.com/news/2000/8/24/UAB_Football_Roster,sources/2000/uab_2000_official_uncontested.json
+2000,,UAB,,,https://conferenceusa.com/news/2000/6/27/UAB_Football_Roster.aspx,sources/2000/uab_conference_usa_2000.json
+2000,2000,UAB,,,https://uabsports.com/news/2000/8/24/UAB_Football_Roster,sources/2000/uab_ncaa2001.json
+2000,,UAB,,,https://uabsports.com/news/2000/8/24/UAB_Football_Roster,sources/2000/uab_official_2000.json
+2000,2000,UAB,,,https://www.statmuse.com/cfb/team/uab-blazers-12/roster/2000,sources/2000/uab_statmuse_2000.json
+2000,2000,UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/2000,sources/2000/ucla_ncaa2001.json
+2000,2000,UCLA,,,https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/2000,sources/2000/ucla_statmuse_2000.json
+2000,2000,UCONN,,,https://www.statmuse.com/cfb/team/2000-connecticut-huskies-230/roster/2000,sources/2000/uconn_ncaa2001.json
+2000,2000,UCONN,,,https://www.statmuse.com/cfb/team/uconn-huskies-230/roster/2000,sources/2000/uconn_statmuse_2000.json
+2000,2000,UL LAFAYETTE,,,https://www.statmuse.com/cfb/team/louisiana-ragin%27-cajuns-507/roster/2000,sources/2000/ull_ncaa2001.json
+2000,2000,UL MONROE,,,https://www.statmuse.com/cfb/team/louisiana-monroe-warhawks-508/roster/2000,sources/2000/ulm_ncaa2001.json
+2000,2000,UNLV,,,https://www.statmuse.com/cfb/team/unlv-rebels-636/roster/2000,sources/2000/unlv_ncaa2001.json
+2000,2000,UNLV,,,https://www.statmuse.com/cfb/team/unlv-rebels-636/roster/2000,sources/2000/unlv_statmuse_2000.json
+2000,2000,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/2000,sources/2000/usc_statmuse_2000.json
+2000,2000,USC,,,https://www.statmuse.com/cfb/team/usc-trojans-867/roster/2000,sources/2000/usc2_ncaa2001.json
+2000,2000,UTAH,,,https://www.statmuse.com/cfb/team/utah-utes-993/roster/2000,sources/2000/utah_ncaa2001.json
+2000,2000,UTAH,,,https://www.statmuse.com/cfb/team/utah-utes-993/roster/2000,sources/2000/utah_statmuse_2000.json
+2000,2000,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/2000,sources/2000/utah_state_ncaa2001.json
+2000,,UTAH STATE,,,https://utahstateaggies.com/news/2000/8/1/2000_Numerical_Football_Roster.aspx,sources/2000/utah_state_official_2000.json
+2000,2000,UTAH STATE,,,https://www.statmuse.com/cfb/team/utah-state-aggies-994/roster/2000,sources/2000/utah_state_statmuse_2000.json
+2000,2000,UTEP,,,https://www.statmuse.com/cfb/team/utep-miners-960/roster/2000,sources/2000/utep_ncaa2001.json
+2000,2000,UTEP,,,https://www.statmuse.com/cfb/team/utep-miners-960/roster/2000,sources/2000/utep_statmuse_2000.json
+2000,2000,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/2000,sources/2000/vanderbilt_ncaa2001.json
+2000,2000,VANDERBILT,,,https://www.statmuse.com/cfb/team/vanderbilt-commodores-1000/roster/2000,sources/2000/vanderbilt_statmuse_2000.json
+2000,2001,VIRGINIA,supplemental-exact,University of Virginia Athletics official 2000 football depth chart,https://virginiasports.com/news/2000/09/05/2000-football-depth-chart,sources/2000/virginia_2000_official_depth_chart_exact.json
+2000,2000,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/2000,sources/2000/virginia_ncaa2001.json
+2000,2000,VIRGINIA,,,https://www.statmuse.com/cfb/team/virginia-cavaliers-1004/roster/2000,sources/2000/virginia_statmuse_2000.json
+2000,2000,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/2000,sources/2000/virginia_tech_ncaa2001.json
+2000,2000,VIRGINIA TECH,,,https://www.statmuse.com/cfb/team/virginia-tech-hokies-1008/roster/2000,sources/2000/virginia_tech_statmuse_2000.json
+2000,2000,WAKE FOREST,,,https://www.statmuse.com/cfb/team/wake-forest-demon-deacons-1014/roster/2000,sources/2000/wake_forest_ncaa2001.json
+2000,2000,WAKE FOREST,,,https://www.statmuse.com/cfb/team/wake-forest-demon-deacons-1014/roster/2000,sources/2000/wake_forest_statmuse_2000.json
+2000,2000,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/2000,sources/2000/washington_ncaa2001.json
+2000,2000,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/2000,sources/2000/washington_statmuse_2000.json
+2000,2000,WASHINGTON,,,https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/2000,sources/2000/washington2_ncaa2001.json
+2000,2000,WASHINGTON STATE,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/2000,sources/2000/washington_state_ncaa2001.json
+2000,2000,WASHINGTON STATE,,,https://www.statmuse.com/cfb/team/washington-state-cougars-1022/roster/2000,sources/2000/washington_state_statmuse_2000.json
+2000,2001,WEST VIRGINIA,supplemental-exact,West Virginia University Athletics official 2000 roster,https://wvusports.com/sports/football/roster/2000,sources/2000/west_virginia_2000_official_roster_exact.json
+2000,2000,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/2000,sources/2000/west_virginia_ncaa2001.json
+2000,2000,WEST VIRGINIA,,,https://www.statmuse.com/cfb/team/west-virginia-mountaineers-1042/roster/2000,sources/2000/west_virginia_statmuse_2000.json
+2000,2000,WESTERN MICHIGAN,,,https://www.statmuse.com/cfb/team/western-michigan-broncos-1049/roster/2000,sources/2000/western_mich_ncaa2001.json
+2000,2000,WESTERN MICHIGAN,,,https://www.statmuse.com/cfb/team/western-michigan-broncos-1049/roster/2000,sources/2000/western_michigan_statmuse_2000.json
+2000,2000,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/2000,sources/2000/wisconsin_ncaa2001.json
+2000,2000,WISCONSIN,,,https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/2000,sources/2000/wisconsin_statmuse_2000.json
+2000,2000,WYOMING,,,https://www.statmuse.com/cfb/team/wyoming-cowboys-1100/roster/2000,sources/2000/wyoming_ncaa2001.json
+2000,2000,WYOMING,,,https://www.statmuse.com/cfb/team/wyoming-cowboys-1100/roster/2000,sources/2000/wyoming_statmuse_2000.json
+2000,2001,YALE,supplemental-exact,New Haven Register reputable contemporaneous 2000 roster report,https://www.nhregister.com/news/article/25-Elis-ready-to-suit-up-one-more-time-11704962.php,sources/2000/yale_2000_new_haven_register_roster.json
+2000,,YALE,,,https://yalebulldogs.com/sports/football/roster/2000,sources/2000/yale_official_2000.json

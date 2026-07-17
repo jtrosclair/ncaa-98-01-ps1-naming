@@ -1,0 +1,350 @@
+{
+  "school": "UL LAFAYETTE",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/louisiana-ragin%27-cajuns-507/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 39,
+      "name": "Grant Autrey",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Eric Bartel",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Brent Bergeron",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "John Bernard",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Marrious Berry",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Blake Bourque",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Darren Brister",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 59,
+      "name": "Ross Brupbacher",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Ricky Calais",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Matt Cieslak",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Jerome Coleman",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Darrell Cottonham",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Robert Davis",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Brian Deamer",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "William Delahoussaye",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Lance Domec",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Nick Dugas",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Ross Dugas",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Derek Dyer",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Antonio Floyd",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Brad Franklin",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Andre George",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Chris Gistorb",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 76,
+      "name": "Jesse Harmon",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Victor Hart",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Kyries Hebert",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 91,
+      "name": "Emmitt Holiday",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Josh Joerg",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Brian Jones",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 68,
+      "name": "Muncie Jones",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Darien King",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 77,
+      "name": "Mark Lamere",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Matt Lane",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Chip Major",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Elijah Mallery",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 58,
+      "name": "Derrick Marshall",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "James Martin",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Trikeith Miller",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 74,
+      "name": "Jonathon Raush",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Willie Robinson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Walter Sampson",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Richard Sandusky",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Travis Schwartz",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Cory Scott",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Charley Smith",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Jamal Smith",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Frederick Stamps",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Wayne Stein",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 63,
+      "name": "Daniel Taylor",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "Justin Taylor",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Charles Tillman",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Jon Van Cleave",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Kiante Venible",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Peter Villia",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 38,
+      "name": "Jared Wagoner",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Desmond Williams",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Marcus Wilridge",
+      "pos": "WR"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "school": "69 TEXAS",
+  "season": 1969,
+  "gameSeason": 2001,
+  "source": "https://texaslonghorns.com/sports/2013/6/28/FB_1969_Roster",
+  "sourceType": "University of Texas Athletics official 1969 football roster",
+  "evidenceRule": "The official season roster prints jersey number, full name, and position. This retained row is the only verified current target intersection with an exact jersey and normalized position-family match; all other entries are deliberately omitted rather than inferred.",
+  "players": [
+    {"jersey":18,"name":"Donnie Wigginton","pos":"QB"}
+  ]
+}

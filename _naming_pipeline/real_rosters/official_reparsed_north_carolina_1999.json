@@ -1,0 +1,301 @@
+{
+  "school": "NORTH CAROLINA",
+  "season": 1999,
+  "source": "https://goheels.com/sports/football/roster/1999",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Ronald Curry",
+      "pos": "Quarterback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 3,
+      "name": "Bosley Allen",
+      "pos": "Wide Receiver",
+      "classYear": "So."
+    },
+    {
+      "jersey": 5,
+      "name": "Daniel Davis",
+      "pos": "Tailback",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 6,
+      "name": "Danny Davis",
+      "pos": "Wide Receiver",
+      "classYear": "So."
+    },
+    {
+      "jersey": 7,
+      "name": "J.P. Bomar",
+      "pos": "Safety",
+      "classYear": "So."
+    },
+    {
+      "jersey": 7,
+      "name": "Rufus Brown",
+      "pos": "Tailback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 11,
+      "name": "Anthony Anderson",
+      "pos": "Cornerback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 12,
+      "name": "Kory Bailey",
+      "pos": "Wide Receiver",
+      "classYear": "So."
+    },
+    {
+      "jersey": 13,
+      "name": "Justin Browne",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 14,
+      "name": "Antwon Black",
+      "pos": "Safety",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 15,
+      "name": "Jonathan Dry",
+      "pos": "Safety",
+      "classYear": "So."
+    },
+    {
+      "jersey": 16,
+      "name": "Bill Bigham",
+      "pos": "Quarterback",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 19,
+      "name": "Jason Peace",
+      "pos": "Wide Receiver",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 23,
+      "name": "Richard Bohart",
+      "pos": "Wide Receiver",
+      "classYear": "So."
+    },
+    {
+      "jersey": 23,
+      "name": "Brian Schmitz",
+      "pos": "Punter/Kicker",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 25,
+      "name": "DeFonte Coleman",
+      "pos": "Wide Receiver",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 26,
+      "name": "Quinton Savage",
+      "pos": "Safety",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 27,
+      "name": "Jason Horton",
+      "pos": "Cornerback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 30,
+      "name": "Greg Harris",
+      "pos": "Wide Receiver",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 33,
+      "name": "Derrick DePriest",
+      "pos": "Punter",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 33,
+      "name": "Travis Kelley",
+      "pos": "Cornerback",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 34,
+      "name": "Emeka Asika",
+      "pos": "Tailback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 36,
+      "name": "Tim Burgess",
+      "pos": "Linebacker",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 37,
+      "name": "Josh McGee",
+      "pos": "Place-Kicker",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 38,
+      "name": "Deon Dyer",
+      "pos": "Fullback",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 39,
+      "name": "Chelsey Borders",
+      "pos": "Wide Receiver",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 40,
+      "name": "Pat Fox",
+      "pos": "Fullback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 42,
+      "name": "David Bomar",
+      "pos": "Safety",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 43,
+      "name": "Doug Greene",
+      "pos": "Fullback",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 45,
+      "name": "Ian Alexander",
+      "pos": "Linebacker",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 45,
+      "name": "T.J. Sutton",
+      "pos": "Cornerback",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 47,
+      "name": "Eric Davis",
+      "pos": "Defensive End",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 48,
+      "name": "Shawn Woodard",
+      "pos": "Linebacker",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 56,
+      "name": "Tim Kincaid",
+      "pos": "Linebacker",
+      "classYear": "So."
+    },
+    {
+      "jersey": 57,
+      "name": "Ryan Carfley",
+      "pos": "Center",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 64,
+      "name": "Cliff Hooper",
+      "pos": "Offensive Guard",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 65,
+      "name": "Kareem Ellis",
+      "pos": "Offensive Tackle",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 65,
+      "name": "Frank Palmeri",
+      "pos": "Defensive Tackle",
+      "classYear": "So."
+    },
+    {
+      "jersey": 75,
+      "name": "Allen Mogridge",
+      "pos": "Offensive Tackle",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 76,
+      "name": "Mike Gimbol",
+      "pos": "Offensive Guard",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 81,
+      "name": "Doug Brown",
+      "pos": "Tight End",
+      "classYear": "So."
+    },
+    {
+      "jersey": 82,
+      "name": "Alge Crumpler",
+      "pos": "Tight End",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 84,
+      "name": "Bryan Griffin",
+      "pos": "Tight End",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 88,
+      "name": "Sam Aiken",
+      "pos": "Wide Receiver",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 89,
+      "name": "Sherrod Peace",
+      "pos": "Defensive Tackle",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 90,
+      "name": "Brian Norwood",
+      "pos": "Defensive Tackle",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 94,
+      "name": "Donti Coats",
+      "pos": "Linebacker",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 95,
+      "name": "Chris Bender",
+      "pos": "Place-Kicker",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 98,
+      "name": "Teto Simpson",
+      "pos": "Defensive End",
+      "classYear": "Sr."
+    }
+  ]
+}

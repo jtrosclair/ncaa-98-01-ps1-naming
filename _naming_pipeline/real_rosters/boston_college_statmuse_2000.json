@@ -1,0 +1,362 @@
+{
+  "school": "BOSTON COLLEGE",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/boston-college-eagles-95/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 61,
+      "name": "Robert Bennett",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Doug Bessette",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Eric Boatwright",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Curtis Bolden",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Scott Bradley",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "Ryan Burch",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 84,
+      "name": "Jamal Burke",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Josh Cervi",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "J.P. Comella",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Paul Cook",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Kevin Crane",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Dujuan Daniels",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Dedrick Dewalt",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Horace Dodd",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Kevin Dykes",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Robert Ellis",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Brian Flores",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Antonio Garay",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Kenney Gaskins",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Douglas Goodwin",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "William Green",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Mike Guazzo",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Sean Guthrie",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Tim Hasselbeck",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Joel Hazard",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Keith Hemmings",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Justin Hinds",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Ramon Johnson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Kevin Kiley",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Derrick Knight",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 77,
+      "name": "Dan Koppen",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "Keith Leavitt",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Jerome Ledbetter",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Steve Martin",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Tom Martin",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Kevin McMyler",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Frank Misurelli",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Jonathan Ordway",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Josh Ott",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Ralph Parent",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Emmerson Phillips",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Will Poole",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Ryan Read",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Andy Romanowsky",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 58,
+      "name": "Derric Rossy",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Sean Ryan",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "J.D. Schmidt",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Sandro Sciortino",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Brian St. Pierre",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "T.J. Stancil",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Mike Sutphin",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "D.J. Sutton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Greg Toal",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 39,
+      "name": "Matt Tower",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 38,
+      "name": "K.J. Turkson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Ryan Utzler",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Lenny Walls",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Cedric Washington",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Trevor White",
+      "pos": "DB"
+    }
+  ]
+}

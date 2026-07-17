@@ -1,0 +1,63 @@
+{
+  "school": "TULANE",
+  "season": 1997,
+  "applyMode": "rejected-garbled-ocr",
+  "eligibility": "rejected",
+  "rejectionReason": "Player names/positions are OCR-garbled and cannot support strict identity matching.",
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf",
+  "sourceType": "REJECTED: OCR-garbled extraction from official conference guide",
+  "players": [
+    {
+      "jersey": 4,
+      "name": "kllitts l\u00b7,11-r L\"H"
+    },
+    {
+      "jersey": 38,
+      "name": "S,\u00b7dric clcmons I.I\\"
+    },
+    {
+      "jersey": 12,
+      "name": "Rii,llllti L;uillaume \\\\T"
+    },
+    {
+      "jersey": 96,
+      "name": "l\\rrnl I l.nnilton JlE"
+    },
+    {
+      "jersey": 48,
+      "name": "l\\1\u00b7,1d I !ill p"
+    },
+    {
+      "jersey": 62,
+      "name": "l\u00b7\\\u00b7,111 lvcrson"
+    },
+    {
+      "jersey": 44,
+      "name": "I 1,1r1\u00b7 I 1.icks, 111 LH"
+    },
+    {
+      "jersey": 41,
+      "name": "I let-rick Perry l.l\\"
+    },
+    {
+      "jersey": 29,
+      "name": "vllcu l'hillips S"
+    },
+    {
+      "jersey": 18,
+      "name": "l.lll\\'\\ l'rout ~"
+    },
+    {
+      "jersey": 47,
+      "name": "\\N,11-r,\u00b711 St. lunious CR"
+    },
+    {
+      "jersey": 11,
+      "name": "\\,1vilT S.il.iz.ir LlB"
+    },
+    {
+      "jersey": 17,
+      "name": "l icrri.], Si11gkt,111 LB"
+    }
+  ]
+}

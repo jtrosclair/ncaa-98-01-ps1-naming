@@ -1,0 +1,14 @@
+{
+  "school": "FLORIDA STATE",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://www.nolefan.org/summary/f1997.html",
+  "sourceType": "NoleFan historical reproduction of the 1997 Florida State media-guide roster",
+  "players": [
+    { "jersey": 92, "name": "Jerry Johnson", "pos": "DT" },
+    { "jersey": 95, "name": "Julian Pittman", "pos": "DT" },
+    { "jersey": 98, "name": "David Tulloch", "pos": "DT" },
+    { "jersey": 53, "name": "Corey Simon", "pos": "DT" }
+  ]
+}

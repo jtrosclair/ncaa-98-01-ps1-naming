@@ -1,0 +1,314 @@
+{
+  "school": "NEW MEXICO",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/new-mexico-lobos-645/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Mike Barnett",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Jarrod Baxter",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Walter Bernard",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Desmar Black",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Vladimir Borombozin",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Adrian Boyd",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Jonathan Burrough",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Rudy Caamano",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Rob Caston",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Dante Childress",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "Justin Colburn",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Dwight Counter",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Gary Davis",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Larry Davis",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Jake Farrel",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Joseph Fiola",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Edwin Garrett",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Scott Gerhardt",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Terrell Golden",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Javier Hanson",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Rantie Harper",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 46,
+      "name": "Ted Iacenda",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Brian Johnson",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Casey Kelly",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 39,
+      "name": "Shannon Kincaid",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Mohammed Konte",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Sulayman Konte",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 75,
+      "name": "Jason Lenzmeier",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 58,
+      "name": "Jeff Macrea",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 93,
+      "name": "Joe Maese",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Antonio Manning",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "David Mauer",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Tony Mazotti",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Justin Millea",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Cort Moffitt",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 60,
+      "name": "Guillermo Morrison",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Charles Moss",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Derrell Moten",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Jacob Ordenstein",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Bryan Penley",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Stephen Persley",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Brandon Ratcliff",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "D.J. Renteria",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Kirk Robbins",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Jason Rubin",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Henry Stephens",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Adrian Terry",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 81,
+      "name": "Terrence Thomas",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Jason Welding",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Holmon Wiggins",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Quincy Wright",
+      "pos": "RB"
+    }
+  ]
+}

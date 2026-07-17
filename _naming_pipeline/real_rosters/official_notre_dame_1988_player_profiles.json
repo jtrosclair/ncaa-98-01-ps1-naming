@@ -1,0 +1,175 @@
+{
+  "school": "'88 NOTRE DAME",
+  "season": 1988,
+  "gameSeason": 1999,
+  "source": "https://archives.nd.edu/football/Football-1988.pdf",
+  "sourceType": "official university archive PDF player profiles",
+  "evidenceRule": "Each listed row has an explicit jersey number and position in its source profile header.",
+  "players": [
+    {
+      "jersey": 9,
+      "name": "Tony Rice",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 17,
+      "name": "Kent Graham",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 24,
+      "name": "Mark Green",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 25,
+      "name": "Raghib Ismail",
+      "pos": "Split End"
+    },
+    {
+      "jersey": 12,
+      "name": "Ricky Watters",
+      "pos": "Flanker"
+    },
+    {
+      "jersey": 13,
+      "name": "Pat Eilers",
+      "pos": "Flanker"
+    },
+    {
+      "jersey": 80,
+      "name": "Steve Alaniz",
+      "pos": "Split End"
+    },
+    {
+      "jersey": 86,
+      "name": "Derek Brown",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 88,
+      "name": "Frank Jacobs",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 72,
+      "name": "Joe Allen",
+      "pos": "Off. Tackle"
+    },
+    {
+      "jersey": 52,
+      "name": "Tim Ryan",
+      "pos": "Off. Guard"
+    },
+    {
+      "jersey": 53,
+      "name": "Winston Sandri",
+      "pos": "Off. Guard"
+    },
+    {
+      "jersey": 55,
+      "name": "Mike Heldt",
+      "pos": "Center"
+    },
+    {
+      "jersey": 76,
+      "name": "Gene McGuire",
+      "pos": "Center"
+    },
+    {
+      "jersey": 75,
+      "name": "Tim Grunhard",
+      "pos": "Guard"
+    },
+    {
+      "jersey": 30,
+      "name": "Frank Starns",
+      "pos": "Def. End"
+    },
+    {
+      "jersey": 37,
+      "name": "Scott Kowalkowski",
+      "pos": "Def. End"
+    },
+    {
+      "jersey": 69,
+      "name": "George Williams",
+      "pos": "Def. Tackle"
+    },
+    {
+      "jersey": 50,
+      "name": "Chris Zorich",
+      "pos": "Def. Tackle"
+    },
+    {
+      "jersey": 90,
+      "name": "Jeff Alm",
+      "pos": "Def. Tackle"
+    },
+    {
+      "jersey": 93,
+      "name": "Bob Dahl",
+      "pos": "Def. Tackle"
+    },
+    {
+      "jersey": 38,
+      "name": "Flash Gordon",
+      "pos": "Def. End"
+    },
+    {
+      "jersey": 97,
+      "name": "Arnold Ale",
+      "pos": "Def. End"
+    },
+    {
+      "jersey": 47,
+      "name": "Ned Bolcar",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 34,
+      "name": "Wes Pritchett",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 36,
+      "name": "Donn Grimm",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 1,
+      "name": "Todd Lyght",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 15,
+      "name": "Pat Terrell",
+      "pos": "Free Safety"
+    },
+    {
+      "jersey": 27,
+      "name": "George Streeter",
+      "pos": "Strong Safety"
+    },
+    {
+      "jersey": 26,
+      "name": "Greg Davis",
+      "pos": "Strong Safety"
+    },
+    {
+      "jersey": 29,
+      "name": "Stan Smagala",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 32,
+      "name": "D'Juan Francisco",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 18,
+      "name": "Billy Hackett",
+      "pos": "Kicker"
+    }
+  ]
+}

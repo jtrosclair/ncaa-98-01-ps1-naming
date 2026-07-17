@@ -1,0 +1,527 @@
+{
+  "school": "DARTMOUTH",
+  "season": 1999,
+  "source": "https://dartmouthsports.com/sports/football/roster/1999",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Todd Catlin",
+      "pos": "K"
+    },
+    {
+      "jersey": 2,
+      "name": "Richard Efem",
+      "pos": "CB"
+    },
+    {
+      "jersey": 3,
+      "name": "Kevin Coen",
+      "pos": "TB"
+    },
+    {
+      "jersey": 4,
+      "name": "Alex Csizinsky",
+      "pos": "K/P"
+    },
+    {
+      "jersey": 4,
+      "name": "Lex Hochner",
+      "pos": "QB"
+    },
+    {
+      "jersey": 5,
+      "name": "John Campbell",
+      "pos": "DB"
+    },
+    {
+      "jersey": 5,
+      "name": "Brian Mann",
+      "pos": "QB"
+    },
+    {
+      "jersey": 6,
+      "name": "Matt Norton",
+      "pos": "WR"
+    },
+    {
+      "jersey": 7,
+      "name": "Clay Nelson",
+      "pos": "CB"
+    },
+    {
+      "jersey": 8,
+      "name": "Matt Davis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 8,
+      "name": "Steve Varney",
+      "pos": "LB"
+    },
+    {
+      "jersey": 9,
+      "name": "Alex Ware",
+      "pos": "K/P"
+    },
+    {
+      "jersey": 10,
+      "name": "Greg Smith",
+      "pos": "QB"
+    },
+    {
+      "jersey": 12,
+      "name": "Joseph Kinder",
+      "pos": "FS"
+    },
+    {
+      "jersey": 13,
+      "name": "Mike Poncy",
+      "pos": "WR"
+    },
+    {
+      "jersey": 13,
+      "name": "Weston Sharples",
+      "pos": "QB"
+    },
+    {
+      "jersey": 14,
+      "name": "Nick Murphy",
+      "pos": "WR"
+    },
+    {
+      "jersey": 15,
+      "name": "Tyler Haney",
+      "pos": "WR/DB"
+    },
+    {
+      "jersey": 17,
+      "name": "Wayne Schlobohm",
+      "pos": "P"
+    },
+    {
+      "jersey": 18,
+      "name": "Trevor Nealon",
+      "pos": "CB"
+    },
+    {
+      "jersey": 19,
+      "name": "John Vogler",
+      "pos": "WR"
+    },
+    {
+      "jersey": 20,
+      "name": "Matt Dunning",
+      "pos": "FB"
+    },
+    {
+      "jersey": 21,
+      "name": "Todd Jelen",
+      "pos": "SS"
+    },
+    {
+      "jersey": 22,
+      "name": "Reggie Belhomme",
+      "pos": "TB"
+    },
+    {
+      "jersey": 23,
+      "name": "Clinton Soper",
+      "pos": "TB"
+    },
+    {
+      "jersey": 24,
+      "name": "Michael Gratch",
+      "pos": "TB"
+    },
+    {
+      "jersey": 25,
+      "name": "Evan Fitzpatrick",
+      "pos": "WR"
+    },
+    {
+      "jersey": 25,
+      "name": "Gordon Quist",
+      "pos": "LB"
+    },
+    {
+      "jersey": 26,
+      "name": "Brendan Panda",
+      "pos": "OL"
+    },
+    {
+      "jersey": 27,
+      "name": "Steve Buhrman",
+      "pos": "LB"
+    },
+    {
+      "jersey": 27,
+      "name": "Will Lyons",
+      "pos": "CB"
+    },
+    {
+      "jersey": 28,
+      "name": "Tom Reusser",
+      "pos": "CB"
+    },
+    {
+      "jersey": 29,
+      "name": "Charlie McElligott",
+      "pos": "SS"
+    },
+    {
+      "jersey": 30,
+      "name": "Kansas Henderson",
+      "pos": "WR"
+    },
+    {
+      "jersey": 30,
+      "name": "Aaron Pumerantz",
+      "pos": "TB"
+    },
+    {
+      "jersey": 31,
+      "name": "Spencer Edge",
+      "pos": "FB"
+    },
+    {
+      "jersey": 32,
+      "name": "Bob Bunn",
+      "pos": "FB"
+    },
+    {
+      "jersey": 33,
+      "name": "Joshua Roberts",
+      "pos": "FB"
+    },
+    {
+      "jersey": 34,
+      "name": "Conor Jarvis",
+      "pos": "LB"
+    },
+    {
+      "jersey": 34,
+      "name": "John Karafa",
+      "pos": "LB"
+    },
+    {
+      "jersey": 35,
+      "name": "Jeff MacKay",
+      "pos": "SS"
+    },
+    {
+      "jersey": 36,
+      "name": "Ken Phelan",
+      "pos": "SS"
+    },
+    {
+      "jersey": 37,
+      "name": "Bret Kassen",
+      "pos": "CB"
+    },
+    {
+      "jersey": 38,
+      "name": "John Koranda",
+      "pos": "TB"
+    },
+    {
+      "jersey": 39,
+      "name": "Daniel Anderson",
+      "pos": "FB"
+    },
+    {
+      "jersey": 40,
+      "name": "Brad Eissler",
+      "pos": "SS"
+    },
+    {
+      "jersey": 41,
+      "name": "Casey Bynum",
+      "pos": "SS"
+    },
+    {
+      "jersey": 42,
+      "name": "Michael Paul",
+      "pos": "DB"
+    },
+    {
+      "jersey": 43,
+      "name": "David Reed",
+      "pos": "DE"
+    },
+    {
+      "jersey": 44,
+      "name": "Marcus Rowe",
+      "pos": "SS"
+    },
+    {
+      "jersey": 45,
+      "name": "Damon Austin",
+      "pos": "LB"
+    },
+    {
+      "jersey": 45,
+      "name": "Marshall Hyzdu",
+      "pos": "LB"
+    },
+    {
+      "jersey": 46,
+      "name": "Eric Lerch",
+      "pos": "LB"
+    },
+    {
+      "jersey": 47,
+      "name": "Kyle Swafford",
+      "pos": "OL"
+    },
+    {
+      "jersey": 48,
+      "name": "Matt Mercer",
+      "pos": "LB"
+    },
+    {
+      "jersey": 49,
+      "name": "Justin Martin",
+      "pos": "WR"
+    },
+    {
+      "jersey": 49,
+      "name": "Andy McElaney",
+      "pos": "SS"
+    },
+    {
+      "jersey": 49,
+      "name": "Josh Woods",
+      "pos": "OL"
+    },
+    {
+      "jersey": 50,
+      "name": "Jeff Garrett",
+      "pos": "DT"
+    },
+    {
+      "jersey": 51,
+      "name": "Dennis Walsh",
+      "pos": "DE"
+    },
+    {
+      "jersey": 52,
+      "name": "Tom Urquidez",
+      "pos": "C"
+    },
+    {
+      "jersey": 53,
+      "name": "James O'Leary",
+      "pos": "LB"
+    },
+    {
+      "jersey": 54,
+      "name": "Jon Guynn",
+      "pos": "OG/C"
+    },
+    {
+      "jersey": 55,
+      "name": "Seth Richardson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 56,
+      "name": "Chris Carney",
+      "pos": "OT"
+    },
+    {
+      "jersey": 57,
+      "name": "Andy Erickson",
+      "pos": "OG/C"
+    },
+    {
+      "jersey": 57,
+      "name": "Robert Mansfield",
+      "pos": "TE"
+    },
+    {
+      "jersey": 61,
+      "name": "Ted Heyn",
+      "pos": "C"
+    },
+    {
+      "jersey": 62,
+      "name": "Matt Schroeder",
+      "pos": "DT"
+    },
+    {
+      "jersey": 63,
+      "name": "Brian Graner",
+      "pos": "C"
+    },
+    {
+      "jersey": 64,
+      "name": "Cory Schubring",
+      "pos": "OG/C"
+    },
+    {
+      "jersey": 65,
+      "name": "Jed Manton",
+      "pos": "OL"
+    },
+    {
+      "jersey": 66,
+      "name": "Jim Irwin",
+      "pos": "C"
+    },
+    {
+      "jersey": 67,
+      "name": "Kevin Noone",
+      "pos": "OG/C"
+    },
+    {
+      "jersey": 68,
+      "name": "Adam Wright",
+      "pos": "DT"
+    },
+    {
+      "jersey": 70,
+      "name": "Robert Reeves",
+      "pos": "OT"
+    },
+    {
+      "jersey": 71,
+      "name": "Bill Draznik",
+      "pos": "OL"
+    },
+    {
+      "jersey": 72,
+      "name": "Ryan Mannix",
+      "pos": "DE"
+    },
+    {
+      "jersey": 73,
+      "name": "Caleb Moore",
+      "pos": "OG/C"
+    },
+    {
+      "jersey": 74,
+      "name": "Timothy Faller",
+      "pos": "DT"
+    },
+    {
+      "jersey": 75,
+      "name": "Sean O'Mara",
+      "pos": "OT"
+    },
+    {
+      "jersey": 76,
+      "name": "Trent Falke",
+      "pos": "OT"
+    },
+    {
+      "jersey": 76,
+      "name": "Gannon Sungar",
+      "pos": "OT"
+    },
+    {
+      "jersey": 77,
+      "name": "Nate Mitchell",
+      "pos": "DT"
+    },
+    {
+      "jersey": 79,
+      "name": "Seth Smith",
+      "pos": "OG/C"
+    },
+    {
+      "jersey": 80,
+      "name": "Lee Roach",
+      "pos": "TE"
+    },
+    {
+      "jersey": 81,
+      "name": "Patrick Doherty",
+      "pos": "WR"
+    },
+    {
+      "jersey": 82,
+      "name": "Conner McGee",
+      "pos": "DT"
+    },
+    {
+      "jersey": 83,
+      "name": "Dan Burke",
+      "pos": "WR"
+    },
+    {
+      "jersey": 84,
+      "name": "Brandon Lucas",
+      "pos": "TE"
+    },
+    {
+      "jersey": 85,
+      "name": "Matt DeLellis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 86,
+      "name": "Damien Roomets",
+      "pos": "WR"
+    },
+    {
+      "jersey": 87,
+      "name": "Brian Hood",
+      "pos": "TE"
+    },
+    {
+      "jersey": 89,
+      "name": "Peter Bjorklund",
+      "pos": "DL"
+    },
+    {
+      "jersey": 90,
+      "name": "Kyle Schroeder",
+      "pos": "DE"
+    },
+    {
+      "jersey": 92,
+      "name": "Mathew DeGutes",
+      "pos": "DT"
+    },
+    {
+      "jersey": 92,
+      "name": "Peter Fritz",
+      "pos": "DE"
+    },
+    {
+      "jersey": 93,
+      "name": "Ben Young",
+      "pos": "DL"
+    },
+    {
+      "jersey": 94,
+      "name": "Greg Dietrick",
+      "pos": "DE"
+    },
+    {
+      "jersey": 95,
+      "name": "Matthew Birdseye",
+      "pos": "DE"
+    },
+    {
+      "jersey": 96,
+      "name": "Joe Vinci",
+      "pos": "LB"
+    },
+    {
+      "jersey": 97,
+      "name": "Dan Piening",
+      "pos": "LB"
+    },
+    {
+      "jersey": 98,
+      "name": "Matt Walker",
+      "pos": "DT"
+    },
+    {
+      "jersey": 99,
+      "name": "Dan Hutchinson",
+      "pos": "DE"
+    }
+  ]
+}

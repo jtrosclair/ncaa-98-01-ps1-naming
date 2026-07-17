@@ -1,0 +1,314 @@
+{
+  "school": "SYRACUSE",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/syracuse-orangemen-935/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Will Allen",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "R.J. Anderson",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Barry Baker",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Andrew Benson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Andre Brinson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Dee Brown",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 68,
+      "name": "Chris Buda",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Charles Burton",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Malik Campbell",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Lenny Cusumano",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "William (B.J.) Darnell",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Chris Davis",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Eric Downing",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Jameel Dumas",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 93,
+      "name": "Christian Ferrara",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Diamond Ferri",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Willie Ford",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Jeremie Frazier",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Dwight Freeney",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Louis Gachelin",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Morlon Greenwood",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Quentin Harris",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Mark Holtzman",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Will Hunter",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Maurice Jackson",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "J.R. Johnson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Kyle Johnson",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 84,
+      "name": "Ben Kozik",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Kwazi Leverette",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Aaron Lewis",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Graham Manley",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Maurice McClain",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Maurice Minter",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Johnnie Morant",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "James Mungro",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Troy Nunes",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Latroy Oliver",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Duke Pettijohn",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Jamel Riddle",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 61,
+      "name": "Nick Romeo",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 74,
+      "name": "Kevin Sampson",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Rich Scanlon",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Mike Shafer",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Rickie Simpkins",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Clifton Smith",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Clifford Snell",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Josh Thomas",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 81,
+      "name": "David Tyree",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Keeon Walker",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Rodney Wells",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Pat Woodcock",
+      "pos": "WR"
+    }
+  ]
+}

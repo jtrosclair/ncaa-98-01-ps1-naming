@@ -1,0 +1,15 @@
+{
+  "school": "BAYLOR",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://baylorbears.com/news/2000/6/27/1999_Football_Roster",
+  "sourceType": "Baylor Athletics official 1999 football numerical roster",
+  "players": [
+    { "jersey": 57, "name": "Eric South", "pos": "OL" },
+    { "jersey": 93, "name": "Cliff McDonald", "pos": "DL" },
+    { "jersey": 82, "name": "Dwight Johnson", "pos": "DT" },
+    { "jersey": 91, "name": "James Calvin", "pos": "DT" },
+    { "jersey": 50, "name": "Mike Wooten", "pos": "LB" }
+  ]
+}

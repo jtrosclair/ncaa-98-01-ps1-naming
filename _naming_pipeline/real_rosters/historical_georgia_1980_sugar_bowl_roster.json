@@ -1,0 +1,11 @@
+{
+  "school": "80 GEORGIA",
+  "season": 1980,
+  "gameSeason": 2001,
+  "source": "https://allstatesugarbowl.org/documents/2023/2/28/1981_Sugar_Bowl_Rosters_-_Georgia_vs._Notre_Dame.pdf | https://allstatesugarbowl.org/sports/2022/4/15/47th-annual-sugar-bowl-classic-january-1-1981.aspx",
+  "sourceType": "Sugar Bowl official 1981 game roster for Georgia's completed 1980 season",
+  "evidenceRule": "The Georgia Alphabetical Roster visibly prints No., Name, and Pos. Only #16 Tommy Lewis has both an exact game jersey and a recognizable matching game position (QB). All rows whose game position is an unrecognized P-code are excluded.",
+  "players": [
+    {"jersey":16,"name":"Tommy Lewis","pos":"QB"}
+  ]
+}

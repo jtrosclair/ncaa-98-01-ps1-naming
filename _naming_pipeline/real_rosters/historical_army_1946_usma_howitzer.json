@@ -1,0 +1,16 @@
+{
+  "school": "'46 ARMY",
+  "season": 1946,
+  "gameSeason": 2000,
+  "source": "https://usmalibrary.contentdm.oclc.org/digital/collection/howitzers/id/3825",
+  "sourceType": "United States Military Academy Library, The Howitzer yearbook, Football page 408",
+  "evidenceRule": "The USMA yearbook football roster prints jersey number, player, and position. Only exact jersey plus unambiguous normalized position-family matches are retained. The source's undifferentiated End rows are excluded because they do not safely distinguish the game's WR and TE families.",
+  "players": [
+    {"jersey":17,"name":"Arnold Tucker","pos":"Quarterback"},
+    {"jersey":35,"name":"Felix Blanchard","pos":"Fullback"},
+    {"jersey":41,"name":"Glenn Davis","pos":"Halfback"},
+    {"jersey":56,"name":"Jim Enos","pos":"Center"},
+    {"jersey":64,"name":"Shelton Biles","pos":"Tackle"},
+    {"jersey":74,"name":"Harold Stan Tavzel","pos":"Tackle"}
+  ]
+}

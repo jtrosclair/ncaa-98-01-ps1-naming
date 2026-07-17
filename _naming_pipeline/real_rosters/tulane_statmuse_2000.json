@@ -1,0 +1,320 @@
+{
+  "school": "TULANE",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/tulane-green-wave-978/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Meldon Barnes",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Alex Battard",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 91,
+      "name": "Kenan Blackmon",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Darlvon Bracy",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Percy Branon",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 59,
+      "name": "Ryan Brewer",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Brent Brothers",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Quentin Brown",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Winfred Brown",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 83,
+      "name": "Adrian Burnette",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Tim Carter",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 38,
+      "name": "Kris Coleman",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 84,
+      "name": "Kerwin Cook",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "Lonnie Crayton",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Domonick Crockett",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 39,
+      "name": "Delando Davis",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "David Dorsey",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Floyd Dorsey",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "James Dunn",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Noel Ellis",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Lynaris Elpheage",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Terry Fontenot",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Terrell Harris",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Wesley Heath",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Brant Hocke",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Corey Jones",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Jamal Jones",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Derrick Joseph",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Ky Joseph",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Sam Knight",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Glenn Lemoine",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "J.P. Losman",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Seth Marler",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Adrian Mitchell",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Mewelde Moore",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Mitch Mouton",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Nick Narcisse",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Daniel Nevil",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Jerry Phillips",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Tim Pinter",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Patrick Ramsey",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Zander Robinson",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Casey Roussel",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Jeff Sanchez",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 56,
+      "name": "Corey Sewell",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Roxie Shelvin",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Marlon Tickles",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Mike Truax",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Bryson Westbrook",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Marcus Williams",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Roydell Williams",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "John Wilson",
+      "pos": "DB"
+    }
+  ]
+}

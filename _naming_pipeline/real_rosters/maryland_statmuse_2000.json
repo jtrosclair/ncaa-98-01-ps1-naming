@@ -1,0 +1,332 @@
+{
+  "school": "MARYLAND",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/maryland-terrapins-544/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Leroy Ambush",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Brooks Barnard",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 39,
+      "name": "Kevin Bishop",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 73,
+      "name": "Lamar Bryant",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Omar Cheeseboro",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Curome Cox",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Moises Cruz",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Jeff Dugan",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 56,
+      "name": "James Evans III",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "C.J. Feldheim",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Bernie Fiddler",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Timothy Fischer",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Shawn Forte",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Guilian Gary",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Monte Graves",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Jason Hatala",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "E.J. Henderson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Charles Hill",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Shaun Hill",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Tony Jackson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Eric James",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Kris Jenkins",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Leon Joe",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Landon Jones",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Randall Jones",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Lamont Jordan",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Matt Kalapinski",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Chad Killian",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Brian Kopka",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Reggie Lewis",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Rod Littles",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "James Lynch",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Calvin McCall",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Scooter Monroe",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Marlon Moye-Moore",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Matt Murphy",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Tony Okanlawon",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 84,
+      "name": "Doug Patterson",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Marc Riley",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 71,
+      "name": "Durrand Roundtree",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Scott Rudolph",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "William Shime",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Mukala Sikyala Jr.",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Vedad Siljkovic",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Andrew Smith",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Scott Smith",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 29,
+      "name": "Tyrone Stewart",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Ryan Swift",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Aaron Thompson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Mike Whaley",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Daryl Whitmer",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Jafar Williams",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Madieu Williams",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Dennard Wilson",
+      "pos": "DB"
+    }
+  ]
+}

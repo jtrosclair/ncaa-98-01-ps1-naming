@@ -1,0 +1,12 @@
+{
+  "school": "UNC",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://goheels.com/sports/football/roster/1998",
+  "sourceType": "University of North Carolina Athletics official 1998 football roster",
+  "players": [
+    { "jersey": 92, "name": "Ricco McCain", "pos": "Defensive Tackle" },
+    { "jersey": 96, "name": "Russell Davis", "pos": "Defensive Tackle" }
+  ]
+}

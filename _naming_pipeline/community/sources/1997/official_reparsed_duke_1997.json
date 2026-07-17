@@ -1,0 +1,235 @@
+{
+  "school": "DUKE",
+  "season": 1997,
+  "source": "https://goduke.com/sports/football/roster/1997",
+  "players": [
+    {
+      "jersey": 4,
+      "name": "Jason Jenkins",
+      "pos": "CB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 9,
+      "name": "Jeff Hodrick",
+      "pos": "TE",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 11,
+      "name": "David Green",
+      "pos": "QB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 13,
+      "name": "Darius Clark",
+      "pos": "SS",
+      "classYear": "So."
+    },
+    {
+      "jersey": 15,
+      "name": "Bobby Campbell",
+      "pos": "QB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 16,
+      "name": "Fred Harris",
+      "pos": "CB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 19,
+      "name": "Ben Erdeljac",
+      "pos": "HB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 20,
+      "name": "Kenan Holley",
+      "pos": "CB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 23,
+      "name": "Eric Jones",
+      "pos": "FS",
+      "classYear": "So."
+    },
+    {
+      "jersey": 25,
+      "name": "Matt DeOrio",
+      "pos": "FB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 26,
+      "name": "Quentin Holley",
+      "pos": "CB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 33,
+      "name": "Duane Epperson",
+      "pos": "HB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 35,
+      "name": "Lyle Burdine",
+      "pos": "ILB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 36,
+      "name": "Jason Kasarda",
+      "pos": "FS",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 37,
+      "name": "Lamar Grant",
+      "pos": "CB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 41,
+      "name": "Levar Johnson",
+      "pos": "ILB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 42,
+      "name": "Rob Haile",
+      "pos": "FB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 45,
+      "name": "Jim Kovach",
+      "pos": "ILB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 49,
+      "name": "Todd DeLamielleure",
+      "pos": "ILB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 50,
+      "name": "Ryan Jenkins",
+      "pos": "ILB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 51,
+      "name": "Randy Ament",
+      "pos": "ILB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 54,
+      "name": "Chike Egbuniwe",
+      "pos": "ILB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 57,
+      "name": "Aaron Duke",
+      "pos": "OG",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 58,
+      "name": "Kendral Knight",
+      "pos": "OLB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 60,
+      "name": "Mike Alberto",
+      "pos": "DT",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 62,
+      "name": "John Gordon",
+      "pos": "C",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 68,
+      "name": "Andy Flick",
+      "pos": "OG",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 70,
+      "name": "Troy Austin",
+      "pos": "DT",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 71,
+      "name": "Troy Andrew",
+      "pos": "C",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 74,
+      "name": "Lennie Freidman",
+      "pos": "OG",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 75,
+      "name": "Rob Hines",
+      "pos": "OT",
+      "classYear": "So."
+    },
+    {
+      "jersey": 78,
+      "name": "Jarmoogi Adams",
+      "pos": "OT",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 82,
+      "name": "Joey Bachstein",
+      "pos": "TE",
+      "classYear": "So."
+    },
+    {
+      "jersey": 87,
+      "name": "Mike Hart",
+      "pos": "TE",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 88,
+      "name": "Robert Fleming",
+      "pos": "OG",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 89,
+      "name": "Terrence Dupree",
+      "pos": "TE",
+      "classYear": "So."
+    },
+    {
+      "jersey": 93,
+      "name": "Chris Combs",
+      "pos": "DT",
+      "classYear": "So."
+    },
+    {
+      "jersey": 95,
+      "name": "Tyran Grissom",
+      "pos": "DE",
+      "classYear": "Fr."
+    }
+  ]
+}

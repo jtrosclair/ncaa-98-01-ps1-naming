@@ -1,0 +1,11 @@
+{
+  "school": "BYU",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://byucougars.com/sports/football/roster/season/1997",
+  "sourceType": "BYU Athletics official 1997 football roster",
+  "players": [
+    { "jersey": 92, "name": "Ryan Denney", "pos": "Defensive End" }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "school": "CALIFORNIA",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/california-golden-bears-139/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Charon Arnold",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Nnamdi Asomugha",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Chris Ball",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Tully Banta-Cain",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Josh Beckham",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "James Bethea",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Kyle Boller",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Andre Carter",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Sean Currin",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Marcus Daniels",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 77,
+      "name": "Derek Deutsch",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 60,
+      "name": "Reed Diehl",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 84,
+      "name": "Terrance Dotsy",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Joseph Echema",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Adimchinobe Echemandu",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Pana Faumuina",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Marcus Fields",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Tyler Fredrickson",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Scott Fujita",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Jonathan Giesel",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Dewey Hale",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Nick Harris",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Chad Heydorff",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Eric Holtfreter",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Calvin Hosey",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Joe Igber",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Chidi Iwuoma",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Roy Jackson",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Mark-Christian Jensen",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "J.J. Jimenez",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Keala Keanaaina",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 56,
+      "name": "John Klotsche",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 65,
+      "name": "Brandon Ludwig",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Chase Lyman",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Geoff McArthur",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Saleem Muhammad",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Matt Nixon",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "Daniel Nwangwu",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 59,
+      "name": "Shaun Paga",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Harold Pearson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Marvin Philip",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Phillip Pipersburg",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Jemeel Powell",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Cliff Roberts",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "J.P. Segura",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "James Smith",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Jason Smith",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Ryan Stanger",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Adam Sugarman",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Brian Surgener",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Derek Swafford",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Tom Swoboda",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "Scott Tercero",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Paul Ugenti",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Jacob Waasdorp",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Lashaun Ward",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Bert Watts",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Brian White",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 63,
+      "name": "Mark Wilson",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Derek Zahler",
+      "pos": "LB"
+    }
+  ]
+}

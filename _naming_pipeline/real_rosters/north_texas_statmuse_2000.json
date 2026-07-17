@@ -1,0 +1,338 @@
+{
+  "school": "NORTH TEXAS",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/north-texas-mean-green-677/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 29,
+      "name": "Jason Ball",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Eric Bridges",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Richard Bridges",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Taylor Casey",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 83,
+      "name": "Will Chinn",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Justin Claborn",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Luke Coe",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 65,
+      "name": "Luke Conder",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Robert Conrad",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Byron Curtis",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Trey Davis",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Dustin Dean",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 81,
+      "name": "Brent Degroot",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Lawrence Ellis",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Randy Gardner",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Scott Hall",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 93,
+      "name": "Gabe Haro",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Jeff Harris",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Joey Harrison",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Michael Hickmon",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 70,
+      "name": "Ian Hobbs",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Aaron Holly",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Nick Hoppe",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Kevin Howard",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Chris Hurd",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Ty Jackson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Craig Jones",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Brad Kassell",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "Brandon Kennedy",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 79,
+      "name": "Chris Land",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 74,
+      "name": "Marlon Lee",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "George Marshall",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Corrie Massey",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Don McGee",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Chris McIver",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "Ladarrin McLane",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 38,
+      "name": "Ben Miller",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Heath Moody",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 89,
+      "name": "Jeff Muenchow",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 73,
+      "name": "Alex Pahulu",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 56,
+      "name": "Ron Paris",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 83,
+      "name": "Sam Parker",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Corry Pertile",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Fred Pertile",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Buck Prevette",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 91,
+      "name": "Chris Ridgeway",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Jeff Rodgers",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "John Ryan",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Cody Spencer",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Spencer Stack",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Justin Warren",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Robert Whitehead",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Ja'Quay Wilburn",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Donovan Wright",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 77,
+      "name": "Nick Zuniga",
+      "pos": "OL"
+    }
+  ]
+}

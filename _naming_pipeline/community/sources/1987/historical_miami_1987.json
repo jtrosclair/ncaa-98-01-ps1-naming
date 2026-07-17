@@ -1,0 +1,542 @@
+{
+  "school": "'87 MIAMI",
+  "season": 1987,
+  "gameSeason": 1999,
+  "source": "https://miamihurricanes.com/sports/football/roster/season/1987-88/",
+  "players": [
+    {
+      "classYear": "Sophomore",
+      "jersey": 1,
+      "name": "Edgar Benes",
+      "pos": "Kicker"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 2,
+      "name": "Sung Kim",
+      "pos": "Kicker"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 3,
+      "name": "Randal Hill",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 4,
+      "name": "Steve Walsh",
+      "pos": "Quarterback"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 5,
+      "name": "Melvin Bratton",
+      "pos": "Fullback"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 6,
+      "name": "Kenny Berry",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 7,
+      "name": "Craig Erickson",
+      "pos": "Quarterback"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 8,
+      "name": "Greg Jones",
+      "pos": "Quarterback"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 9,
+      "name": "Brian Blades",
+      "pos": "Wide Receiver"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 11,
+      "name": "Dale Dawkins",
+      "pos": "Wide receiver"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 13,
+      "name": "Bret Velde",
+      "pos": "Wide Receiver"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 15,
+      "name": "Jason Hicks",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 17,
+      "name": "Trevor Weeks",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 18,
+      "name": "Tolbert Bain",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 19,
+      "name": "Darrell Fullington",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 20,
+      "name": "Shannon Crowell",
+      "pos": "Runningback"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 21,
+      "name": "Alex Johnson",
+      "pos": "Runningback"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 22,
+      "name": "Randy Shannon",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 23,
+      "name": "Robert Bailey",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 25,
+      "name": "Greg Cox",
+      "pos": "Kicker"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 26,
+      "name": "Hilton Mobley",
+      "pos": "Runningback"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 27,
+      "name": "Michael Johnson",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 28,
+      "name": "Leonard Conley",
+      "pos": "Runningback"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 29,
+      "name": "Donald Ellis",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 30,
+      "name": "Darius Frazier",
+      "pos": "Fullback"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 31,
+      "name": "Freddy Highsmith",
+      "pos": "Fullback"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 32,
+      "name": "Selwyn Brown",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 33,
+      "name": "Brett Perriman",
+      "pos": "Wide Receiver"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 34,
+      "name": "Tracy Waiters",
+      "pos": "Fullback"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 35,
+      "name": "Herbert James",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 36,
+      "name": "Bennie Blades",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 37,
+      "name": "Aaron Doyle",
+      "pos": "Wide Receiver"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 38,
+      "name": "Jeff Feagles",
+      "pos": "Punter"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 39,
+      "name": "Bobby Harden",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 40,
+      "name": "Sandy Jack",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 41,
+      "name": "Eric Ham",
+      "pos": "Fullback"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 43,
+      "name": "Gary Cleveland",
+      "pos": "Runningback"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 45,
+      "name": "George. Jr Mira",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 46,
+      "name": "Nate Watson",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 47,
+      "name": "Michael Irvin",
+      "pos": "Wide Receiver"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 48,
+      "name": "Bubba McDowell",
+      "pos": "Defensive Back"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 49,
+      "name": "Maurice Crum",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 50,
+      "name": "Bobby Garcia",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 51,
+      "name": "Bukasa Kalombo",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Junior",
+      "jersey": 52,
+      "name": "Darren Bruce",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 53,
+      "name": "Steve Blyth",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 54,
+      "name": "Bill Hawkins",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 55,
+      "name": "Randy Bethel",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 56,
+      "name": "Chris Bell",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 57,
+      "name": "Bernard Clark",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 58,
+      "name": "Willis Peguese",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 59,
+      "name": "Luis Cristobal",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 60,
+      "name": "David Guest",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 62,
+      "name": "Gary Mahon",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 63,
+      "name": "Jimmie Jones",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 64,
+      "name": "Rod Holder",
+      "pos": "Tight End"
+    },
+    {
+      "classYear": "Sophomore",
+      "jersey": 65,
+      "name": "Steve Rosinski",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 66,
+      "name": "Darren Handy",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 67,
+      "name": "Russell Maryland",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 68,
+      "name": "Barry Panfil",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 70,
+      "name": "Claude Jones",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 71,
+      "name": "Matt Patchan",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 72,
+      "name": "Todd Keene",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 73,
+      "name": "Leon Searcy",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 74,
+      "name": "Daniel Downey",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 75,
+      "name": "John O'Neil",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 76,
+      "name": "Scott Provin",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 77,
+      "name": "Mark Evans",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 78,
+      "name": "Bill Schaefer",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 79,
+      "name": "Mike Sullivan",
+      "pos": "Offensive Line"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 80,
+      "name": "Derrick Golden",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 81,
+      "name": "Milton Biggins",
+      "pos": "Tight End"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 82,
+      "name": "Charles Henry",
+      "pos": "Tight End"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 83,
+      "name": "Andre Brown",
+      "pos": "Wide Receiver"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 84,
+      "name": "Rob Chudzinski",
+      "pos": "Tight End"
+    },
+    {
+      "classYear": "Redshirt Freshman",
+      "jersey": 85,
+      "name": "Kevin Harris",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 86,
+      "name": "Derwin Jones",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Redshirt Senior",
+      "jersey": 87,
+      "name": "Alfredo Roberts",
+      "pos": "Tight End"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 88,
+      "name": "Dennis Kelleher",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 90,
+      "name": "Joe Moore",
+      "pos": "Tight End"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 92,
+      "name": "Marty Golloher",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 93,
+      "name": "Dan Sileo",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Redshirt Sophomore",
+      "jersey": 94,
+      "name": "Greg Mark",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 95,
+      "name": "Eric Miller",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Fifth Year",
+      "jersey": 96,
+      "name": "Daniel Stubbs",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 97,
+      "name": "Anthony Hamlet",
+      "pos": "Defensive End"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 97,
+      "name": "Earnest Parish",
+      "pos": "Defensive Line"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 98,
+      "name": "Kelvin Harris",
+      "pos": "Linebacker"
+    },
+    {
+      "classYear": "Freshman",
+      "jersey": 99,
+      "name": "Matt Britton",
+      "pos": "Linebacker"
+    }
+  ]
+}

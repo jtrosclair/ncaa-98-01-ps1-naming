@@ -1,0 +1,337 @@
+{
+  "school": "COLORADO STATE",
+  "season": 2000,
+  "source": "https://csurams.com/sports/football/roster/2000",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Duan Ruff",
+      "pos": "Running Back",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 2,
+      "name": "Terrence Gibson",
+      "pos": "Defensive Back",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 3,
+      "name": "Aaron Day",
+      "pos": "Running Back",
+      "classYear": "So."
+    },
+    {
+      "jersey": 3,
+      "name": "Brady Bensen",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 4,
+      "name": "Pete Rebstock",
+      "pos": "Wide Receiver",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 5,
+      "name": "Troy McPeak",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 7,
+      "name": "Thal Woods",
+      "pos": "Defensive Back",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 7,
+      "name": "Steve Cutlip",
+      "pos": "Quarterback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 8,
+      "name": "Jason Hessler",
+      "pos": "Defensive Back",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 11,
+      "name": "Lamar Anderson",
+      "pos": "Wide Receiver",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 12,
+      "name": "J.W. Morgan",
+      "pos": "Quarterback",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 13,
+      "name": "D.J. Busch",
+      "pos": "Quarterback",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 15,
+      "name": "Matt Newton",
+      "pos": "Quarterback",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 15,
+      "name": "Jason Hepp",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 16,
+      "name": "Jon Boyer",
+      "pos": "Quarterback",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 18,
+      "name": "Lenzie Williams",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 19,
+      "name": "C.W. Hurst",
+      "pos": "Kicker",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 19,
+      "name": "Cory Hess",
+      "pos": "Quarterback",
+      "classYear": "So."
+    },
+    {
+      "jersey": 20,
+      "name": "Rhett Nelson",
+      "pos": "Defensive Back",
+      "classYear": "So."
+    },
+    {
+      "jersey": 22,
+      "name": "Jason Gallimore",
+      "pos": "Defensive Back",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 23,
+      "name": "Kent Naughton",
+      "pos": "Kicker",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 23,
+      "name": "Eric Jackson",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 24,
+      "name": "Landon Jones",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 24,
+      "name": "Jeff McGarity",
+      "pos": "Running Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 25,
+      "name": "Frank Rice",
+      "pos": "Wide Receiver",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 26,
+      "name": "Justin Gallimore",
+      "pos": "Defensive Back",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 26,
+      "name": "Brandyn Hohs",
+      "pos": "Wide Receiver",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 27,
+      "name": "Dallas Davis",
+      "pos": "Wide Receiver",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 27,
+      "name": "Phil Law",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 28,
+      "name": "Alanzo Floyd",
+      "pos": "Running Back/Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 29,
+      "name": "Aaron Sprague",
+      "pos": "Defensive Back",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 31,
+      "name": "Ameer Lowe",
+      "pos": "Defensive Back",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 32,
+      "name": "Cecil Sapp",
+      "pos": "Running Back",
+      "classYear": "So."
+    },
+    {
+      "jersey": 34,
+      "name": "Joey Huber",
+      "pos": "Punter",
+      "classYear": "So."
+    },
+    {
+      "jersey": 35,
+      "name": "Dexter Wynn",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 38,
+      "name": "John Howell",
+      "pos": "Defensive Back",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 39,
+      "name": "Nick Porter",
+      "pos": "Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 40,
+      "name": "Jack Roberson",
+      "pos": "Defensive Back/Line Backer",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 41,
+      "name": "Rahsaan Sanders",
+      "pos": "Running Back",
+      "classYear": "So."
+    },
+    {
+      "jersey": 42,
+      "name": "Pat McGraw",
+      "pos": "Defensive Line/Tight End",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 46,
+      "name": "Peter Hogan",
+      "pos": "Defensive End",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 59,
+      "name": "Richie Alpers",
+      "pos": "Long Snapper",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 80,
+      "name": "Nick Schaumburg",
+      "pos": "Tight End",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 81,
+      "name": "Chris Pittman",
+      "pos": "Wide Receiver",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 82,
+      "name": "Brad Svoboda",
+      "pos": "Wide Receiver",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 83,
+      "name": "Russell Sprague",
+      "pos": "Wide Receiver/Defensive Back",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 84,
+      "name": "Wallace Thomas",
+      "pos": "Defensive End",
+      "classYear": "So."
+    },
+    {
+      "jersey": 85,
+      "name": "Eric Hill",
+      "pos": "Wide Receiver",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 86,
+      "name": "Cory Woolstenhulme",
+      "pos": "Tight End/Half Back",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 87,
+      "name": "Joey Cuppari",
+      "pos": "Wide Receiver",
+      "classYear": "So."
+    },
+    {
+      "jersey": 88,
+      "name": "Jose Ochoa",
+      "pos": "Tight End",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 89,
+      "name": "Will Layne",
+      "pos": "Wide Receiver",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 92,
+      "name": "Matt Baldischwiler",
+      "pos": "Tight End",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 93,
+      "name": "Joel Dreessen",
+      "pos": "Tight End",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 94,
+      "name": "James Sondrup",
+      "pos": "Tight End",
+      "classYear": "Fr."
+    }
+  ]
+}

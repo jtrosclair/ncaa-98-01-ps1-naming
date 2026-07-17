@@ -1,0 +1,362 @@
+{
+  "school": "WASHINGTON",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/washington-huskies-1018/roster/2000",
+  "players": [
+    {
+      "jersey": 9,
+      "name": "Hakim Akbar",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Roc Alexander",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 24,
+      "name": "Rich Alexis",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 15,
+      "name": "John Anderson",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 20,
+      "name": "Paul Arnold",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 72,
+      "name": "Todd Bachert",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 64,
+      "name": "Kyle Benn",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 43,
+      "name": "Owen Biddle",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 31,
+      "name": "Sam Blanche",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 10,
+      "name": "Toure Butler",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 34,
+      "name": "Greg Carothers",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 29,
+      "name": "Braxton Cleman",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 97,
+      "name": "Joe Collier",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 47,
+      "name": "Pat Conniff",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 88,
+      "name": "Marquis Cooper",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 24,
+      "name": "Derrell Daniels",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 19,
+      "name": "Wondame Davis",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 18,
+      "name": "Todd Elstrom",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 16,
+      "name": "Ryan Fleming",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 53,
+      "name": "Odell George",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 35,
+      "name": "John Hart",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 46,
+      "name": "Ossim Hatem",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 7,
+      "name": "Wilbur Hooks",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 8,
+      "name": "Willie Hurst",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 21,
+      "name": "Derrick Johnson",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 76,
+      "name": "Ryan Julian",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 47,
+      "name": "Anthony Kelley",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 71,
+      "name": "Brent Knopp",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 42,
+      "name": "Tyler Krambrink",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 12,
+      "name": "Omare Lowe",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 41,
+      "name": "Ben Mahdavi",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 40,
+      "name": "Spencer Marona",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 28,
+      "name": "Chris Massey",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 26,
+      "name": "Jimmy Newell",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 67,
+      "name": "Nick Newton",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 32,
+      "name": "Nick Olszewski",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 4,
+      "name": "Jeremiah Pharms",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Cody Pickett",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 5,
+      "name": "Patrick Reddick",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 80,
+      "name": "Justin Robbins",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 98,
+      "name": "Marcus Roberson",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 77,
+      "name": "Matt Rogers",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 68,
+      "name": "Elliot Silvers",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 14,
+      "name": "Jim Skurski",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 59,
+      "name": "Jerome Stevens",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 14,
+      "name": "Jerramy Stevens",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 30,
+      "name": "Sean Sweat",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 70,
+      "name": "Larry Tripplett",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 11,
+      "name": "Marques Tuiasosopo",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 23,
+      "name": "Anthony Vontoure",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 58,
+      "name": "Oye Waddell",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 45,
+      "name": "Ken Walker",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 71,
+      "name": "Chad Ward",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 84,
+      "name": "Kevin Ware",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 85,
+      "name": "John Westra",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 25,
+      "name": "Curtis Williams",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 1,
+      "name": "Jafar Williams",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "Jamaun Willis",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 48,
+      "name": "Matthias Wilson",
+      "pos": "RB",
+      "classYear": null
+    }
+  ]
+}

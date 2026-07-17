@@ -1,0 +1,551 @@
+{
+  "school": "IDAHO",
+  "season": 1997,
+  "applyMode": "rejected-unverified-season",
+  "eligibility": "rejected",
+  "rejectionReason": "The current official roster URL serves modern players, not a verified 1997 roster.",
+  "source": "https://govandals.com/sports/football/roster/1997",
+  "sourceType": "REJECTED: URL no longer verifies the claimed historical season",
+  "players": [
+    {
+      "jersey": 0,
+      "name": "Davon Donaldson",
+      "pos": "LB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 0,
+      "name": "Marquawn McCraney",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 1,
+      "name": "P.J. Blanchard",
+      "pos": "DB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 1,
+      "name": "Jackson Weng",
+      "pos": "WR",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 2,
+      "name": "Lonyatta Alexander Jr.",
+      "pos": "WR",
+      "classYear": "Gr."
+    },
+    {
+      "jersey": 2,
+      "name": "Ishaan Daniels",
+      "pos": "DB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 3,
+      "name": "Hysan Dalton",
+      "pos": "DB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 3,
+      "name": "Joshua Wood",
+      "pos": "QB",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 4,
+      "name": "Tony Harste",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 4,
+      "name": "Khaled Rawls",
+      "pos": "DB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 5,
+      "name": "Holden Bea",
+      "pos": "QB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 5,
+      "name": "Mika Roberson",
+      "pos": "DB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 6,
+      "name": "Trais Higgins",
+      "pos": "WR",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 6,
+      "name": "Tyrane Stewart",
+      "pos": "DB",
+      "classYear": "Gr."
+    },
+    {
+      "jersey": 7,
+      "name": "Damonte Bias",
+      "pos": "RB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 7,
+      "name": "Aaron Kinsey",
+      "pos": "DB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 8,
+      "name": "Tim  Jackson",
+      "pos": "S",
+      "classYear": "Gr."
+    },
+    {
+      "jersey": 10,
+      "name": "Jamarion Augustus",
+      "pos": "DE",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 11,
+      "name": "Darrell Gipson Jr.",
+      "pos": "LB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 11,
+      "name": "Nolan McWilliams",
+      "pos": "WR",
+      "classYear": "So."
+    },
+    {
+      "jersey": 12,
+      "name": "Brody Michael",
+      "pos": "S",
+      "classYear": "So."
+    },
+    {
+      "jersey": 12,
+      "name": "Kage Repenn",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 13,
+      "name": "Chance Bogan",
+      "pos": "TE",
+      "classYear": "Gr."
+    },
+    {
+      "jersey": 14,
+      "name": "Kai Richardson",
+      "pos": "DE",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 14,
+      "name": "Sawyer Teeney",
+      "pos": "QB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 15,
+      "name": "Daveon Superales",
+      "pos": "WR",
+      "classYear": "So."
+    },
+    {
+      "jersey": 15,
+      "name": "Zach Wusstig",
+      "pos": "S",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 16,
+      "name": "Javen Augustus",
+      "pos": "DE",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 16,
+      "name": "Blitz McCarty",
+      "pos": "QB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 18,
+      "name": "J.J Homuth",
+      "pos": "TE",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 19,
+      "name": "Orion Peters",
+      "pos": "WR",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 19,
+      "name": "Brayden Rice",
+      "pos": "S",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 21,
+      "name": "Isiah Bivins",
+      "pos": "DB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 21,
+      "name": "Aiden Nixon",
+      "pos": "TE",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 22,
+      "name": "Wyatt Mickelberry",
+      "pos": "RB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 23,
+      "name": "Art Williams",
+      "pos": "RB",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 24,
+      "name": "Kenny Golston",
+      "pos": "RB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 24,
+      "name": "Jayden Rice-Claiborne",
+      "pos": "DB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 25,
+      "name": "Braxton Lawrence",
+      "pos": "DL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 25,
+      "name": "Carlos Matheney",
+      "pos": "RB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 26,
+      "name": "Tsiyown Lowery",
+      "pos": "DB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 28,
+      "name": "Ferrari Miller",
+      "pos": "RB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 29,
+      "name": "Owen Adams",
+      "pos": "K/P",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 30,
+      "name": "Taeshaun Reese",
+      "pos": "RB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 31,
+      "name": "Martin Rhyne",
+      "pos": "LB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 33,
+      "name": "Julian Lee",
+      "pos": "DL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 37,
+      "name": "Hayden Kincheloe",
+      "pos": "RB",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 37,
+      "name": "Ocean Taufa",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 38,
+      "name": "Nikko Speer",
+      "pos": "LB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 39,
+      "name": "Jacob Skobis",
+      "pos": "DB",
+      "classYear": "Gr."
+    },
+    {
+      "jersey": 40,
+      "name": "Harrison Deshazer",
+      "pos": "DL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 41,
+      "name": "Mason Krahn",
+      "pos": "DL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 42,
+      "name": "Ryder Bordner",
+      "pos": "LB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 44,
+      "name": "Cruz Hepburn",
+      "pos": "LB",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 45,
+      "name": "Mitchel Jaskowiak",
+      "pos": "DL",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 46,
+      "name": "Dylan Fischer",
+      "pos": "LS",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 48,
+      "name": "Owen Forsman",
+      "pos": "K",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 50,
+      "name": "La'anui Meyers",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 50,
+      "name": "Layton Vining",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 51,
+      "name": "Leon Evans",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 51,
+      "name": "Shepard Fish",
+      "pos": "DL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 52,
+      "name": "Jack Giannini",
+      "pos": "LB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 52,
+      "name": "Kiegan Henson",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 54,
+      "name": "Alex Green",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 54,
+      "name": "Titus Ringor",
+      "pos": "DL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 55,
+      "name": "Ma'ake Apo",
+      "pos": "DL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 55,
+      "name": "Austin Leykam",
+      "pos": "OL",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 57,
+      "name": "Jayden Fernandez",
+      "pos": "LS",
+      "classYear": "So."
+    },
+    {
+      "jersey": 62,
+      "name": "Cameron Glenn",
+      "pos": "OL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 63,
+      "name": "Ryan Holmes",
+      "pos": "OL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 66,
+      "name": "Ryan Kawalek",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 67,
+      "name": "Tyler Skinner",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 68,
+      "name": "Charlie Vliem",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 70,
+      "name": "Zach Penner",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 71,
+      "name": "Howard Stedford",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 72,
+      "name": "Gabe Staszak",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 73,
+      "name": "Nathan Pritchard",
+      "pos": "OL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 75,
+      "name": "LeRonn Nelson",
+      "pos": "OL",
+      "classYear": "So."
+    },
+    {
+      "jersey": 77,
+      "name": "Kaden Haeckel",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 81,
+      "name": "Noah West-Baranco",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 83,
+      "name": "Sawyer Hewett",
+      "pos": "WR",
+      "classYear": "So."
+    },
+    {
+      "jersey": 84,
+      "name": "Joseph Vinup",
+      "pos": "WR",
+      "classYear": "So."
+    },
+    {
+      "jersey": 85,
+      "name": "Mason Culmer",
+      "pos": "TE",
+      "classYear": "So."
+    },
+    {
+      "jersey": 88,
+      "name": "Gus Donnerberg",
+      "pos": "TE",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 89,
+      "name": "Ryan Jezioro",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 91,
+      "name": "Cameron Pope",
+      "pos": "K",
+      "classYear": "Gr."
+    },
+    {
+      "jersey": 91,
+      "name": "Malakai Railton-Stewart",
+      "pos": "DL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 97,
+      "name": "Frederick Lujan III",
+      "pos": "DL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 98,
+      "name": "Hikifo'Ou Maile",
+      "pos": "DL",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 99,
+      "name": "Luke Teskey",
+      "pos": "DE",
+      "classYear": "Gr."
+    }
+  ]
+}

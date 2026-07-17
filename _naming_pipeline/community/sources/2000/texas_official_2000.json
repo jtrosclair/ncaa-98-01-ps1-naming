@@ -1,0 +1,462 @@
+{
+  "school": "TEXAS",
+  "season": 2000,
+  "source": "https://texaslonghorns.com/sports/2013/6/28/FB_2000_Roster.aspx",
+  "players": [
+    {
+      "jersey": 89,
+      "name": "Anderson, Jermain",
+      "pos": "DE"
+    },
+    {
+      "jersey": 11,
+      "name": "Applewhite, Major",
+      "pos": "QB"
+    },
+    {
+      "jersey": 21,
+      "name": "Babers, Roderick",
+      "pos": "CB"
+    },
+    {
+      "jersey": 45,
+      "name": "Boyd, Reed",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 69,
+      "name": "Bradford, Corey",
+      "pos": "OG"
+    },
+    {
+      "jersey": 5,
+      "name": "Brooks, Ahmad",
+      "pos": "CB"
+    },
+    {
+      "jersey": 24,
+      "name": "Brown, Greg",
+      "pos": "FS"
+    },
+    {
+      "jersey": 28,
+      "name": "Campion, Paul*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 28,
+      "name": "Collier, Monti",
+      "pos": "CB"
+    },
+    {
+      "jersey": 77,
+      "name": "Cooper, Doug*",
+      "pos": "DL"
+    },
+    {
+      "jersey": 99,
+      "name": "Curry, Derrick",
+      "pos": "DT"
+    },
+    {
+      "jersey": 70,
+      "name": "Davis, Leonard",
+      "pos": "OT"
+    },
+    {
+      "jersey": 71,
+      "name": "Doane, Robbie",
+      "pos": "OT"
+    },
+    {
+      "jersey": 76,
+      "name": "Dockery, Derrick",
+      "pos": "OG"
+    },
+    {
+      "jersey": 8,
+      "name": "Ellis, Artie",
+      "pos": "WR"
+    },
+    {
+      "jersey": 47,
+      "name": "Emley, Scott*",
+      "pos": "LB"
+    },
+    {
+      "jersey": 2,
+      "name": "Flowers, Montrell",
+      "pos": "WR"
+    },
+    {
+      "jersey": 7,
+      "name": "Garcia, Courtnee",
+      "pos": "WR"
+    },
+    {
+      "jersey": 22,
+      "name": "Geiggar, Phillip",
+      "pos": "FS"
+    },
+    {
+      "jersey": 48,
+      "name": "Gordon, Maurice",
+      "pos": "DE"
+    },
+    {
+      "jersey": 64,
+      "name": "Hampton, Casey",
+      "pos": "DT"
+    },
+    {
+      "jersey": 15,
+      "name": "Hanson, Gerald",
+      "pos": "WR"
+    },
+    {
+      "jersey": 33,
+      "name": "Hayter, Kenny",
+      "pos": "RB"
+    },
+    {
+      "jersey": 98,
+      "name": "Haywood, Ryan",
+      "pos": "DT"
+    },
+    {
+      "jersey": 86,
+      "name": "Healy, Brandon",
+      "pos": "WR"
+    },
+    {
+      "jersey": 38,
+      "name": "Hedgecock, Brandon*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 40,
+      "name": "Hermes, Bradford*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 27,
+      "name": "Hightower, Richard*",
+      "pos": "WR"
+    },
+    {
+      "jersey": 1,
+      "name": "Hill, Ervis",
+      "pos": "CB"
+    },
+    {
+      "jersey": 27,
+      "name": "Holland, Bobby*",
+      "pos": "RB"
+    },
+    {
+      "jersey": 61,
+      "name": "Holloway, Tillman",
+      "pos": "OG"
+    },
+    {
+      "jersey": 32,
+      "name": "Hunt, Kyle*",
+      "pos": "RB"
+    },
+    {
+      "jersey": 28,
+      "name": "Ike, Victor",
+      "pos": "RB"
+    },
+    {
+      "jersey": 23,
+      "name": "Jackson, Lee",
+      "pos": "SS"
+    },
+    {
+      "jersey": 6,
+      "name": "Jammer, Quentin",
+      "pos": "CB"
+    },
+    {
+      "jersey": 35,
+      "name": "Jenkins, Levar",
+      "pos": "FS"
+    },
+    {
+      "jersey": 82,
+      "name": "Johnson, B.J.",
+      "pos": "WR"
+    },
+    {
+      "jersey": 81,
+      "name": "Jones, Mike",
+      "pos": "TE"
+    },
+    {
+      "jersey": 39,
+      "name": "Jones, Tyrone",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 31,
+      "name": "Kaspar, Nathan*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 77,
+      "name": "Kirk-Hughes, Antwan",
+      "pos": "OG"
+    },
+    {
+      "jersey": 65,
+      "name": "Lee, Stevie",
+      "pos": "DT"
+    },
+    {
+      "jersey": 10,
+      "name": "Lewis, De’Andre",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 89,
+      "name": "Loeffler, Cullen*",
+      "pos": "TE"
+    },
+    {
+      "jersey": 33,
+      "name": "Long, Ryan",
+      "pos": "P/PK"
+    },
+    {
+      "jersey": 42,
+      "name": "Lynch, David*",
+      "pos": "LB"
+    },
+    {
+      "jersey": 31,
+      "name": "McClintock, O.J.",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 42,
+      "name": "McConathy, Adam",
+      "pos": "DE"
+    },
+    {
+      "jersey": 15,
+      "name": "McFadden, Matt",
+      "pos": "PK/P"
+    },
+    {
+      "jersey": 94,
+      "name": "McKay, Miguel",
+      "pos": "DT"
+    },
+    {
+      "jersey": 50,
+      "name": "McWilliams, Hunter*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 57,
+      "name": "Metta, Ammanual*",
+      "pos": "LB"
+    },
+    {
+      "jersey": 3,
+      "name": "Mitchell, Hodges",
+      "pos": "RB"
+    },
+    {
+      "jersey": 5,
+      "name": "Mock, Chance",
+      "pos": "QB"
+    },
+    {
+      "jersey": 26,
+      "name": "Musselman, Matt*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 67,
+      "name": "Nethercut, Robby*",
+      "pos": "OL"
+    },
+    {
+      "jersey": 30,
+      "name": "Nguyen, Tien Van*",
+      "pos": "LB"
+    },
+    {
+      "jersey": 9,
+      "name": "Pearson, Dakarai",
+      "pos": "FS"
+    },
+    {
+      "jersey": 44,
+      "name": "Pittman, Cole",
+      "pos": "DE"
+    },
+    {
+      "jersey": 66,
+      "name": "Quye, Cory",
+      "pos": "OT"
+    },
+    {
+      "jersey": 2,
+      "name": "Rawls, Everick",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 40,
+      "name": "Redding, Cory",
+      "pos": "DE"
+    },
+    {
+      "jersey": 30,
+      "name": "Richardson, Tyrone",
+      "pos": "RB"
+    },
+    {
+      "jersey": 25,
+      "name": "Robin, Brett",
+      "pos": "RB"
+    },
+    {
+      "jersey": 73,
+      "name": "Rogers, Shaun",
+      "pos": "DT"
+    },
+    {
+      "jersey": 14,
+      "name": "Sands, Steve*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 55,
+      "name": "Satchell, Aurmon",
+      "pos": "LB"
+    },
+    {
+      "jersey": 80,
+      "name": "Scaife, Bo",
+      "pos": "TE"
+    },
+    {
+      "jersey": 58,
+      "name": "Sendlein, Austin",
+      "pos": "LB"
+    },
+    {
+      "jersey": 87,
+      "name": "Shanahan, Kyle*",
+      "pos": "WR"
+    },
+    {
+      "jersey": 1,
+      "name": "Simms, Chris",
+      "pos": "QB"
+    },
+    {
+      "jersey": 98,
+      "name": "Slagle, Travis*",
+      "pos": "DE"
+    },
+    {
+      "jersey": 47,
+      "name": "Smith, Justin",
+      "pos": "P/PK"
+    },
+    {
+      "jersey": 36,
+      "name": "Stevens, Chad",
+      "pos": "RB"
+    },
+    {
+      "jersey": 13,
+      "name": "Stockton, Kris",
+      "pos": "PK/P"
+    },
+    {
+      "jersey": 49,
+      "name": "Thomas, Rashad",
+      "pos": "LB"
+    },
+    {
+      "jersey": 9,
+      "name": "Thomas, Sloan",
+      "pos": "WR"
+    },
+    {
+      "jersey": 12,
+      "name": "Thompson, Jamel",
+      "pos": "WR"
+    },
+    {
+      "jersey": 18,
+      "name": "Trahan, Beau",
+      "pos": "SS"
+    },
+    {
+      "jersey": 46,
+      "name": "Trissel, Matt",
+      "pos": "RB"
+    },
+    {
+      "jersey": 95,
+      "name": "Tubbs, Marcus",
+      "pos": "DT"
+    },
+    {
+      "jersey": 29,
+      "name": "Ungar, Michael*",
+      "pos": "WR"
+    },
+    {
+      "jersey": 58,
+      "name": "Virdell, Keith*",
+      "pos": "OL"
+    },
+    {
+      "jersey": 17,
+      "name": "Walker, Joe",
+      "pos": "SS"
+    },
+    {
+      "jersey": 28,
+      "name": "Walther, Marcus*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 56,
+      "name": "Wilkins, Marcus",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 26,
+      "name": "Williams, Ivan",
+      "pos": "RB"
+    },
+    {
+      "jersey": 63,
+      "name": "Williams, Mike",
+      "pos": "OT"
+    },
+    {
+      "jersey": 4,
+      "name": "Williams, Roy",
+      "pos": "WR"
+    },
+    {
+      "jersey": 36,
+      "name": "Wright, Billy*",
+      "pos": "DB"
+    },
+    {
+      "jersey": 38,
+      "name": "Wyndham, Jon",
+      "pos": "SLB"
+    }
+  ]
+}

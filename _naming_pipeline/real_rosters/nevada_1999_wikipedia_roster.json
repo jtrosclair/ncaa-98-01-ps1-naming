@@ -1,0 +1,26 @@
+{
+  "school": "NEVADA",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://en.wikipedia.org/wiki/1999_Nevada_Wolf_Pack_football_team#Roster",
+  "sourceType": "Wikipedia season roster",
+  "players": [
+    { "jersey": 10, "name": "Erik Stidham", "pos": "QB" },
+    { "jersey": 11, "name": "David Neill", "pos": "QB" },
+    { "jersey": 12, "name": "Aaron Carter", "pos": "WR" },
+    { "jersey": 14, "name": "Zack Threadgill", "pos": "QB" },
+    { "jersey": 86, "name": "Nate Burleson", "pos": "WR" },
+    { "jersey": 87, "name": "Trevor Insley", "pos": "WR" },
+    { "jersey": 1, "name": "Charles Rogers", "pos": "CB" },
+    { "jersey": 2, "name": "Del Bates", "pos": "CB" },
+    { "jersey": 12, "name": "Josh Wetzel", "pos": "SS" },
+    { "jersey": 13, "name": "Jason Burk", "pos": "LB" },
+    { "jersey": 53, "name": "Sean Balkman", "pos": "LB" },
+    { "jersey": 54, "name": "Bert Schenone", "pos": "LB" },
+    { "jersey": 55, "name": "Cedric Pittman", "pos": "DE" },
+    { "jersey": 56, "name": "Ronnie Taylor", "pos": "DE" },
+    { "jersey": 57, "name": "Mike Donnelly", "pos": "DT" },
+    { "jersey": 58, "name": "Reginald Kinlaw II", "pos": "LB" }
+  ]
+}

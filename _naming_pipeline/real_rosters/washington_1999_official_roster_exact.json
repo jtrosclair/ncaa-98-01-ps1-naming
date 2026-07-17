@@ -1,0 +1,13 @@
+{
+  "school": "WASHINGTON",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/washington.sidearmsports.com/documents/2020/3/3/1991_2000_UW_FB_Rosters.pdf",
+  "sourceType": "University of Washington Athletics historical 1999 football roster",
+  "players": [
+    { "jersey": 52, "name": "Rashad Harris", "pos": "LB", "classYear": "So." },
+    { "jersey": 90, "name": "Nick Feigner", "pos": "DT", "classYear": "So." },
+    { "jersey": 95, "name": "Jaban Issa", "pos": "DT", "classYear": "Sr." }
+  ]
+}

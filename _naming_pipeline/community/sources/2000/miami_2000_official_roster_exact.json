@@ -1,0 +1,15 @@
+{
+  "school": "MIAMI",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://miamihurricanes.com/sports/football/roster/season/2000-01/",
+  "sourceType": "University of Miami Athletics official 2000 football roster",
+  "players": [
+    {"jersey": 35, "name": "Will McPartland", "pos": "Fullback"},
+    {"jersey": 40, "name": "Kyle Cobia", "pos": "Fullback"},
+    {"jersey": 93, "name": "Jim Wilson", "pos": "Defensive End"},
+    {"jersey": 96, "name": "Adrian Wilson", "pos": "Defensive Tackle"},
+    {"jersey": 41, "name": "Sheven Marshall", "pos": "Linebacker"}
+  ]
+}

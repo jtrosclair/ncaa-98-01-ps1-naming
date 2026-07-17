@@ -1,0 +1,21 @@
+{
+  "school": "DUKE",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://goduke.com/sports/football/roster/2000",
+  "sourceType": "Duke Athletics official numerical roster",
+  "players": [
+    { "jersey": 18, "name": "Bryan Ament", "pos": "WR" },
+    { "jersey": 72, "name": "Greg Dufala", "pos": "OG" },
+    { "jersey": 71, "name": "Troy Andrew", "pos": "C" },
+    { "jersey": 60, "name": "Mike Alberto", "pos": "OT" },
+    { "jersey": 70, "name": "Luke Bayer", "pos": "OT" },
+    { "jersey": 96, "name": "Shawn Johnson", "pos": "DT" },
+    { "jersey": 62, "name": "Russ Fenton", "pos": "NG" },
+    { "jersey": 90, "name": "Troy Austin", "pos": "DT" },
+    { "jersey": 20, "name": "Temo George", "pos": "CB" },
+    { "jersey": 26, "name": "Quentin Holley", "pos": "CB" },
+    { "jersey": 34, "name": "Josh Kreider", "pos": "FS" }
+  ]
+}

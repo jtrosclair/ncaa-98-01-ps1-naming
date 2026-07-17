@@ -1,0 +1,17 @@
+{
+  "school": "UAB",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://uabsports.com/news/2000/8/24/UAB_Football_Roster",
+  "sourceType": "official UAB Athletics exact-season roster (uncontested rows only)",
+  "players": [
+    {"jersey":16,"name":"Anthony Speight","pos":"QB"},
+    {"jersey":83,"name":"Brandon Heath","pos":"WR"},
+    {"jersey":86,"name":"Jeffrey Anderson","pos":"TE"},
+    {"jersey":64,"name":"Greg Calhoun","pos":"OL"},
+    {"jersey":91,"name":"Tim Davis","pos":"DL"},
+    {"jersey":98,"name":"Adam Arthur","pos":"DL"},
+    {"jersey":43,"name":"Matt Taylor","pos":"DB"}
+  ]
+}

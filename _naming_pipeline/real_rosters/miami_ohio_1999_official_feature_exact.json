@@ -1,0 +1,11 @@
+{
+  "school": "MIAMI UNIV.",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://miamiredhawks.com/news/2014/9/4/Touchdown_Travis_A_Legend_on_the_Gridiron",
+  "sourceType": "Miami University Athletics historical football feature",
+  "players": [
+    { "jersey": 41, "name": "Travis Prentice", "pos": "Running Back" }
+  ]
+}

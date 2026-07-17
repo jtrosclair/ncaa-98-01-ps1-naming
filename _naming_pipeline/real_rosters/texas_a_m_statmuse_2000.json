@@ -1,0 +1,338 @@
+{
+  "school": "TEXAS A&M",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/texas-a&m-aggies-944/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 46,
+      "name": "Cornelius Anthony",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Wes Bautovich",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Roylin Bradley",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Jay Brooks",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Roderrick Broughton",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 26,
+      "name": "Jonte Buhl",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Stowe Campbell",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Sammy Davis",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Michael de la Torre",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "Ron Edwards",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Mark Farris",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Robert Ferguson",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Oschlor Flemming",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Ronald Flemons",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Colby Freeman",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Brian Gamble",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Jason Glenn",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 4,
+      "name": "Dwain Goynes",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Maurice Harris",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Jesse Hunnicutt",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Michael Jameson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Bethel Johnson",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 83,
+      "name": "Mickey Jones",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 38,
+      "name": "Stacy Jones",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Robert Jordan",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Terrence Kiel",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Terence Kitchens",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Lonnie Madison",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Jared Morris",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 63,
+      "name": "Chance Pearce",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Jarrod Penright",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 93,
+      "name": "Evan Perroni",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 35,
+      "name": "Mike Pinesette",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 44,
+      "name": "Greg Porter",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 73,
+      "name": "Alan Reuber",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 41,
+      "name": "Harold Robertson",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Christian Rodriguez",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Cody Scates",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Amon Simon",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Everett Smith",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 88,
+      "name": "Linnis Smith",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Vance Smith",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Eric Stanford",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Scott Stickane",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Chris Taylor",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Ja'Mar Toombs",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": null,
+      "name": "Jason Ware",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Ty Warren",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Joe Weber",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 81,
+      "name": "Brian Wesley",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Sean Weston",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Richard Whitaker",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Taylor Whitley",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 72,
+      "name": "Billy Yates",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Stephen Young",
+      "pos": "DL"
+    }
+  ]
+}

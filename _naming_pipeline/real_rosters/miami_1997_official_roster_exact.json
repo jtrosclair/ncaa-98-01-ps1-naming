@@ -1,0 +1,12 @@
+{
+  "school": "MIAMI",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://miamihurricanes.com/sports/football/roster/season/1997-98/",
+  "sourceType": "University of Miami Athletics official 1997 football roster",
+  "players": [
+    {"jersey": 99, "name": "Denny Fortney", "pos": "Defensive End"},
+    {"jersey": 97, "name": "Michael Lawson", "pos": "Defensive Tackle"}
+  ]
+}

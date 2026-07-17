@@ -1,0 +1,14 @@
+{
+  "school": "ARKANSAS",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://arkansasrazorbacks.com/stats/football/1998/09.pdf",
+  "sourceType": "Arkansas Athletics official 1998 Arkansas vs. Tennessee football game book",
+  "players": [
+    { "jersey": 96, "name": "Ryan Hale", "pos": "DT" },
+    { "jersey": 30, "name": "Jeromy Flowers", "pos": "LB" },
+    { "jersey": 37, "name": "Zac Painter", "pos": "DB" },
+    { "jersey": 41, "name": "Melvin Bradley", "pos": "DT" }
+  ]
+}

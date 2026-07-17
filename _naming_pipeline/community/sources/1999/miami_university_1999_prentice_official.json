@@ -1,0 +1,9 @@
+{
+ "school": "MIAMI UNIV.",
+ "season": 1999,
+ "gameSeason": 2000,
+ "source": "https://miamiredhawks.com/news/2014/9/4/Touchdown_Travis_A_Legend_on_the_Gridiron",
+ "sourceType": "Miami University Athletics official football history",
+ "evidenceRule": "Miami Athletics explicitly identifies Travis Prentice as a running back, says he wore No. 41 through his final game on November 20, 1999, and identifies that game as a RedHawks game. This single documented row is eligible only for exact number-plus-position-family matching.",
+ "players": [{"jersey":41,"name":"Travis Prentice","pos":"Running Back"}]
+}

@@ -1,0 +1,17 @@
+{
+  "school": "TCU",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://gofrogs.com/sports/football/roster/1998",
+  "sourceType": "TCU Athletics official numerical roster",
+  "players": [
+    { "jersey": 61, "name": "David Bobo", "pos": "T" },
+    { "jersey": 53, "name": "Shane Ladewig", "pos": "G" },
+    { "jersey": 65, "name": "Robert Wallace", "pos": "G" },
+    { "jersey": 54, "name": "Russ Sanders", "pos": "T" },
+    { "jersey": 71, "name": "Paul Harmon", "pos": "T" },
+    { "jersey": 62, "name": "Joe Briggs", "pos": "G" },
+    { "jersey": 72, "name": "Jeff Millican", "pos": "T" }
+  ]
+}

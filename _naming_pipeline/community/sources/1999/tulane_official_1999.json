@@ -1,0 +1,302 @@
+{
+  "school": "TULANE",
+  "season": 1999,
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf",
+  "players": [
+    {
+      "jersey": 82,
+      "name": "Adetunji Afonja",
+      "pos": "WR"
+    },
+    {
+      "jersey": 85,
+      "name": "Joseph Akin",
+      "pos": "TE"
+    },
+    {
+      "jersey": 33,
+      "name": "Meldon Barnes",
+      "pos": "SS"
+    },
+    {
+      "jersey": 91,
+      "name": "Kenan Blackmon",
+      "pos": "DE"
+    },
+    {
+      "jersey": 92,
+      "name": "Kern Blackmon",
+      "pos": "DE"
+    },
+    {
+      "jersey": 50,
+      "name": "Percy Branon",
+      "pos": "DT"
+    },
+    {
+      "jersey": 59,
+      "name": "Ryan Brewer",
+      "pos": "DT"
+    },
+    {
+      "jersey": 61,
+      "name": "Derick Bugg",
+      "pos": "OL"
+    },
+    {
+      "jersey": 75,
+      "name": "Chrys Bullock",
+      "pos": "OT"
+    },
+    {
+      "jersey": 83,
+      "name": "Adrian Burnette",
+      "pos": "WR"
+    },
+    {
+      "jersey": 71,
+      "name": "Charles Caldwell",
+      "pos": "OT"
+    },
+    {
+      "jersey": 15,
+      "name": "Tim Carter",
+      "pos": "CB"
+    },
+    {
+      "jersey": 93,
+      "name": "Patrick Charles",
+      "pos": "DE"
+    },
+    {
+      "jersey": 38,
+      "name": "Sedric Clemons",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 55,
+      "name": "KaQua Conley",
+      "pos": "C"
+    },
+    {
+      "jersey": 23,
+      "name": "Toney Converse",
+      "pos": "TB"
+    },
+    {
+      "jersey": 84,
+      "name": "Kerwin Cook",
+      "pos": "WR"
+    },
+    {
+      "jersey": 98,
+      "name": "Domonick Crockett",
+      "pos": "DT"
+    },
+    {
+      "jersey": 57,
+      "name": "Tony Cunningham",
+      "pos": "OG"
+    },
+    {
+      "jersey": 32,
+      "name": "Preston Curtis",
+      "pos": "FB"
+    },
+    {
+      "jersey": 37,
+      "name": "Allen Davis",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 39,
+      "name": "Delando Davis",
+      "pos": "FS"
+    },
+    {
+      "jersey": 20,
+      "name": "JaJuan Dawson",
+      "pos": "WR"
+    },
+    {
+      "jersey": 34,
+      "name": "David Dorsey",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 17,
+      "name": "Kevin Dukes",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 35,
+      "name": "David Dunlap",
+      "pos": "DB"
+    },
+    {
+      "jersey": 28,
+      "name": "Noel Ellis",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 99,
+      "name": "Derrick Elzy",
+      "pos": "DE"
+    },
+    {
+      "jersey": 88,
+      "name": "Matthew Glapion",
+      "pos": "DT"
+    },
+    {
+      "jersey": 77,
+      "name": "J Go",
+      "pos": "OG"
+    },
+    {
+      "jersey": 58,
+      "name": "Cory Green",
+      "pos": "DE"
+    },
+    {
+      "jersey": 82,
+      "name": "Matt Groff",
+      "pos": "K/P"
+    },
+    {
+      "jersey": 96,
+      "name": "Brent Hamilton",
+      "pos": "DE"
+    },
+    {
+      "jersey": 22,
+      "name": "Terrell Harris",
+      "pos": "WR"
+    },
+    {
+      "jersey": 2,
+      "name": "Jamal Jones",
+      "pos": "CB"
+    },
+    {
+      "jersey": 11,
+      "name": "Derrick Joseph",
+      "pos": "QB"
+    },
+    {
+      "jersey": 31,
+      "name": "Ky Joseph",
+      "pos": "CB"
+    },
+    {
+      "jersey": 24,
+      "name": "Sam Knight",
+      "pos": "FS"
+    },
+    {
+      "jersey": 44,
+      "name": "Glenn Lemoine",
+      "pos": "DE"
+    },
+    {
+      "jersey": 51,
+      "name": "Brad McFarland",
+      "pos": "OT"
+    },
+    {
+      "jersey": 97,
+      "name": "Mitch Mouton",
+      "pos": "DT"
+    },
+    {
+      "jersey": 72,
+      "name": "Stephen Parrish",
+      "pos": "OG"
+    },
+    {
+      "jersey": 29,
+      "name": "Allen PhilliQS",
+      "pos": "CB"
+    },
+    {
+      "jersey": 30,
+      "name": "Jerry Phillips",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 7,
+      "name": "Patrick Ramsey",
+      "pos": "QB"
+    },
+    {
+      "jersey": 25,
+      "name": "Genario Reshard",
+      "pos": "TB"
+    },
+    {
+      "jersey": 74,
+      "name": "Bernard Robertson",
+      "pos": "OT"
+    },
+    {
+      "jersey": 86,
+      "name": "Zander Robinson",
+      "pos": "WR"
+    },
+    {
+      "jersey": 36,
+      "name": "Casey Roussel",
+      "pos": "PK/P"
+    },
+    {
+      "jersey": 56,
+      "name": "Corey Sewell",
+      "pos": "OT"
+    },
+    {
+      "jersey": 89,
+      "name": "Roxie Shelvin",
+      "pos": "DT"
+    },
+    {
+      "jersey": 66,
+      "name": "Torie Taulli",
+      "pos": "C"
+    },
+    {
+      "jersey": 43,
+      "name": "Mike Truax",
+      "pos": "TE"
+    },
+    {
+      "jersey": 46,
+      "name": "Mike Turner",
+      "pos": "TE"
+    },
+    {
+      "jersey": 95,
+      "name": "Mark Tyler",
+      "pos": "DT"
+    },
+    {
+      "jersey": 94,
+      "name": "Chris Washington",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 53,
+      "name": "Bryson Westbrook",
+      "pos": "OG"
+    },
+    {
+      "jersey": 49,
+      "name": "Okie Woods",
+      "pos": "FB"
+    },
+    {
+      "jersey": 60,
+      "name": "Seth Zaunbrecher",
+      "pos": "OL"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "school": "STANFORD",
+  "season": 1997,
+  "gameSeason": 1997,
+  "source": "https://www.statmuse.com/cfb/team/stanford-cardinal-921/roster/1997",
+  "players": [
+    {
+      "classYear": "SO",
+      "jersey": 62,
+      "name": "Jon Abendschein",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 20,
+      "name": "Jeff Allen",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 54,
+      "name": "Chuks Amajor",
+      "pos": "LB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 27,
+      "name": "Tim Bass",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 70,
+      "name": "Sam Benner",
+      "pos": "DL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 9,
+      "name": "Mike Biselli",
+      "pos": "K"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 4,
+      "name": "Anthony Bookman",
+      "pos": "RB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 11,
+      "name": "Joe Borchard",
+      "pos": "QB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 25,
+      "name": "Emory Brock",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 46,
+      "name": "Doug Brown",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 57,
+      "name": "Dominic Brunetti",
+      "pos": "LB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 50,
+      "name": "Mike Burke",
+      "pos": "LB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 72,
+      "name": "Eli Burriss",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 41,
+      "name": "Jeff Byrd",
+      "pos": "RB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 42,
+      "name": "Ruben Carter",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 34,
+      "name": "Greg Comella",
+      "pos": "FB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 64,
+      "name": "Desmond Cook",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 82,
+      "name": "Steve Coughlin",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 79,
+      "name": "Jeff Cronshagen",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 99,
+      "name": "Andrew Currie",
+      "pos": "DL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 81,
+      "name": "Dave Davis",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 28,
+      "name": "Charley Dean",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 76,
+      "name": "Brian Donoghue",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 33,
+      "name": "Chris Draft",
+      "pos": "LB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 80,
+      "name": "Damon Dunn",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 35,
+      "name": "Jon Eide",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 67,
+      "name": "Joe Fairchild",
+      "pos": "OL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 12,
+      "name": "Randy Fasani",
+      "pos": "QB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 88,
+      "name": "Aaron Focht",
+      "pos": "WR"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 51,
+      "name": "Matt Friedrichs",
+      "pos": "LB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 52,
+      "name": "Anthony Gabriel",
+      "pos": "LB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 68,
+      "name": "Ben Garrison",
+      "pos": "OL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 21,
+      "name": "Eddie Gayles",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 55,
+      "name": "Byron Glaspie",
+      "pos": "LB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 24,
+      "name": "Kadar Hamilton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 75,
+      "name": "Carl Hansen",
+      "pos": ""
+    },
+    {
+      "classYear": "SR",
+      "jersey": 85,
+      "name": "Tommy Hanson",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 43,
+      "name": "Jon Haskins",
+      "pos": "LB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 38,
+      "name": "Evan Herring",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 17,
+      "name": "Corey Hill",
+      "pos": "DB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 45,
+      "name": "Simba Hodari",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 30,
+      "name": "Che Holloway",
+      "pos": "DB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 92,
+      "name": "Marcus Hoover",
+      "pos": "DL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 77,
+      "name": "Willie Howard",
+      "pos": "DL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 86,
+      "name": "Derek Hubbard",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 7,
+      "name": "Todd Husak",
+      "pos": "QB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 19,
+      "name": "Chad Hutchinson",
+      "pos": "QB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 29,
+      "name": "Chris Johnson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 37,
+      "name": "Jimmie Johnson",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 97,
+      "name": "Riall Johnson",
+      "pos": "DL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 3,
+      "name": "Rossi Jones",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 71,
+      "name": "Dorean Kass",
+      "pos": ""
+    },
+    {
+      "classYear": "SR",
+      "jersey": 63,
+      "name": "Andrew Kroeker",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 8,
+      "name": "Juan-Carlos Lacey",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 31,
+      "name": "Robert Lathan",
+      "pos": "DB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 87,
+      "name": "Austin Lee",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 56,
+      "name": "Blaine Maxfield",
+      "pos": "OL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 48,
+      "name": "Jamien McCullum",
+      "pos": "WR"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 73,
+      "name": "Mike McLaughlin",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 6,
+      "name": "Than Merrill",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 14,
+      "name": "Kevin Miller",
+      "pos": "P"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 32,
+      "name": "Mike Mitchell",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 66,
+      "name": "Matt Motherway",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 91,
+      "name": "Nkem Ogbechie",
+      "pos": ""
+    },
+    {
+      "classYear": "SO",
+      "jersey": 15,
+      "name": "Eddie Patterson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 98,
+      "name": "Konti Pelligrin",
+      "pos": "DL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 78,
+      "name": "Travis Pfeifer",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 89,
+      "name": "Deronnie Pitts",
+      "pos": "WR"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 47,
+      "name": "Frank Primus",
+      "pos": "DB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 60,
+      "name": "Zack Quaccia",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 3,
+      "name": "Scott Reilly",
+      "pos": "K"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 40,
+      "name": "Jon Ritchie",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 58,
+      "name": "John Sande",
+      "pos": "LB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 49,
+      "name": "Mark Sanders",
+      "pos": "DB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 18,
+      "name": "Patrick Shinnefield",
+      "pos": "K"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 10,
+      "name": "Tim Smith",
+      "pos": "DB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 2,
+      "name": "Donnie Spragan",
+      "pos": "LB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 53,
+      "name": "Sharcus Steen",
+      "pos": "LB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 36,
+      "name": "Maxwell Stevenson",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 84,
+      "name": "Russell Stewart",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 90,
+      "name": "Marc Stockbauer",
+      "pos": "LB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 74,
+      "name": "Jim Telesmanich",
+      "pos": "DL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 69,
+      "name": "Damion Tinsley",
+      "pos": "OL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 23,
+      "name": "Sean Tolpinrud",
+      "pos": "P"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 95,
+      "name": "Brian Toner",
+      "pos": "LB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 96,
+      "name": "Eric Toner",
+      "pos": ""
+    },
+    {
+      "classYear": "FR",
+      "jersey": 23,
+      "name": "Tafiti Uso",
+      "pos": "WR"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 44,
+      "name": "Tony Vella",
+      "pos": "DL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 5,
+      "name": "Troy Walters",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 94,
+      "name": "Bryan Werner",
+      "pos": "DL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 26,
+      "name": "Alistair White",
+      "pos": "DB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 93,
+      "name": "Anthony Willis",
+      "pos": "DL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 39,
+      "name": "Jason Willock",
+      "pos": "WR"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 65,
+      "name": "Geoff Wilson",
+      "pos": "OL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 22,
+      "name": "Coy Wire",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 13,
+      "name": "Kailee Wong",
+      "pos": "DL"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 46,
+      "name": "Kwaku Wordie",
+      "pos": "DB"
+    },
+    {
+      "classYear": "FR",
+      "jersey": 83,
+      "name": "Matt Wright",
+      "pos": "TE"
+    }
+  ]
+}

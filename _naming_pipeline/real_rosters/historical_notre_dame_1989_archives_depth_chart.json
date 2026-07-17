@@ -1,0 +1,20 @@
+{
+ "school": "'89 NOTRE DAME",
+ "season": 1989,
+ "gameSeason": 2000,
+ "source": "https://archives.nd.edu/observer/1989-10-20_v23_040.pdf",
+ "sourceType": "University of Notre Dame Archives, The Observer Irish Extra contemporaneous depth chart",
+ "evidenceRule": "Each retained row is visibly printed with its jersey number, name, and positional group in the October 20, 1989 Irish Extra depth chart. Only exact number-plus-position-family matches are eligible.",
+ "players": [
+  {"jersey":9,"name":"Tony Rice","pos":"Quarterback"},{"jersey":3,"name":"Rick Mirer","pos":"Quarterback"},
+  {"jersey":12,"name":"Ricky Watters","pos":"Tailback"},{"jersey":22,"name":"Anthony Johnson","pos":"Fullback"},
+  {"jersey":25,"name":"Raghib Ismail","pos":"Flanker"},{"jersey":13,"name":"Pat Eilers","pos":"Split End"},{"jersey":83,"name":"Tony Smith","pos":"Split End"},
+  {"jersey":86,"name":"Derek Brown","pos":"Tight End"},
+  {"jersey":64,"name":"Mike Brennan","pos":"Tackle"},{"jersey":53,"name":"Winston Sandri","pos":"Tackle"},{"jersey":71,"name":"Dean Brown","pos":"Tackle"},{"jersey":72,"name":"Justin Hall","pos":"Tackle"},
+  {"jersey":52,"name":"Tim Ryan","pos":"Guard"},{"jersey":55,"name":"Mike Heldt","pos":"Center"},{"jersey":76,"name":"Gene McGuire","pos":"Center"},{"jersey":75,"name":"Tim Grunhard","pos":"Guard"},{"jersey":74,"name":"Mirko Jurkovic","pos":"Guard"},
+  {"jersey":50,"name":"Chris Zorich","pos":"Nose Tackle"},{"jersey":92,"name":"Bryan Flannery","pos":"Nose Tackle"},{"jersey":93,"name":"Bob Dahl","pos":"Defensive Tackle"},{"jersey":99,"name":"Troy Ridgley","pos":"Defensive Tackle"},{"jersey":90,"name":"Jeff Aim","pos":"Defensive Tackle"},{"jersey":81,"name":"Eric James","pos":"Defensive Tackle"},{"jersey":37,"name":"Scott Kowalkowski","pos":"Defensive End"},{"jersey":98,"name":"Shawn Smith","pos":"Defensive End"},
+  {"jersey":47,"name":"Ned Bolcar","pos":"Inside Linebacker"},{"jersey":48,"name":"Michael Smalls","pos":"Inside Linebacker"},{"jersey":36,"name":"Donn Grimm","pos":"Inside Linebacker"},
+  {"jersey":1,"name":"Todd Lyght","pos":"Cornerback"},{"jersey":19,"name":"Shawn Davis","pos":"Cornerback"},{"jersey":29,"name":"Stan Smagala","pos":"Cornerback"},{"jersey":21,"name":"Rod Smith","pos":"Cornerback"},
+  {"jersey":15,"name":"Pat Terrell","pos":"Free Safety"},{"jersey":27,"name":"George Poorman","pos":"Free Safety"},{"jersey":32,"name":"D'Juan Francisco","pos":"Strong Safety"},{"jersey":26,"name":"Greg Davis","pos":"Strong Safety"}
+ ]
+}

@@ -1,0 +1,465 @@
+{
+  "school": "FLORIDA STATE",
+  "season": 2000,
+  "gameSeason": 2001,
+  "source": "https://www.nolefan.org/summary/f2000.html",
+  "sourceType": "reputable historical archive transcribing 2000 FSU media guide",
+  "evidenceRule": "Each retained row explicitly lists jersey number and position in the numerical roster.",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Jeff Chaney",
+      "pos": "RB"
+    },
+    {
+      "jersey": 3,
+      "name": "Malcolm Tatum",
+      "pos": "CB"
+    },
+    {
+      "jersey": 4,
+      "name": "Anquan Boldin",
+      "pos": "WR"
+    },
+    {
+      "jersey": 5,
+      "name": "Cornelius Collier",
+      "pos": "LB"
+    },
+    {
+      "jersey": 6,
+      "name": "Derrick Gibson",
+      "pos": "RV"
+    },
+    {
+      "jersey": 7,
+      "name": "Rufus Brown",
+      "pos": "DB"
+    },
+    {
+      "jersey": 8,
+      "name": "Cleavan Thomas",
+      "pos": "CB"
+    },
+    {
+      "jersey": 9,
+      "name": "Kenyll Pope",
+      "pos": "LB"
+    },
+    {
+      "jersey": 10,
+      "name": "Stanford Samuels",
+      "pos": "CB"
+    },
+    {
+      "jersey": 11,
+      "name": "Jared Jones",
+      "pos": "QB"
+    },
+    {
+      "jersey": 12,
+      "name": "Abdual Howard",
+      "pos": "RV"
+    },
+    {
+      "jersey": 14,
+      "name": "Marcus Outzen",
+      "pos": "QB"
+    },
+    {
+      "jersey": 15,
+      "name": "Fabian Walker",
+      "pos": "QB"
+    },
+    {
+      "jersey": 16,
+      "name": "Chris Rix",
+      "pos": "QB"
+    },
+    {
+      "jersey": 16,
+      "name": "Chris Weinke",
+      "pos": "QB"
+    },
+    {
+      "jersey": 18,
+      "name": "Yohance Buchanan",
+      "pos": "DB"
+    },
+    {
+      "jersey": 19,
+      "name": "Greg Moore",
+      "pos": "FLK"
+    },
+    {
+      "jersey": 20,
+      "name": "Nick Maddox",
+      "pos": "RB"
+    },
+    {
+      "jersey": 21,
+      "name": "Talman Gardner",
+      "pos": "SE"
+    },
+    {
+      "jersey": 22,
+      "name": "Davy Ford",
+      "pos": "TB"
+    },
+    {
+      "jersey": 23,
+      "name": "Travis Minor",
+      "pos": "TB"
+    },
+    {
+      "jersey": 24,
+      "name": "B.J. Ward",
+      "pos": "DB"
+    },
+    {
+      "jersey": 26,
+      "name": "Atrews Bell",
+      "pos": "FLK"
+    },
+    {
+      "jersey": 27,
+      "name": "Tay Cody",
+      "pos": "CB"
+    },
+    {
+      "jersey": 28,
+      "name": "Chris Hope",
+      "pos": "FS"
+    },
+    {
+      "jersey": 29,
+      "name": "Tommy Polley",
+      "pos": "LB"
+    },
+    {
+      "jersey": 30,
+      "name": "Brandon Myers",
+      "pos": "LB"
+    },
+    {
+      "jersey": 30,
+      "name": "Patrick Newton",
+      "pos": "DB"
+    },
+    {
+      "jersey": 30,
+      "name": "Leroy Smith",
+      "pos": "DB"
+    },
+    {
+      "jersey": 31,
+      "name": "Bryant McFadden",
+      "pos": "DB"
+    },
+    {
+      "jersey": 32,
+      "name": "Jean Jeune",
+      "pos": "LB"
+    },
+    {
+      "jersey": 33,
+      "name": "Lemar Parrish",
+      "pos": "RB"
+    },
+    {
+      "jersey": 33,
+      "name": "Greg Tony",
+      "pos": "RB"
+    },
+    {
+      "jersey": 35,
+      "name": "Claudius Osei",
+      "pos": "DB"
+    },
+    {
+      "jersey": 36,
+      "name": "William McCray",
+      "pos": "RB"
+    },
+    {
+      "jersey": 37,
+      "name": "Chance Gwaltney",
+      "pos": "K-P"
+    },
+    {
+      "jersey": 38,
+      "name": "Greg Jones",
+      "pos": "TB"
+    },
+    {
+      "jersey": 39,
+      "name": "Chad Maeder",
+      "pos": "FB"
+    },
+    {
+      "jersey": 40,
+      "name": "Allen Augustin",
+      "pos": "LB"
+    },
+    {
+      "jersey": 41,
+      "name": "Lee Weaver",
+      "pos": "LB"
+    },
+    {
+      "jersey": 42,
+      "name": "Jerel Hudson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 43,
+      "name": "Randy Golightly",
+      "pos": "FB"
+    },
+    {
+      "jersey": 44,
+      "name": "Bradley Jennings",
+      "pos": "LB"
+    },
+    {
+      "jersey": 45,
+      "name": "Darnell Dockett",
+      "pos": "DE"
+    },
+    {
+      "jersey": 46,
+      "name": "Gennarro Jackson",
+      "pos": "FS"
+    },
+    {
+      "jersey": 47,
+      "name": "Keith Cottrell",
+      "pos": "P"
+    },
+    {
+      "jersey": 48,
+      "name": "Alonzo Jackson",
+      "pos": "DE"
+    },
+    {
+      "jersey": 49,
+      "name": "Brett Cimorelli",
+      "pos": "PK"
+    },
+    {
+      "jersey": 51,
+      "name": "Ronald Boldin",
+      "pos": "OG"
+    },
+    {
+      "jersey": 52,
+      "name": "Antoine Mirambeau",
+      "pos": "C"
+    },
+    {
+      "jersey": 53,
+      "name": "Devaughn Darling",
+      "pos": "LB"
+    },
+    {
+      "jersey": 54,
+      "name": "Jarad Moon",
+      "pos": "C"
+    },
+    {
+      "jersey": 55,
+      "name": "Brian Allen",
+      "pos": "LB"
+    },
+    {
+      "jersey": 56,
+      "name": "Roland Seymour",
+      "pos": "DE"
+    },
+    {
+      "jersey": 57,
+      "name": "Michael Boulware",
+      "pos": "LB"
+    },
+    {
+      "jersey": 58,
+      "name": "Jamal Reynolds",
+      "pos": "DE"
+    },
+    {
+      "jersey": 59,
+      "name": "Charles Howard",
+      "pos": "DL"
+    },
+    {
+      "jersey": 60,
+      "name": "Tarlos Thomas",
+      "pos": "OT"
+    },
+    {
+      "jersey": 61,
+      "name": "Montrae Holland",
+      "pos": "OG"
+    },
+    {
+      "jersey": 62,
+      "name": "David Castillo",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Justin Amman",
+      "pos": "OG"
+    },
+    {
+      "jersey": 67,
+      "name": "Josh Baggs",
+      "pos": "C"
+    },
+    {
+      "jersey": 70,
+      "name": "Alex Barron",
+      "pos": "OL"
+    },
+    {
+      "jersey": 71,
+      "name": "Jerry Carmichael",
+      "pos": "OG"
+    },
+    {
+      "jersey": 72,
+      "name": "Brett Williams",
+      "pos": "OT"
+    },
+    {
+      "jersey": 73,
+      "name": "Bobby Meeks",
+      "pos": "OL"
+    },
+    {
+      "jersey": 74,
+      "name": "Otis Duhart",
+      "pos": "OT"
+    },
+    {
+      "jersey": 75,
+      "name": "Char-ron Dorsey",
+      "pos": "OT"
+    },
+    {
+      "jersey": 76,
+      "name": "Ross Brannon",
+      "pos": "OT"
+    },
+    {
+      "jersey": 77,
+      "name": "Ray Willis",
+      "pos": "OL"
+    },
+    {
+      "jersey": 78,
+      "name": "Donald Heaven",
+      "pos": "OG"
+    },
+    {
+      "jersey": 79,
+      "name": "Todd Williams",
+      "pos": "OT"
+    },
+    {
+      "jersey": 80,
+      "name": "Javon Walker",
+      "pos": "WR"
+    },
+    {
+      "jersey": 81,
+      "name": "Nick Franklin",
+      "pos": "TE"
+    },
+    {
+      "jersey": 82,
+      "name": "Patrick Hughes",
+      "pos": "TE"
+    },
+    {
+      "jersey": 83,
+      "name": "Devard Darling",
+      "pos": "WR"
+    },
+    {
+      "jersey": 85,
+      "name": "Ryan Sprague",
+      "pos": "TE"
+    },
+    {
+      "jersey": 86,
+      "name": "Matt Munyon",
+      "pos": "PK"
+    },
+    {
+      "jersey": 87,
+      "name": "Robert Morgan",
+      "pos": "SE"
+    },
+    {
+      "jersey": 88,
+      "name": "Carver Donaldson",
+      "pos": "TE"
+    },
+    {
+      "jersey": 89,
+      "name": "Brian Sawyer",
+      "pos": "DS"
+    },
+    {
+      "jersey": 90,
+      "name": "Kevin Emanuel",
+      "pos": "DE"
+    },
+    {
+      "jersey": 91,
+      "name": "Jeff Womble",
+      "pos": "DT"
+    },
+    {
+      "jersey": 92,
+      "name": "Travis Johnson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 93,
+      "name": "Eric Powell",
+      "pos": "DL"
+    },
+    {
+      "jersey": 94,
+      "name": "O.J. Jackson",
+      "pos": "DE"
+    },
+    {
+      "jersey": 95,
+      "name": "Rian Cason",
+      "pos": "DT"
+    },
+    {
+      "jersey": 96,
+      "name": "Randy Wilkins",
+      "pos": "NG"
+    },
+    {
+      "jersey": 97,
+      "name": "Tony Benford",
+      "pos": "DT"
+    },
+    {
+      "jersey": 98,
+      "name": "Chris Woods",
+      "pos": "NG"
+    },
+    {
+      "jersey": 99,
+      "name": "David Warren",
+      "pos": "DE"
+    }
+  ]
+}

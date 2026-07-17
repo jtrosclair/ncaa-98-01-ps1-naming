@@ -1,0 +1,314 @@
+{
+  "school": "TCU",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/tcu-horned-frogs-950/roster/2000",
+  "players": [
+    {
+      "jersey": 55,
+      "name": "Anthony Alabi",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 97,
+      "name": "Stuart Ashley",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 48,
+      "name": "Chad Bayer",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 26,
+      "name": "Joey Biasatti",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "John Braziel",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 41,
+      "name": "Shannon Brazzell",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 85,
+      "name": "Kevin Brown",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 37,
+      "name": "Donald Burrell",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 15,
+      "name": "Tremaine Butler",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Latarence Dunbar",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 58,
+      "name": "Brian Edmondson",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 47,
+      "name": "Quint Ellis",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 18,
+      "name": "Curtis Fuller",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 33,
+      "name": "Russell Gary",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 66,
+      "name": "John Glud",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 39,
+      "name": "Jason Goss",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 22,
+      "name": "Andrew Hayes-Stoker",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 25,
+      "name": "Joe Hill",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 2,
+      "name": "Kenneth Hilliard",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 13,
+      "name": "Cedric James",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 80,
+      "name": "Chris Kaylakie",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 38,
+      "name": "George Layne",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 42,
+      "name": "Adrian Lewis",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 34,
+      "name": "Ricky Madison",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 59,
+      "name": "Terrance Maiden",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 4,
+      "name": "Tim Maiden",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 92,
+      "name": "Chad McCarty",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 44,
+      "name": "Lamarcus McDonald",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 9,
+      "name": "Frank Montgomery",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 86,
+      "name": "Stanley Moss",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 31,
+      "name": "Billy Overshown",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 17,
+      "name": "Charlie Owens",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 94,
+      "name": "Robert Pollard",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 76,
+      "name": "Chad Pugh",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 31,
+      "name": "Chad Purcell",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 38,
+      "name": "Nathan Roach",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 91,
+      "name": "B.J. Roberts",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 4,
+      "name": "Tyrone Sanders",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 14,
+      "name": "Aaron Schobel",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 21,
+      "name": "Bo Schobel",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 19,
+      "name": "Matt Schobel",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 29,
+      "name": "Cody Slinkard",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 43,
+      "name": "Jared Smitherman",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 30,
+      "name": "Bo Springfield",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "Sean Stilley",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 5,
+      "name": "LaDainian Tomlinson",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 49,
+      "name": "John Turntine",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 11,
+      "name": "Lavar Veale",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 20,
+      "name": "Greg Walls",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 1,
+      "name": "Terran Williams",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 95,
+      "name": "Shawn Worthen",
+      "pos": null,
+      "classYear": null
+    }
+  ]
+}

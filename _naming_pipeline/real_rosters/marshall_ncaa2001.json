@@ -1,0 +1,326 @@
+{
+  "school": "MARSHALL",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/marshall-thundering-herd-536/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 50,
+      "name": "Antony Beckett",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 32,
+      "name": "Trod Buggs",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Brandon Carey",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 29,
+      "name": "Fardan Carter",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Gladstone Coke",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "John Cooper",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Andy Cowan",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 19,
+      "name": "Chris Crocker",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Larry Davis",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Danny Derricott",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "David Foye",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Stephen Galbraith",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Sam Goines",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 36,
+      "name": "Curtis Head",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Marlan Hicks",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Maurice Hines",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Doug Hodges",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "J.R. Jenkins",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Alonzo Jones",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Curtis Jones",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Gregg Kellett",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Byron Leftwich",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 61,
+      "name": "Nathan Leslie",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 37,
+      "name": "Ben Lewis",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Josh Lohri",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 13,
+      "name": "Denero Marriott",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Chris Martin",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Chris Massey",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Maurice McKinney",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "George Miller",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Michael Owens",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 92,
+      "name": "Jimmy Parker",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 25,
+      "name": "Jim Pertee",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 22,
+      "name": "Ernest Pitts",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Nate Poole",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Chanston Rodgers",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Yancey Satterwhite",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 75,
+      "name": "Steve Sciullo",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 48,
+      "name": "Duran Smith",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Kelvin Smith",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 16,
+      "name": "Sean Smith",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "Eddie Smolder",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 53,
+      "name": "Ralph Street",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Judd Tabor",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 21,
+      "name": "Terence Tarpley",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Willie Tisdale",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Paul Toviessi",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 45,
+      "name": "Charles Tynes",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Butchie Wallace",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 9,
+      "name": "Lanier Washington",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Orlando Washington",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Darius Watts",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Max Yates",
+      "pos": "LB"
+    }
+  ]
+}

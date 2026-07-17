@@ -1,0 +1,30 @@
+{
+  "school": "HAWAII",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://archives.starbulletin.com/1999/09/03/special/story3.html | https://archives.starbulletin.com/1999/09/03/special/story5.html",
+  "sourceType": "Honolulu Star-Bulletin contemporaneous University of Hawaii 1999 preseason depth-chart coverage",
+  "evidenceRule": "Every retained row is explicitly printed with a jersey number and a positional slot in the Star-Bulletin’s dated 1999 University of Hawaii season preview. This is a preseason depth chart; it is used only for exact number-plus-position-family matches.",
+  "players": [
+    {"jersey":9,"name":"Dan Robinson","pos":"Quarterback"},{"jersey":12,"name":"Mike Harrison","pos":"Quarterback"},{"jersey":16,"name":"Josh Skinner","pos":"Quarterback"},
+    {"jersey":74,"name":"Dustin Owen","pos":"Center"},{"jersey":60,"name":"Lyle Castro","pos":"Center"},
+    {"jersey":5,"name":"Afatia Thompson","pos":"Fullback"},{"jersey":20,"name":"Avion Weaver","pos":"Fullback"},{"jersey":25,"name":"Robert Grant","pos":"Fullback"},
+    {"jersey":71,"name":"Kaulana Noa","pos":"Right offensive tackle"},{"jersey":76,"name":"Manly Kanoa","pos":"Right offensive tackle"},{"jersey":65,"name":"Vince Manuwai","pos":"Right offensive guard"},
+    {"jersey":2,"name":"Craig Stutzmann","pos":"Right slotback"},{"jersey":86,"name":"Jamal Garland","pos":"Right slotback"},{"jersey":87,"name":"John Kirby","pos":"Right slotback"},
+    {"jersey":8,"name":"Ashley Lelie","pos":"Right wide receiver"},{"jersey":19,"name":"Scott Sims","pos":"Right wide receiver"},{"jersey":80,"name":"Attrice Brooks","pos":"Right wide receiver"},
+    {"jersey":63,"name":"Adrian Klemm","pos":"Left offensive tackle"},{"jersey":53,"name":"Lui Fuata","pos":"Left offensive tackle"},{"jersey":68,"name":"Andy Phillips","pos":"Left offensive guard"},
+    {"jersey":84,"name":"Ryan Gray","pos":"Left slotback"},{"jersey":85,"name":"Channon Harris","pos":"Left slotback"},{"jersey":4,"name":"Ricky Lumford","pos":"Left slotback"},
+    {"jersey":3,"name":"Dwight Carter","pos":"Left wide receiver"},{"jersey":83,"name":"Justin Colbert","pos":"Left wide receiver"},{"jersey":81,"name":"Neal Gossett","pos":"Left wide receiver"},
+    {"jersey":99,"name":"Lui Fuga","pos":"Left defensive tackle"},{"jersey":91,"name":"Matt Elam","pos":"Left defensive tackle"},
+    {"jersey":70,"name":"Mike Iosua","pos":"Left defensive end"},{"jersey":58,"name":"Chris Brown","pos":"Left defensive end"},
+    {"jersey":11,"name":"Anthony Smith","pos":"Left linebacker"},{"jersey":46,"name":"Keani Alapa","pos":"Left linebacker"},{"jersey":1,"name":"Bo Espinoza","pos":"Left linebacker"},
+    {"jersey":20,"name":"Shawndel Tucker","pos":"Left cornerback"},{"jersey":34,"name":"Flex Armstrong","pos":"Left cornerback"},
+    {"jersey":92,"name":"Tony Tuioti","pos":"Right defensive tackle"},{"jersey":97,"name":"Doug Sims","pos":"Right defensive tackle"},
+    {"jersey":6,"name":"Joe Correia","pos":"Right defensive end"},{"jersey":41,"name":"Steve Dietschy","pos":"Right defensive end"},
+    {"jersey":7,"name":"Phil Austin","pos":"Right cornerback"},{"jersey":27,"name":"Quincy LeJay","pos":"Right cornerback"},{"jersey":24,"name":"Tavis Campbell","pos":"Right cornerback"},
+    {"jersey":22,"name":"Yaphet Warren","pos":"Right linebacker"},{"jersey":26,"name":"Robert Kemfort","pos":"Right linebacker"},
+    {"jersey":12,"name":"Nate Jackson","pos":"Free safety"},{"jersey":7,"name":"Phil Austin","pos":"Free safety"},
+    {"jersey":17,"name":"Dee Miller","pos":"Strong safety"},{"jersey":36,"name":"Jacob Espiau","pos":"Strong safety"},
+    {"jersey":44,"name":"Jeff Ulbrich","pos":"Middle linebacker"},{"jersey":47,"name":"Matt Paul","pos":"Middle linebacker"},{"jersey":51,"name":"Pisa Tinoisamoa","pos":"Middle linebacker"}
+  ]
+}

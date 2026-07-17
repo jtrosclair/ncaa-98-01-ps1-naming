@@ -1,0 +1,661 @@
+{
+  "school": "UTEP",
+  "season": 1997,
+  "source": "https://utepminers.com/sports/football/roster/1997",
+  "players": [
+    {
+      "jersey": 0,
+      "name": "Content, Justin",
+      "pos": "CB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 0,
+      "name": "Jones, Tavorus",
+      "pos": "RB",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 1,
+      "name": "Colson, EJ",
+      "pos": "QB",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 2,
+      "name": "Smith, Xavier",
+      "pos": "S",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 3,
+      "name": "Bowser, Shakaun",
+      "pos": "DL",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 3,
+      "name": "Smith, Jaden",
+      "pos": "WR",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 4,
+      "name": "Cheeks, Cash",
+      "pos": "TE",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 4,
+      "name": "Hawkins, Garrett",
+      "pos": "LB",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 5,
+      "name": "Cheeks, Carver",
+      "pos": "WR",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 5,
+      "name": "Tillman, TJ",
+      "pos": "CB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 6,
+      "name": "McCoy, Elijah",
+      "pos": "RB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 6,
+      "name": "Taylor, Ekow",
+      "pos": "Bandit",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 7,
+      "name": "Brown, Jaylan",
+      "pos": "WR",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 7,
+      "name": "Lowe, Kode",
+      "pos": "S",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 8,
+      "name": "Smith, Shay",
+      "pos": "LB",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 8,
+      "name": "Thomas, Kam",
+      "pos": "MB",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 9,
+      "name": "Weaver, Bodey",
+      "pos": "QB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 10,
+      "name": "Warner, Chad",
+      "pos": "QB",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 10,
+      "name": "Wilson, Jayden",
+      "pos": "LB",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 11,
+      "name": "Burns, Derek",
+      "pos": "DL",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 11,
+      "name": "Capell, Royal",
+      "pos": "WR",
+      "classYear": "So."
+    },
+    {
+      "jersey": 12,
+      "name": "Howard, Donavan",
+      "pos": "S",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 12,
+      "name": "Moore III, Raymond",
+      "pos": "QB",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 13,
+      "name": "Bogerty, Isaiah",
+      "pos": "LB",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 13,
+      "name": "Henry, Nik",
+      "pos": "WR",
+      "classYear": "So."
+    },
+    {
+      "jersey": 14,
+      "name": "Biddle, Chace",
+      "pos": "S",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 14,
+      "name": "Torres, Marcus",
+      "pos": "WR",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 15,
+      "name": "Leon, Braesen",
+      "pos": "QB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 15,
+      "name": "Matlock, Colt",
+      "pos": "DB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 16,
+      "name": "Ferguson, Mason",
+      "pos": "WR",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 16,
+      "name": "Guillory, Esteban",
+      "pos": "S",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 17,
+      "name": "Taylor, Carmelo",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 17,
+      "name": "Williams, Darnell",
+      "pos": "S",
+      "classYear": "So."
+    },
+    {
+      "jersey": 18,
+      "name": "Campbell, Rafeald",
+      "pos": "WR",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 18,
+      "name": "Thompson, Decorian",
+      "pos": "CB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 19,
+      "name": "Miles, Sterling",
+      "pos": "Bandit",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 19,
+      "name": "Singleton, Daveon",
+      "pos": "MB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 20,
+      "name": "Stewart, Grant",
+      "pos": "Spur",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 21,
+      "name": "Davis, Dycin",
+      "pos": "DE",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 21,
+      "name": "Moore, Jaden",
+      "pos": "RB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 22,
+      "name": "Hunter, Chris",
+      "pos": "RB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 22,
+      "name": "White-Tinsley, Kane",
+      "pos": "LB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 23,
+      "name": "Miles, Kaleb",
+      "pos": "CB",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 24,
+      "name": "Guerrero, Jaime",
+      "pos": "S",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 24,
+      "name": "Simon, CJ",
+      "pos": "WR",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 25,
+      "name": "Hill, Zo",
+      "pos": "WR",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 25,
+      "name": "Wilson, Royce",
+      "pos": "Bandit",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 26,
+      "name": "Fantroy, Darien",
+      "pos": "CB",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 27,
+      "name": "Thompson, LaTristan",
+      "pos": "Spur",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 28,
+      "name": "Hockett, Tylen",
+      "pos": "S",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 29,
+      "name": "Brown-Turner, Dylan",
+      "pos": "Spur",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 30,
+      "name": "Gant, Allen",
+      "pos": "S",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 31,
+      "name": "Shaw, Joshua",
+      "pos": "Bandit",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 32,
+      "name": "Hutchinson, Adarius",
+      "pos": "DB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 32,
+      "name": "Sperling, Lamar",
+      "pos": "RB",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 33,
+      "name": "Cushing, Parker",
+      "pos": "K/P",
+      "classYear": "So."
+    },
+    {
+      "jersey": 33,
+      "name": "Jones, Josiah",
+      "pos": "S",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 35,
+      "name": "Taylor-Barrocks, Kofi",
+      "pos": "Bandit",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 38,
+      "name": "Hamilton, Jalen",
+      "pos": "LB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 40,
+      "name": "Smith, Jaxon",
+      "pos": "DE",
+      "classYear": "So."
+    },
+    {
+      "jersey": 41,
+      "name": "Brunswick II, Vashon",
+      "pos": "LB",
+      "classYear": "So."
+    },
+    {
+      "jersey": 42,
+      "name": "Loeb, Carson",
+      "pos": "LS",
+      "classYear": "So."
+    },
+    {
+      "jersey": 42,
+      "name": "Windfont, Copelin",
+      "pos": "LB",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 44,
+      "name": "Fisher, Oryend",
+      "pos": "DL",
+      "classYear": "R-Jr."
+    },
+    {
+      "jersey": 45,
+      "name": "Lee, Justin",
+      "pos": "LB",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 47,
+      "name": "Braun, Brady",
+      "pos": "P",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 48,
+      "name": "Hechter, Cade",
+      "pos": "K",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 48,
+      "name": "Wafer, Japrei",
+      "pos": "LB",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 49,
+      "name": "Hall, Ian",
+      "pos": "LS",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 50,
+      "name": "Maumalanga, Isaiah",
+      "pos": "OL",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 51,
+      "name": "Sandoval Araujo, Eric",
+      "pos": "OL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 52,
+      "name": "Bradley, Jackson",
+      "pos": "OL",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 54,
+      "name": "Lamb, Jaymon",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 55,
+      "name": "Aliu-Otokiti, Omoruyi",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 55,
+      "name": "Parrish, Leander",
+      "pos": "DL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 56,
+      "name": "Williams Jr., Brian",
+      "pos": "OL",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 57,
+      "name": "Wydra, Craig",
+      "pos": "OL",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 58,
+      "name": "Smith, Rashad",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 62,
+      "name": "Lartigue Jr., Eddie",
+      "pos": "OL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 67,
+      "name": "Trapp, Jayden",
+      "pos": "OL",
+      "classYear": "R-So."
+    },
+    {
+      "jersey": 70,
+      "name": "Huber, Maddox",
+      "pos": "OL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 71,
+      "name": "Perkins, Preston",
+      "pos": "OL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 73,
+      "name": "Roberts, Tyler",
+      "pos": "OL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 74,
+      "name": "Johnson, Grayson",
+      "pos": "OL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 75,
+      "name": "Camacho Jr., Juan",
+      "pos": "OL",
+      "classYear": "5th"
+    },
+    {
+      "jersey": 76,
+      "name": "De La Cruz, Diego",
+      "pos": "OL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 77,
+      "name": "Dallao-Kubik, Wesley",
+      "pos": "OL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 78,
+      "name": "Slaton, Ryder",
+      "pos": "OL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 79,
+      "name": "McClanahan, Pryce",
+      "pos": "OL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 80,
+      "name": "Johnson, Jacaleb",
+      "pos": "WR",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 81,
+      "name": "Nash, Jeremiah",
+      "pos": "WR",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 82,
+      "name": "Ezinwa, Judah",
+      "pos": "TE",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 83,
+      "name": "Frilot, Jamal",
+      "pos": "TE",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 85,
+      "name": "Stoner, Jackson",
+      "pos": "TE",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 86,
+      "name": "Wallace, JD",
+      "pos": "WR",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 87,
+      "name": "Bell, Chance",
+      "pos": "TE",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 88,
+      "name": "Holmes, Truth",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 88,
+      "name": "Okwura, Benny",
+      "pos": "TE",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 89,
+      "name": "Camacho, Johan",
+      "pos": "TE",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 90,
+      "name": "Coker, Ashton",
+      "pos": "DT",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 91,
+      "name": "Arreola, Carlos",
+      "pos": "K",
+      "classYear": "Sr."
+    },
+    {
+      "jersey": 92,
+      "name": "Roberts, Justin",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 93,
+      "name": "Brasher, Jerrell",
+      "pos": "DL",
+      "classYear": "Jr."
+    },
+    {
+      "jersey": 94,
+      "name": "Leon, Jimmy",
+      "pos": "DL",
+      "classYear": "R-Fr."
+    },
+    {
+      "jersey": 95,
+      "name": "Tinney-Anderson, DAdrian",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 96,
+      "name": "James, Caynan",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 97,
+      "name": "McDowell, Shaun",
+      "pos": "DL",
+      "classYear": "Fr."
+    },
+    {
+      "jersey": 98,
+      "name": "Hickey, Preston",
+      "pos": "DL",
+      "classYear": "R-Sr."
+    },
+    {
+      "jersey": 99,
+      "name": "Fields, Elijah",
+      "pos": "DL",
+      "classYear": "Sr."
+    }
+  ]
+}

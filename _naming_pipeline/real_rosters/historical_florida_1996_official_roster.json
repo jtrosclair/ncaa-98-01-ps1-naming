@@ -1,0 +1,11 @@
+{
+  "school": "96 FLORIDA",
+  "season": 1996,
+  "gameSeason": 2001,
+  "source": "https://floridagators.com/sports/football/roster/1996",
+  "sourceType": "University of Florida Athletics official 1996 football roster",
+  "evidenceRule": "The official season roster prints jersey number, full name, and position. This retained row is the only current target intersection with an exact jersey and normalized position-family match; all other source rows are deliberately omitted because they cannot apply to a valid target slot without inference.",
+  "players": [
+    {"jersey":2,"name":"Shea Showers","pos":"CB"}
+  ]
+}

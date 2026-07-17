@@ -1,0 +1,685 @@
+{
+  "school": "OKLAHOMA",
+  "season": 1997,
+  "source": "https://soonerstats.com/football/players/roster.cfm?seasonid=1997&sortby=number",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Jackson, Jarrail",
+      "pos": "WR",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 2,
+      "name": "Woods, Mike",
+      "pos": "LCB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 3,
+      "name": "Moore, Eric",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 4,
+      "name": "Gortmaker, Steven",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 4,
+      "name": "Woods, Pee Wee",
+      "pos": "RC",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 5,
+      "name": "Kabba, Ahmed",
+      "pos": "WR",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 6,
+      "name": "Dainty, Chad",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 6,
+      "name": "Reese, Jarrod",
+      "pos": "QB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 7,
+      "name": "Stephens, Cedric",
+      "pos": "RC",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 7,
+      "name": "Yarbrough, Kevin",
+      "pos": "WR",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 8,
+      "name": "Daniels, Brandon",
+      "pos": "SS",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 9,
+      "name": "Hillman, John/Jon",
+      "pos": "PK",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 9,
+      "name": "Ivy, Corey",
+      "pos": "RCB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 10,
+      "name": "Wells, Luke",
+      "pos": "QB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 10,
+      "name": "Williams, Gerald",
+      "pos": "FL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 11,
+      "name": "Sills, Jake",
+      "pos": "WB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 12,
+      "name": "Fuente, Justin",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 13,
+      "name": "White, Terry",
+      "pos": "SS",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 14,
+      "name": "Davis, Cornelius/Buddy",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 15,
+      "name": "Alexander, Jeremy",
+      "pos": "PK",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 15,
+      "name": "Mathis, J.J.",
+      "pos": "DB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 16,
+      "name": "Daniels, Steve",
+      "pos": "PK",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 16,
+      "name": "Fletcher, Patrick",
+      "pos": "QB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 17,
+      "name": "Ferguson, Jeff",
+      "pos": "K",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 18,
+      "name": "Babb, Brandon",
+      "pos": "DB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 18,
+      "name": "Little, Mo",
+      "pos": "SE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 19,
+      "name": "Moore, Gary Don",
+      "pos": "FL/P",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 20,
+      "name": "Rose, Michael",
+      "pos": "FB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 21,
+      "name": "Skinner, Reggie",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 22,
+      "name": "Beisiegel, Dan",
+      "pos": "SS",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 23,
+      "name": "Slaughter, Trae",
+      "pos": "WR/DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 24,
+      "name": "Blocker, Chris",
+      "pos": "SE",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 24,
+      "name": "Mantighi, Tim",
+      "pos": "DB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 25,
+      "name": "Peters, Stanley",
+      "pos": "RB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 26,
+      "name": "McKissic, Dwight",
+      "pos": "RB/DB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 26,
+      "name": "Rowe, David",
+      "pos": "SS",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 27,
+      "name": "Balous, Johnnie",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 28,
+      "name": "Thatcher, J.T.",
+      "pos": "WR",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 29,
+      "name": "Joseph, Gana",
+      "pos": "FS",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 30,
+      "name": "Fazande, Jermaine",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 31,
+      "name": "Berg, Brandon",
+      "pos": "OLB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 32,
+      "name": "Fields, Carson",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 33,
+      "name": "Parker, De'Mond",
+      "pos": "HB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 34,
+      "name": "Butler, Bennie",
+      "pos": "HB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 35,
+      "name": "Littrell, Seth",
+      "pos": "FB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 36,
+      "name": "Smith, Travian",
+      "pos": "OLB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 37,
+      "name": "Williams, Marlin",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 38,
+      "name": "Jones, Ontei",
+      "pos": "DB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 38,
+      "name": "Kuhn, Buster",
+      "pos": "RB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 39,
+      "name": "Vardeman, Barry",
+      "pos": "FS",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 39,
+      "name": "Whitfield, De'Nard",
+      "pos": "LB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 40,
+      "name": "Peters, Tony",
+      "pos": "LB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 41,
+      "name": "Rogers, Joe",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 42,
+      "name": "Davis, Anthony",
+      "pos": "OLB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 43,
+      "name": "Ivy, Corey",
+      "pos": "MLB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 44,
+      "name": "Ousley, Scott",
+      "pos": "MLB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 45,
+      "name": "Rideaux, Rodney",
+      "pos": "FS",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 46,
+      "name": "Brewer, Bart",
+      "pos": "WR",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 46,
+      "name": "Moore, Brandon",
+      "pos": "LB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 47,
+      "name": "Spence, Armand",
+      "pos": "LB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 48,
+      "name": "Jones, Sedric",
+      "pos": "MLB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 49,
+      "name": "Malone, Terrance",
+      "pos": "MLB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 51,
+      "name": "Steffen, Roger",
+      "pos": "DE",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 52,
+      "name": "Powers, Harold",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 54,
+      "name": "Moyer, Greg",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 54,
+      "name": "Roegiers, Sabastien/Sebastien",
+      "pos": "DE",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 55,
+      "name": "Simmons, Able",
+      "pos": "C",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 56,
+      "name": "Jones, Antonio",
+      "pos": "LB",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 59,
+      "name": "Burcham, Stephen",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 60,
+      "name": "Pittman, Andre",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 61,
+      "name": "Wickersham, Taylor",
+      "pos": "SNP",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 63,
+      "name": "Bronson, Jason",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 64,
+      "name": "Mulac, John/Jon",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 65,
+      "name": "Mathis, Will",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 66,
+      "name": "Larabee, Lynn",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 67,
+      "name": "Nelson, Derrick",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 68,
+      "name": "Carpenter, Adam",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 69,
+      "name": "Muhammad, Gregg/Greg",
+      "pos": "DL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 70,
+      "name": "Giles, Barry",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 71,
+      "name": "Smith, Jay",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 72,
+      "name": "Kempenich, Scott",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 73,
+      "name": "McClure, Bruce",
+      "pos": "C",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 74,
+      "name": "Baker, C.B.",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 75,
+      "name": "Williams, Sammy",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 76,
+      "name": "Baysinger, Al",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 77,
+      "name": "Macias, Tim",
+      "pos": "C",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 78,
+      "name": "Allen, Ryan",
+      "pos": "DE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 79,
+      "name": "Conley, Tim",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 80,
+      "name": "Alexander, Stephen",
+      "pos": "TE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 81,
+      "name": "Fields, Leroy",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 82,
+      "name": "Lewis, Chris",
+      "pos": "WR",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 83,
+      "name": "Barnes, Todd",
+      "pos": "FL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 84,
+      "name": "Allen, Dale",
+      "pos": "OLB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 84,
+      "name": "Mayhew, Matt",
+      "pos": "WR",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 85,
+      "name": "Nutt, Trevor",
+      "pos": "DE",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 86,
+      "name": "Freeman, Jason",
+      "pos": "TE/P",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 87,
+      "name": "Burton, Cornelius",
+      "pos": "DE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 88,
+      "name": "Pipkin, Nick",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 88,
+      "name": "Shackelford, Brian",
+      "pos": "P",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 89,
+      "name": "Jensen, Kyle",
+      "pos": "TE",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 90,
+      "name": "Anderson, Matt",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 91,
+      "name": "Phipps, Mike",
+      "pos": "DE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 92,
+      "name": "Callens, Corey",
+      "pos": "DE",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 93,
+      "name": "Chase, Martin",
+      "pos": "DT",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 93,
+      "name": "Holleyman, Barry",
+      "pos": "OL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 94,
+      "name": "Fisher, Ryan",
+      "pos": "DL",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 95,
+      "name": "Bright, Rocky",
+      "pos": "DE",
+      "classYear": "FR"
+    },
+    {
+      "jersey": 95,
+      "name": "Wilson, Scott",
+      "pos": "LT",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 96,
+      "name": "Brown, Shaq",
+      "pos": "DE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 97,
+      "name": "Gregg, Kelly",
+      "pos": "DT",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 98,
+      "name": "Williams, Steve",
+      "pos": "DT",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 99,
+      "name": "Baker, Carlos",
+      "pos": "DT",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 99,
+      "name": "Wise, Casey",
+      "pos": "P",
+      "classYear": "SR"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "school": "DUKE",
+  "season": 1997,
+  "source": "https://goduke.com/sports/football/roster/1997",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Tom Brady",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 4,
+      "name": "Jason Jenkins",
+      "pos": "So."
+    },
+    {
+      "jersey": 9,
+      "name": "Jeff Hodrick",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 11,
+      "name": "David Green",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 13,
+      "name": "Darius Clark",
+      "pos": "So."
+    },
+    {
+      "jersey": 15,
+      "name": "Bobby Campbell",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 16,
+      "name": "Fred Harris",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 18,
+      "name": "Bryan Ament",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 19,
+      "name": "Ben Erdeljac",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 20,
+      "name": "Kenan Holley",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 22,
+      "name": "Richmond Flowers",
+      "pos": "So."
+    },
+    {
+      "jersey": 23,
+      "name": "Eric Jones",
+      "pos": "So."
+    },
+    {
+      "jersey": 25,
+      "name": "Matt DeOrio",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 26,
+      "name": "Quentin Holley",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 29,
+      "name": "Adam Geis",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 33,
+      "name": "Duane Epperson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 35,
+      "name": "Lyle Burdine",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 36,
+      "name": "Jason Kasarda",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 37,
+      "name": "Lamar Grant",
+      "pos": "So."
+    },
+    {
+      "jersey": 41,
+      "name": "Levar Johnson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 42,
+      "name": "Rob Haile",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 45,
+      "name": "Jim Kovach",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 48,
+      "name": "Chris Branch",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 49,
+      "name": "Todd DeLamielleure",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 50,
+      "name": "Ryan Jenkins",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 51,
+      "name": "Randy Ament",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 54,
+      "name": "Chike Egbuniwe",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 57,
+      "name": "Aaron Duke",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 58,
+      "name": "Kendral Knight",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 60,
+      "name": "Mike Alberto",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 62,
+      "name": "John Gordon",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 68,
+      "name": "Andy Flick",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 70,
+      "name": "Troy Austin",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 71,
+      "name": "Troy Andrew",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 72,
+      "name": "Andy Bryant",
+      "pos": "So."
+    },
+    {
+      "jersey": 74,
+      "name": "Lennie Freidman",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 75,
+      "name": "Rob Hines",
+      "pos": "So."
+    },
+    {
+      "jersey": 78,
+      "name": "Jarmoogi Adams",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 80,
+      "name": "Doug Burt",
+      "pos": "So."
+    },
+    {
+      "jersey": 82,
+      "name": "Joey Bachstein",
+      "pos": "So."
+    },
+    {
+      "jersey": 87,
+      "name": "Mike Hart",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 88,
+      "name": "Robert Fleming",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 89,
+      "name": "Terrence Dupree",
+      "pos": "So."
+    },
+    {
+      "jersey": 93,
+      "name": "Chris Combs",
+      "pos": "So."
+    },
+    {
+      "jersey": 95,
+      "name": "Tyran Grissom",
+      "pos": "Fr."
+    }
+  ]
+}

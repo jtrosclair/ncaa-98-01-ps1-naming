@@ -1,0 +1,16 @@
+{
+  "school": "ALABAMA",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://rolltide.com/documents/download/2010/4/21/1997-m-footbl-numroster.pdf",
+  "sourceType": "Alabama Athletics official 1997 football numerical roster",
+  "players": [
+    { "jersey": 34, "name": "Chris Hood", "pos": "LDE", "classYear": "Jr." },
+    { "jersey": 98, "name": "Reggie Grimes", "pos": "RDE", "classYear": "So." },
+    { "jersey": 99, "name": "Eric Kerley", "pos": "LDT", "classYear": "Sr." },
+    { "jersey": 90, "name": "Jamie Carter", "pos": "RDT", "classYear": "So." },
+    { "jersey": 96, "name": "Michael Myers", "pos": "RDT", "classYear": "Sr." },
+    { "jersey": 97, "name": "Heath Panks", "pos": "LDT", "classYear": "Sr." }
+  ]
+}

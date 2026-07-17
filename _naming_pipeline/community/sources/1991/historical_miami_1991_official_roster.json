@@ -1,0 +1,9 @@
+{
+  "school": "91 MIAMI",
+  "season": 1991,
+  "gameSeason": 2001,
+  "source": "https://miamihurricanes.com/sports/football/roster/season/1991-92/",
+  "sourceType": "University of Miami Athletics official 1991–92 football roster",
+  "evidenceRule": "The official season roster prints jersey number, full name, and position. This retained row is the only current target intersection that has both a valid game position and an unambiguous matching source position family; all other source rows are deliberately omitted because they cannot apply to a valid target slot without inference.",
+  "players": [{"jersey":77,"name":"Zev Lumelski","pos":"OT"}]
+}

@@ -1,0 +1,230 @@
+game,roster_index,game_team_label,identity_status,target_real_season,target_school,occurrence,named,total,usable_game_slots,coverage_pct,status,exact_season_candidate_sources,logged_source_outcomes,latest_source_outcome,latest_source_url,next_action
+NCAA 2001,154,45 ARMY,year identified,1945,ARMY,0,0,49,21,0.0,unresolved,0,1,rejected_no_safe_intersection,https://usmalibrary.contentdm.oclc.org/iiif/2/howitzers:21946/full/full/0/default.jpg | https://usmalibrary.contentdm.oclc.org/iiif/2/howitzers:21950/full/full/0/default.jpg,Find a different exact-season numerical roster or media-guide table; attempted sources are logged.
+NCAA 2001,152,79 ALABAMA,year identified,1979,ALABAMA,0,0,49,17,0.0,unresolved,0,1,rejected_no_jersey_or_position,https://rolltide.com/documents/download/2010/4/21/79-m-footbl-roster.pdf | https://rolltide.com/sports/2016/6/10/sports-m-footbl-archive-m-footbl-archive-1979-html,Find a different exact-season numerical roster or media-guide table; attempted sources are logged.
+NCAA 2001,175,67 USC,year identified,1967,USC,0,0,45,16,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,166,88 NOTRE DAME,year identified,1988,NOTRE DAME,0,0,47,15,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,173,98 TENNESSEE,year identified,1998,TENNESSEE,0,0,44,15,0.0,unresolved,2,0,,,Evaluate existing exact-season candidates for a usable jersey+position table.
+NCAA 2001,170,94 PENN STATE,year identified,1994,PENN STATE,0,0,50,14,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,172,59 SYRACUSE,year identified,1959,SYRACUSE,0,0,46,14,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,165,66 NOTRE DAME,year identified,1966,NOTRE DAME,0,0,43,13,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,171,76 PITTSBURGH,year identified,1976,PITTSBURGH,0,0,44,12,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,159,87 MIAMI,year identified,1987,MIAMI,0,0,47,11,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,164,95 NEBRASKA,year identified,1995,NEBRASKA,0,0,48,11,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,156,93 FLORIDA ST.,year identified,1993,FLORIDA ST.,0,0,47,10,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2001,162,66 MSU,year identified,1966,MSU,0,0,41,10,0.0,unresolved,0,0,,,Find an exact-season numerical roster or media-guide table.
+NCAA 2000,141,NONE,year not identified,,,1,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,142,NONE,year not identified,,,2,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,143,NONE,year not identified,,,3,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,144,NONE,year not identified,,,4,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,145,NONE,year not identified,,,5,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,146,NONE,year not identified,,,6,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,147,NONE,year not identified,,,7,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,148,NONE,year not identified,,,8,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,149,NONE,year not identified,,,9,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,143,NONE,year not identified,,,1,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,144,NONE,year not identified,,,2,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,145,NONE,year not identified,,,3,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,146,NONE,year not identified,,,4,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,147,NONE,year not identified,,,5,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,149,NONE,year not identified,,,6,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,150,NONE,year not identified,,,7,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2001,151,NONE,year not identified,,,8,0,47,47,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,182,CALIFORNIA,year not identified,,,1,0,45,45,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,190,WASH. ST.,year not identified,,,1,0,46,45,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,170,NOTRE DAME,year not identified,,,4,0,49,33,0.0,unresolved,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 2000,157,'96 FLORIDA ST.,year identified,1996,FLORIDA ST.,0,46,52,52,88.5,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,155,'96 FLORIDA,year identified,1996,FLORIDA,0,48,52,52,92.3,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,201,'97 MICHIGAN,year identified,1997,MICHIGAN,0,47,52,51,90.4,partially named,2,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,184,'94 PENN STATE,year identified,1994,PENN STATE,0,42,50,50,84.0,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,153,'92 ALABAMA,year identified,1992,ALABAMA,0,35,49,49,71.4,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,174,'89 NOTRE DAME,year identified,1989,NOTRE DAME,0,36,49,49,73.5,partially named,0,2,rejected_no_jersey,https://archives.nd.edu/Football/Football-1989s.pdf,Find a different exact-season numerical roster or media-guide table; attempted sources are logged.
+NCAA 2000,203,'82 STANFORD,year identified,1982,STANFORD,0,40,49,49,81.6,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,176,'79 OHIO STATE,year identified,1979,OHIO STATE,0,42,49,49,85.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,191,'75 ASU,year identified,1975,ASU,0,26,48,48,54.2,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,182,'85 PENN STATE,year identified,1985,PENN STATE,0,29,48,48,60.4,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,223,'88 UCLA,year identified,1988,UCLA,0,34,48,48,70.8,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,211,'74 NOTRE DAME,year identified,1974,NOTRE DAME,0,37,48,48,77.1,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,183,'86 PENN STATE,year identified,1986,PENN STATE,0,38,48,48,79.2,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,170,'93 NEBRASKA,year identified,1993,NEBRASKA,0,39,48,48,81.3,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,177,'85 OKLAHOMA,year identified,1985,OKLAHOMA,0,39,48,48,81.3,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,227,'88 USC,year identified,1988,USC,0,39,48,48,81.3,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,158,'82 GEORGIA,year identified,1982,GEORGIA,0,43,48,48,89.6,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,160,'86 MIAMI,year identified,1986,MIAMI,0,44,48,48,91.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,199,'84 MIAMI,year identified,1984,MIAMI,0,44,48,48,91.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,205,'75 NEBRASKA,year identified,1975,NEBRASKA,0,45,48,48,93.8,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,186,'68 USC,year identified,1968,USC,0,23,47,47,48.9,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,161,'87 MIAMI,year identified,1987,MIAMI,0,29,47,47,61.7,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,150,'73 ALABAMA,year identified,1973,ALABAMA,0,31,47,47,66.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,181,'82 PENN STATE,year identified,1982,PENN STATE,0,31,47,47,66.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,156,'93 FLORIDA ST.,year identified,1993,FLORIDA ST.,0,32,47,47,68.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,172,'73 NOTRE DAME,year identified,1973,NOTRE DAME,0,33,47,47,70.2,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,173,'88 NOTRE DAME,year identified,1988,NOTRE DAME,0,33,47,47,70.2,partially named,0,2,accepted_applied,https://archives.nd.edu/football/Football-1988.pdf,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,195,'84 BC,year identified,1984,BC,0,34,47,47,72.3,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,204,'71 NEBRASKA,year identified,1971,NEBRASKA,0,35,48,47,72.9,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,219,'97 TENNESSEE,year identified,1997,TENNESSEE,0,37,48,47,77.1,partially named,5,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,192,'69 ARKANSAS,year identified,1969,ARKANSAS,0,37,47,47,78.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,152,'89 ALABAMA,year identified,1989,ALABAMA,0,38,47,47,80.9,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,168,'83 NEBRASKA,year identified,1983,NEBRASKA,0,39,47,47,83.0,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,178,'87 OKLAHOMA,year identified,1987,OKLAHOMA,0,39,47,47,83.0,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,207,'81 UNC,year identified,1981,UNC,0,39,47,47,83.0,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,171,'94 NEBRASKA,year identified,1994,NEBRASKA,0,40,47,47,85.1,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,188,'91 WASHINGTON,year identified,1991,WASHINGTON,0,40,47,47,85.1,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,189,'88 W. VIRGINIA,year identified,1988,W. VIRGINIA,0,40,47,47,85.1,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,169,'91 NEBRASKA,year identified,1991,NEBRASKA,0,41,47,47,87.2,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,206,'97 NEBRASKA,year identified,1997,NEBRASKA,0,46,50,47,92.0,partially named,1,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,175,'68 OHIO STATE,year identified,1968,OHIO STATE,0,17,46,46,37.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,194,'85 AUBURN,year identified,1985,AUBURN,0,36,46,46,78.3,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,165,'94 MIAMI,year identified,1994,MIAMI,0,37,46,46,80.4,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,159,'83 MIAMI,year identified,1983,MIAMI,0,39,46,46,84.8,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,163,'91 MIAMI,year identified,1991,MIAMI,0,39,46,46,84.8,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,167,'91 MICHIGAN,year identified,1991,MICHIGAN,0,39,46,46,84.8,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,187,'79 USC,year identified,1979,USC,0,39,46,46,84.8,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,196,'81 CLEMSON,year identified,1981,CLEMSON,0,39,46,46,84.8,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,154,'89 COLORADO,year identified,1989,COLORADO,0,44,46,46,95.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,179,'94 OREGON,year identified,1994,OREGON,0,44,46,46,95.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,185,'65 UCLA,year identified,1965,UCLA,0,19,45,45,42.2,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,190,'85 ALABAMA,year identified,1985,ALABAMA,0,20,45,45,44.4,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,221,'69 TEXAS,year identified,1969,TEXAS,0,29,48,45,60.4,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,180,'78 PENN STATE,year identified,1978,PENN STATE,0,32,45,45,71.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,218,'70 STANFORD,year identified,1970,STANFORD,0,33,46,45,71.7,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,162,'89 MIAMI,year identified,1989,MIAMI,0,33,45,45,73.3,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,220,'82 CAL,year identified,1982,CAL,0,39,45,45,86.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,228,'97 WASH ST.,year identified,1997,WASH ST.,0,40,46,45,87.0,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,164,'92 MIAMI,year identified,1992,MIAMI,0,40,45,45,88.9,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,213,'73 OHIO STATE,year identified,1973,OHIO STATE,0,18,45,44,40.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,166,'65 MICH. STATE,year identified,1965,MICH. STATE,0,26,46,44,56.5,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,225,'67 USC,year identified,1967,USC,0,28,45,44,62.2,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,151,'78 ALABAMA,year identified,1978,ALABAMA,0,32,44,44,72.7,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,217,'76 PITTSBURGH,year identified,1976,PITTSBURGH,0,35,44,44,79.5,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,222,'67 UCLA,year identified,1967,UCLA,0,18,44,43,40.9,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,215,'71 OKLAHOMA,year identified,1971,OKLAHOMA,0,29,45,43,64.4,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,226,'74 USC,year identified,1974,USC,0,32,44,43,72.7,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,210,'66 NOTRE DAME,year identified,1966,NOTRE DAME,0,24,43,42,55.8,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,200,'73 MICHIGAN,year identified,1973,MICHIGAN,0,31,43,42,72.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,197,'76 GEORGIA,year identified,1976,GEORGIA,0,39,43,42,90.7,partially named,0,0,,,Keep as safe coverage; research only if an exact numbered source becomes available.
+NCAA 2000,212,'70 OHIO STATE,year identified,1970,OHIO STATE,0,11,40,40,27.5,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,202,'66 MICH STATE,year identified,1966,MICH STATE,0,25,41,40,61.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,224,'62 USC,year identified,1962,USC,0,19,51,35,37.3,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,208,'46 NOTRE DAME,year identified,1946,NOTRE DAME,0,3,49,33,6.1,partially named,0,1,rejected_no_jersey,https://archives.nd.edu/Football/Football-1946s.pdf,Find a different exact-season numerical roster or media-guide table; attempted sources are logged.
+NCAA 2000,198,'59 LSU,year identified,1959,LSU,0,18,44,33,40.9,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,229,'62 WISCONSIN,year identified,1962,WISCONSIN,0,16,45,31,35.6,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,214,'57 OKLAHOMA,year identified,1957,OKLAHOMA,0,20,49,29,40.8,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,209,'57 NOTRE DAME,year identified,1957,NOTRE DAME,0,24,48,29,50.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,216,'59 MISSISSIPPI,year identified,1959,MISSISSIPPI,0,19,48,27,39.6,partially named,0,2,accepted,https://cdn.mississippitoday.org/wp-content/uploads/2019/03/07021806/1959-Ole-Miss-roster-1.pdf | https://mississippitoday.org/2019/03/05/bigger-stronger-faster-just-compare-metcalf-sweat-to-1959-ole-miss-titans/,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2000,193,'46 ARMY,year identified,1946,ARMY,0,5,43,25,11.6,partially named,0,1,accepted,https://usmalibrary.contentdm.oclc.org/digital/collection/howitzers/id/3825,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,161,97 MICHIGAN,year identified,1997,MICHIGAN,0,2,50,22,4.0,partially named,2,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,153,92 ALABAMA,year identified,1992,ALABAMA,0,1,49,18,2.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,168,85 OKLAHOMA,year identified,1985,OKLAHOMA,0,1,48,17,2.1,partially named,0,1,rejected_no_player_rows,https://soonersports.com/news/2013/5/20/208798692.aspx,Find a different exact-season numerical roster or media-guide table; attempted sources are logged.
+NCAA 2001,169,86 PENN STATE,year identified,1986,PENN STATE,0,1,48,17,2.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,176,91 WASHINGTON,year identified,1991,WASHINGTON,0,5,47,17,10.6,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,157,99 FLORIDA ST.,year identified,1999,FLORIDA ST.,0,1,47,15,2.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,158,80 GEORGIA,year identified,1980,GEORGIA,0,1,47,15,2.1,partially named,0,1,accepted,https://allstatesugarbowl.org/documents/2023/2/28/1981_Sugar_Bowl_Rosters_-_Georgia_vs._Notre_Dame.pdf | https://allstatesugarbowl.org/sports/2022/4/15/47th-annual-sugar-bowl-classic-january-1-1981.aspx,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,163,71 NEBRASKA,year identified,1971,NEBRASKA,0,1,48,15,2.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,167,56 OKLAHOMA,year identified,1956,OKLAHOMA,0,1,48,15,2.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,160,91 MIAMI,year identified,1991,MIAMI,0,1,46,15,2.2,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,155,96 FLORIDA,year identified,1996,FLORIDA,0,1,50,14,2.0,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 2001,174,69 TEXAS,year identified,1969,TEXAS,0,1,48,13,2.1,partially named,0,0,,,Seek a stronger exact-season official numerical roster; do not force unmatched players.
+NCAA 98,119,FLORIDA ST.,year not identified,,,1,46,52,52,88.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,119,FLA. ST.,year not identified,,,1,46,52,52,88.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,163,MICHIGAN,year not identified,,,3,47,52,51,90.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,117,FLORIDA,year not identified,,,1,47,51,51,92.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,117,FLORIDA,year not identified,,,1,48,51,51,94.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,146,PENN STATE,year not identified,,,5,42,50,50,84.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,146,PENN STATE,year not identified,,,5,42,50,50,84.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,115,ALABAMA,year not identified,,,4,35,49,49,71.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,115,ALABAMA,year not identified,,,4,35,49,49,71.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,136,NOTRE DAME,year not identified,,,3,36,49,49,73.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,136,NOTRE DAME,year not identified,,,3,36,49,49,73.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,165,STANFORD,year not identified,,,1,40,49,49,81.6,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,138,OHIO STATE,year not identified,,,2,42,49,49,85.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,138,OHIO ST.,year not identified,,,1,42,49,49,85.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,148,USC,year not identified,,,1,23,48,48,47.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,144,PENN STATE,year not identified,,,3,29,48,48,60.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,144,PENN STATE,year not identified,,,3,29,48,48,60.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,185,UCLA,year not identified,,,3,34,48,48,70.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,139,OKLAHOMA,year not identified,,,1,35,48,48,72.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,173,NOTRE DAME,year not identified,,,7,37,48,48,77.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,145,PENN STATE,year not identified,,,4,38,48,48,79.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,145,PENN STATE,year not identified,,,4,38,48,48,79.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,132,NEBRASKA,year not identified,,,3,39,48,48,81.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,139,OKLAHOMA,year not identified,,,1,39,48,48,81.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,189,USC,year not identified,,,6,39,48,48,81.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,120,GEORGIA,year not identified,,,1,41,48,48,85.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,132,NEBRASKA,year not identified,,,3,41,48,48,85.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,120,GEORGIA,year not identified,,,1,43,48,48,89.6,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,122,MIAMI,year not identified,,,2,44,48,48,91.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,122,MIAMI,year not identified,,,2,44,48,48,91.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,161,MIAMI,year not identified,,,8,44,48,48,91.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,167,NEBRASKA,year not identified,,,6,45,48,48,93.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,148,USC,year not identified,,,1,23,47,47,48.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,123,MIAMI,year not identified,,,3,29,47,47,61.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,135,NOTRE DAME,year not identified,,,2,29,47,47,61.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,123,MIAMI,year not identified,,,3,29,47,47,61.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,112,ALABAMA,year not identified,,,1,31,47,47,66.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,143,PENN STATE,year not identified,,,2,31,47,47,66.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,112,ALABAMA,year not identified,,,1,31,47,47,66.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,143,PENN STATE,year not identified,,,2,31,47,47,66.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,134,NOTRE DAME,year not identified,,,1,33,47,47,70.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,134,NOTRE DAME,year not identified,,,1,33,47,47,70.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,135,NOTRE DAME,year not identified,,,2,33,47,47,70.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,166,NEBRASKA,year not identified,,,5,35,48,47,72.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,140,OKLAHOMA,year not identified,,,2,35,47,47,74.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,130,NEBRASKA,year not identified,,,1,36,47,47,76.6,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,181,TENNESSEE,year not identified,,,1,37,48,47,77.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,154,ARKANSAS,year not identified,,,1,37,47,47,78.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,114,ALABAMA,year not identified,,,3,38,47,47,80.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,114,ALABAMA,year not identified,,,3,38,47,47,80.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,130,NEBRASKA,year not identified,,,1,39,47,47,83.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,140,OKLAHOMA,year not identified,,,2,39,47,47,83.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,133,NEBRASKA,year not identified,,,4,40,47,47,85.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,131,NEBRASKA,year not identified,,,2,41,47,47,87.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,131,NEBRASKA,year not identified,,,2,41,47,47,87.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,133,NEBRASKA,year not identified,,,4,42,47,47,89.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,150,WASHINGTON,year not identified,,,1,43,47,47,91.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,168,NEBRASKA,year not identified,,,7,46,50,47,92.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,137,OHIO STATE,year not identified,,,1,17,46,46,37.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,121,MIAMI,year not identified,,,1,35,46,46,76.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,156,AUBURN,year not identified,,,1,36,46,46,78.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,127,MIAMI,year not identified,,,7,37,46,46,80.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,127,MIAMI,year not identified,,,7,37,46,46,80.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,125,MIAMI,year not identified,,,5,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,129,MICHIGAN,year not identified,,,1,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,149,USC,year not identified,,,2,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,121,MIAMI,year not identified,,,1,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,125,MIAMI,year not identified,,,5,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,129,MICHIGAN,year not identified,,,1,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,149,USC,year not identified,,,2,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,158,CLEMSON,year not identified,,,1,39,46,46,84.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,116,COLORADO,year not identified,,,1,44,46,46,95.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,141,OREGON,year not identified,,,1,44,46,46,95.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,116,COLORADO,year not identified,,,1,44,46,46,95.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,141,OREGON,year not identified,,,1,44,46,46,95.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,147,UCLA,year not identified,,,1,19,45,45,42.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,147,UCLA,year not identified,,,1,19,45,45,42.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,152,ALABAMA,year not identified,,,5,20,45,45,44.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,183,TEXAS,year not identified,,,1,29,48,45,60.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,142,PENN STATE,year not identified,,,1,30,45,45,66.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,142,PENN STATE,year not identified,,,1,32,45,45,71.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,180,STANFORD,year not identified,,,2,33,46,45,71.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,124,MIAMI,year not identified,,,4,33,45,45,73.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,124,MIAMI,year not identified,,,4,33,45,45,73.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,126,MIAMI,year not identified,,,6,40,45,45,88.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,126,MIAMI,year not identified,,,6,40,45,45,88.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,175,OHIO STATE,year not identified,,,2,18,45,44,40.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,187,USC,year not identified,,,4,28,45,44,62.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 98,113,ALABAMA,year not identified,,,2,30,44,44,68.2,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,113,ALABAMA,year not identified,,,2,32,44,44,72.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,179,PITTSBURGH,year not identified,,,1,35,44,44,79.5,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,184,UCLA,year not identified,,,2,18,44,43,40.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,177,OKLAHOMA,year not identified,,,4,29,45,43,64.4,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,188,USC,year not identified,,,5,32,44,43,72.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,172,NOTRE DAME,year not identified,,,6,24,43,42,55.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,162,MICHIGAN,year not identified,,,2,31,43,42,72.1,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,159,GEORGIA,year not identified,,,2,39,43,42,90.7,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,174,OHIO STATE,year not identified,,,1,12,40,40,30.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,186,USC,year not identified,,,3,19,51,35,37.3,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,160,LSU,year not identified,,,1,18,44,33,40.9,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,191,WISCONSIN,year not identified,,,1,16,45,31,35.6,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,176,OKLAHOMA,year not identified,,,3,20,49,29,40.8,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,171,NOTRE DAME,year not identified,,,5,24,48,29,50.0,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.
+NCAA 99,155,ARMY,year not identified,,,1,5,43,25,11.6,partially named,0,0,,,Identify the historic team/year before seeking a roster; do not infer player identities.

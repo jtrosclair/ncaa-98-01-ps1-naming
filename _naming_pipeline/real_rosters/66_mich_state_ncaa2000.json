@@ -1,0 +1,410 @@
+{
+  "school": "'66 MICH STATE",
+  "season": 1966,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/michigan-state-spartans-574/roster/1966",
+  "players": [
+    {
+      "jersey": 91,
+      "name": "Thomas Ammirato",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 45,
+      "name": "Robert Apisa",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 31,
+      "name": "Sterling Armstrong",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 61,
+      "name": "Charles Bailey",
+      "pos": null,
+      "classYear": "SO"
+    },
+    {
+      "jersey": 22,
+      "name": "Rich Berlinski",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 50,
+      "name": "Ted Bohn",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 66,
+      "name": "Michael Bradley",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 62,
+      "name": "Robert Brawley",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 86,
+      "name": "Allen Brenner",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 25,
+      "name": "Regis Cavender",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 82,
+      "name": "George Chatlos",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 67,
+      "name": "Anthony Conti",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 14,
+      "name": "Bill Feraco",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 55,
+      "name": "Patrick Gallinagh",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 94,
+      "name": "Michael Garofalo",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 39,
+      "name": "Drake Garrett",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 44,
+      "name": "Clinton Harris",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 87,
+      "name": "Maurice Haynes",
+      "pos": "TE",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 28,
+      "name": "Ken Heft",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 36,
+      "name": "Philip Hoag",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 26,
+      "name": "Clinton Jones",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 29,
+      "name": "Jerry Jones",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 72,
+      "name": "Nicholas Jordan",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 89,
+      "name": "James Juday",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 42,
+      "name": "Richard Kenney",
+      "pos": "K",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 81,
+      "name": "John Kettunen",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 83,
+      "name": "Robert Lange",
+      "pos": "TE",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 37,
+      "name": "Paul Lawson",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 34,
+      "name": "Dwight Lee",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 24,
+      "name": "Charles Lowther",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 85,
+      "name": "Lawrence Lukasik",
+      "pos": "TE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 92,
+      "name": "Michael Mahady",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 19,
+      "name": "Eric Marshall",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 18,
+      "name": "Gary McGaughey",
+      "pos": null,
+      "classYear": "SO"
+    },
+    {
+      "jersey": 80,
+      "name": "Duane McIver",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 75,
+      "name": "Eddy McLoud",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 98,
+      "name": "Clinton Meadows",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 15,
+      "name": "John Mullen",
+      "pos": "QB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 40,
+      "name": "Wade Payne",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 73,
+      "name": "Neal Peterson",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 38,
+      "name": "Jess Phillips",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 60,
+      "name": "Mitch Pruiett",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 79,
+      "name": "Joseph Przybycki",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 54,
+      "name": "Ronald Ranieri",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 16,
+      "name": "James Raye",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 70,
+      "name": "Richard Reahm",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 57,
+      "name": "Jeffery Richardson",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 51,
+      "name": "Dwight Romagnoli",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 76,
+      "name": "Roger Ruminski",
+      "pos": null,
+      "classYear": "SO"
+    },
+    {
+      "jersey": 27,
+      "name": "James Ruschak",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 56,
+      "name": "Anthony Rutherford",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 96,
+      "name": "Thomas Skidmore",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 95,
+      "name": "Charles Smith",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 52,
+      "name": "Lawrence J. Smith",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 20,
+      "name": "James Summers",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 12,
+      "name": "Robert Super",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 68,
+      "name": "David Techlin",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 41,
+      "name": "Charles Thornhill",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 32,
+      "name": "William Ware",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 93,
+      "name": "Donald Warnke",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 84,
+      "name": "Gene Washington",
+      "pos": "TE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 43,
+      "name": "Frank Waters",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 90,
+      "name": "George Webster",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 11,
+      "name": "Charles Wedemeyer",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 77,
+      "name": "Jerry West",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 64,
+      "name": "Michael Young",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 65,
+      "name": "Jack Zindel",
+      "pos": "DL",
+      "classYear": "SO"
+    }
+  ]
+}

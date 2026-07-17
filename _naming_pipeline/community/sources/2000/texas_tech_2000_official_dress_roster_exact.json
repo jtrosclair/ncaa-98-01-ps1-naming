@@ -1,0 +1,20 @@
+{
+  "school": "TEXAS TECH",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://texastech.com/news/2000/10/6/texas_tech_dress_roster",
+  "sourceType": "Texas Tech Athletics official October 2000 football dress roster",
+  "players": [
+    { "jersey": 4, "name": "B.J. Symons", "pos": "QB" },
+    { "jersey": 32, "name": "James Easterling", "pos": "TB" },
+    { "jersey": 87, "name": "Darrell Jones", "pos": "WR" },
+    { "jersey": 83, "name": "Jamall Broussard", "pos": "WR" },
+    { "jersey": 77, "name": "Paul Erickson", "pos": "OT" },
+    { "jersey": 73, "name": "John DePasquale", "pos": "OG" },
+    { "jersey": 67, "name": "Lance Williams", "pos": "OG" },
+    { "jersey": 59, "name": "Kyle Sanders", "pos": "C" },
+    { "jersey": 62, "name": "Beau Radney", "pos": "OL" },
+    { "jersey": 76, "name": "Kris Kocurek", "pos": "DT" }
+  ]
+}

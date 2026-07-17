@@ -1,0 +1,342 @@
+{
+ "school": "EAST CAROLINA",
+ "season": 2000,
+ "source": "https://conferenceusa.com/news/2000/6/27/East_Carolina_Football_Roster.aspx",
+ "players": [
+  {
+   "jersey": 12,
+   "name": "Anthony Adams",
+   "pos": "DB"
+  },
+  {
+   "jersey": 13,
+   "name": "Antwan Adams",
+   "pos": "SAF"
+  },
+  {
+   "jersey": 52,
+   "name": "Mbayo Ahmadu",
+   "pos": "NG"
+  },
+  {
+   "jersey": 1,
+   "name": "Richard Alston",
+   "pos": "QB"
+  },
+  {
+   "jersey": 38,
+   "name": "Jerome Barnwell",
+   "pos": "DB"
+  },
+  {
+   "jersey": 17,
+   "name": "Andrew Bayes",
+   "pos": "P"
+  },
+  {
+   "jersey": 54,
+   "name": "Zach Bishop",
+   "pos": "C"
+  },
+  {
+   "jersey": 44,
+   "name": "Ja'Waren Blair",
+   "pos": "DT"
+  },
+  {
+   "jersey": 88,
+   "name": "Marcus Bryson",
+   "pos": "TE"
+  },
+  {
+   "jersey": 27,
+   "name": "David Burnell",
+   "pos": "WR/PR"
+  },
+  {
+   "jersey": 89,
+   "name": "Rashan Burns",
+   "pos": "LB"
+  },
+  {
+   "jersey": 81,
+   "name": "Kenyatta Campbell",
+   "pos": "WR"
+  },
+  {
+   "jersey": 87,
+   "name": "LaMont Chappell",
+   "pos": "FL"
+  },
+  {
+   "jersey": 91,
+   "name": "Devone Claybrooks",
+   "pos": "DT"
+  },
+  {
+   "jersey": 33,
+   "name": "Clenton Cochran",
+   "pos": "LB"
+  },
+  {
+   "jersey": 39,
+   "name": "Antwaun Cook",
+   "pos": "DB"
+  },
+  {
+   "jersey": 10,
+   "name": "Nick Crabtree",
+   "pos": "H"
+  },
+  {
+   "jersey": 78,
+   "name": "Senter Currin",
+   "pos": "OL"
+  },
+  {
+   "jersey": 82,
+   "name": "Delayo Dodd",
+   "pos": "WR"
+  },
+  {
+   "jersey": 98,
+   "name": "Maurice Donley",
+   "pos": "DT"
+  },
+  {
+   "jersey": 60,
+   "name": "Rod Emery",
+   "pos": "C"
+  },
+  {
+   "jersey": 73,
+   "name": "Phoenix Evans",
+   "pos": "OL"
+  },
+  {
+   "jersey": 85,
+   "name": "Corey Floyd",
+   "pos": "TE"
+  },
+  {
+   "jersey": 37,
+   "name": "Forrest Foster",
+   "pos": "CB"
+  },
+  {
+   "jersey": 59,
+   "name": "Derrick Gamble",
+   "pos": "OL"
+  },
+  {
+   "jersey": 9,
+   "name": "David Garrard",
+   "pos": "QB"
+  },
+  {
+   "jersey": 26,
+   "name": "Christshawn Gilliam",
+   "pos": "RB"
+  },
+  {
+   "jersey": 65,
+   "name": "Scott Godwin",
+   "pos": "OL"
+  },
+  {
+   "jersey": 50,
+   "name": "Kwabena Green",
+   "pos": "NG"
+  },
+  {
+   "jersey": 47,
+   "name": "Pernell Griffin",
+   "pos": "LB"
+  },
+  {
+   "jersey": 24,
+   "name": "Reggie Hamphill",
+   "pos": "RB"
+  },
+  {
+   "jersey": 80,
+   "name": "Aaron Harris",
+   "pos": "WR"
+  },
+  {
+   "jersey": 4,
+   "name": "Marcellus Harris",
+   "pos": "H-Back"
+  },
+  {
+   "jersey": 83,
+   "name": "Elliotte Hartgrove",
+   "pos": "WR"
+  },
+  {
+   "jersey": 22,
+   "name": "Leonard Henry",
+   "pos": "RB"
+  },
+  {
+   "jersey": 11,
+   "name": "Erik Hines",
+   "pos": "CB"
+  },
+  {
+   "jersey": 90,
+   "name": "Chris Howell",
+   "pos": "DL"
+  },
+  {
+   "jersey": 53,
+   "name": "Ty Hunt",
+   "pos": "DL"
+  },
+  {
+   "jersey": 75,
+   "name": "Samien Jones",
+   "pos": "OL"
+  },
+  {
+   "jersey": 84,
+   "name": "Jeff Kerr",
+   "pos": "LB"
+  },
+  {
+   "jersey": 74,
+   "name": "Sherwin Lacewell",
+   "pos": "OL"
+  },
+  {
+   "jersey": 46,
+   "name": "Ryan Luckadoo",
+   "pos": "SN"
+  },
+  {
+   "jersey": 79,
+   "name": "Norris McCleary",
+   "pos": "DL"
+  },
+  {
+   "jersey": 48,
+   "name": "Tomha McMillan",
+   "pos": "DL"
+  },
+  {
+   "jersey": 6,
+   "name": "Travis Mazyck",
+   "pos": "DB"
+  },
+  {
+   "jersey": 21,
+   "name": "Kevin Monroe",
+   "pos": "CB"
+  },
+  {
+   "jersey": 64,
+   "name": "Chris Nelson",
+   "pos": "OL"
+  },
+  {
+   "jersey": 76,
+   "name": "Anthony Nobles",
+   "pos": "C"
+  },
+  {
+   "jersey": 51,
+   "name": "Carlos Ochoa",
+   "pos": "LB"
+  },
+  {
+   "jersey": 62,
+   "name": "Robert Parker",
+   "pos": "OL"
+  },
+  {
+   "jersey": 5,
+   "name": "Arnie Powell",
+   "pos": "SE"
+  },
+  {
+   "jersey": 55,
+   "name": "Eric Reyes",
+   "pos": "LB"
+  },
+  {
+   "jersey": 25,
+   "name": "Brantley Rivers",
+   "pos": "PK"
+  },
+  {
+   "jersey": 2,
+   "name": "Charlie Robinson",
+   "pos": "CB"
+  },
+  {
+   "jersey": 31,
+   "name": "Chris Satterfield",
+   "pos": "SAF"
+  },
+  {
+   "jersey": 56,
+   "name": "Jahi Smart",
+   "pos": "LB"
+  },
+  {
+   "jersey": 14,
+   "name": "Keith Stokes",
+   "pos": "H-B/KR"
+  },
+  {
+   "jersey": 42,
+   "name": "Ben Thomas",
+   "pos": "LB"
+  },
+  {
+   "jersey": 77,
+   "name": "Aaron Walker",
+   "pos": "OL"
+  },
+  {
+   "jersey": 8,
+   "name": "Kevin Ward",
+   "pos": "DE"
+  },
+  {
+   "jersey": 7,
+   "name": "Bobby Weaver",
+   "pos": "H-Back"
+  },
+  {
+   "jersey": 34,
+   "name": "Bernard Williams",
+   "pos": "END"
+  },
+  {
+   "jersey": 72,
+   "name": "Bubba Williams",
+   "pos": "SN"
+  },
+  {
+   "jersey": 30,
+   "name": "John Williamson",
+   "pos": "DB"
+  },
+  {
+   "jersey": 23,
+   "name": "Jamie Wilson",
+   "pos": "RB"
+  },
+  {
+   "jersey": 96,
+   "name": "Marc Yellock",
+   "pos": "LB"
+  },
+  {
+   "jersey": 3,
+   "name": "Antwane Yelverton",
+   "pos": "SAF"
+  }
+ ]
+}

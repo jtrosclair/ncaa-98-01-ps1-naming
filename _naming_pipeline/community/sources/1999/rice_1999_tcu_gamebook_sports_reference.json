@@ -1,0 +1,16 @@
+{
+ "school": "RICE",
+ "season": 1999,
+ "gameSeason": 2000,
+ "source": "https://gofrogs.com/sports/football/stats/1999/rice/boxscore/4048 | https://www.sports-reference.com/cfb/schools/rice/1999-roster.html | https://riceowls.com/sports/football/schedule/1999",
+ "sourceType": "Official TCU Athletics 1999 Rice gamebook cross-checked with Sports-Reference 1999 roster and Rice Athletics schedule",
+ "evidenceRule": "TCU's official October 23, 1999 gamebook supplies the retained jersey-number/name pairs in Player Participation. Sports-Reference's 1999 Rice roster supplies each retained position; Rice Athletics confirms the 1999 season. This cross-source record is used only when the two sources state the same named player and the game jersey plus normalized roster position exactly match the target.",
+ "players": [
+  {"jersey":5,"name":"Chad Richardson","pos":"QB"},{"jersey":2,"name":"Anthony Griffin","pos":"RB"},{"jersey":11,"name":"Ben Wulf","pos":"RB"},{"jersey":21,"name":"Derek Gary","pos":"RB"},{"jersey":26,"name":"Leroy Bradley","pos":"RB"},{"jersey":32,"name":"Vincent Hawkins","pos":"RB"},
+  {"jersey":14,"name":"Raphael Tillman","pos":"WR"},{"jersey":16,"name":"Gilbert Okoronkwo","pos":"WR"},{"jersey":81,"name":"Shan Jackson","pos":"TE"},
+  {"jersey":60,"name":"Neal Gray","pos":"OL"},{"jersey":65,"name":"Heath Fowler","pos":"OL"},{"jersey":66,"name":"Rod Beavan","pos":"OL"},{"jersey":67,"name":"Matt Baldwin","pos":"OL"},{"jersey":73,"name":"Aaron Sandoval","pos":"OL"},
+  {"jersey":54,"name":"Jake Jackson","pos":"DL"},{"jersey":71,"name":"B.J. Forguson","pos":"DL"},{"jersey":96,"name":"Judd Smith","pos":"DL"},
+  {"jersey":30,"name":"Dan Dawson","pos":"LB"},{"jersey":35,"name":"Wesley Kubesch","pos":"LB"},{"jersey":43,"name":"Joe Bob Thompson","pos":"LB"},{"jersey":46,"name":"Larry Ruffin","pos":"LB"},{"jersey":47,"name":"Rashard Pittman","pos":"LB"},
+  {"jersey":3,"name":"Travis Ortega","pos":"DB"},{"jersey":13,"name":"Jason Hebert","pos":"DB"},{"jersey":17,"name":"Antwan Shell","pos":"DB"},{"jersey":24,"name":"Josh McMillan","pos":"DB"},{"jersey":27,"name":"Adrian Sadler","pos":"DB"},{"jersey":40,"name":"Greg Gatlin","pos":"DB"},{"jersey":12,"name":"Derek Crabtree","pos":"K"}
+ ]
+}

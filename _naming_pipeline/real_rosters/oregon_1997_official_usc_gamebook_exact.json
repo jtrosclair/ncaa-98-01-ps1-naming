@@ -1,0 +1,12 @@
+{
+  "school": "OREGON",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://goducks.com/documents/download/2022/7/28/8-USC_Game_Book_10.25.97.pdf",
+  "sourceType": "University of Oregon Athletics official October 25, 1997 USC game book, Oregon traveling-squad roster (PDF page 28)",
+  "players": [
+    { "jersey": 11, "name": "Akili Smith", "pos": "Quarterback", "classYear": "Jr." },
+    { "jersey": 12, "name": "Jason Maas", "pos": "Quarterback", "classYear": "Jr." }
+  ]
+}

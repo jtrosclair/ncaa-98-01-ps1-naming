@@ -1,0 +1,17 @@
+{
+  "school": "WYOMING",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://gowyo.com/news/2016/6/29/5773f067e4b0bdd131abf95d_131478159141437571",
+  "sourceType": "University of Wyoming Athletics official 1999 football depth chart",
+  "evidenceRule": "The official Wyoming Athletics depth chart records player jersey number, full name, and unit/position. Broad listed units (DB, LB, DL, OL) are used only as their corresponding normalized position families. Players shown at combined EDGE/DE-OLB roles and the combined K/P entry are excluded because they do not establish one unambiguous position family. Each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":6,"name":"Matt Lehning","pos":"DB"},{"jersey":3,"name":"Al Rich","pos":"DB"},{"jersey":32,"name":"Rich Sweeny","pos":"DB"},{"jersey":20,"name":"Trent Gamble","pos":"DB"},{"jersey":16,"name":"Alan Jones","pos":"DB"},{"jersey":19,"name":"Chris Cole","pos":"DB"},{"jersey":22,"name":"Robbie Duncan","pos":"DB"},{"jersey":5,"name":"Mark Sheller","pos":"DB"},{"jersey":24,"name":"Eddie Johnson","pos":"DB"},
+    {"jersey":50,"name":"Leo Caires","pos":"LB"},{"jersey":12,"name":"Tim Glynn","pos":"LB"},{"jersey":42,"name":"Matt Klotz","pos":"LB"},{"jersey":39,"name":"Jared Jarnagin","pos":"LB"},{"jersey":54,"name":"Herman White","pos":"LB"},{"jersey":31,"name":"Marcus Ford","pos":"LB"},{"jersey":28,"name":"Cortney Barnes","pos":"LB"},{"jersey":40,"name":"Kwabena Peprah","pos":"LB"},
+    {"jersey":92,"name":"Jeff Boyle","pos":"DL"},{"jersey":97,"name":"Jason Dreessen","pos":"DL"},{"jersey":45,"name":"Jon Mathis","pos":"DL"},{"jersey":93,"name":"Brian Van Emmerik","pos":"DL"},{"jersey":94,"name":"Anthony Stannard","pos":"DL"},{"jersey":88,"name":"Jerel Haynes","pos":"DL"},{"jersey":99,"name":"Brandon Jones","pos":"DL"},
+    {"jersey":11,"name":"Jay Stoner","pos":"QB"},{"jersey":15,"name":"Matt Swanson","pos":"QB"},{"jersey":13,"name":"Brandon Neill","pos":"QB"},{"jersey":7,"name":"Tim Beasley","pos":"RB"},{"jersey":4,"name":"Jon Jennings","pos":"RB"},{"jersey":30,"name":"Arlen Smith","pos":"RB"},{"jersey":34,"name":"Nate Scott","pos":"RB"},
+    {"jersey":83,"name":"Wendell Montgomery","pos":"WR"},{"jersey":1,"name":"Willie King","pos":"WR"},{"jersey":87,"name":"Alex English","pos":"WR"},{"jersey":18,"name":"Kofi Shuck","pos":"WR"},{"jersey":86,"name":"Sterling Kihei","pos":"WR"},{"jersey":19,"name":"Tommy Nash","pos":"WR"},{"jersey":46,"name":"Aaron Frude","pos":"WR"},{"jersey":23,"name":"Cliff Brye","pos":"WR"},{"jersey":80,"name":"Brock Ralph","pos":"WR"},
+    {"jersey":74,"name":"Adam Goldberg","pos":"OL"},{"jersey":72,"name":"Nate Selk","pos":"OL"},{"jersey":67,"name":"Dan Delcorio","pos":"OL"},{"jersey":73,"name":"Brian Johnson","pos":"OL"},{"jersey":64,"name":"Mike Irvin","pos":"OL"},{"jersey":59,"name":"Ben Murphy","pos":"OL"},{"jersey":79,"name":"Rob Kellerman","pos":"OL"},{"jersey":78,"name":"Nate Reimers","pos":"OL"},{"jersey":61,"name":"Chris Cichosz","pos":"OL"},{"jersey":75,"name":"Trifon Demos","pos":"OL"},
+    {"jersey":41,"name":"Jarvis Wallum","pos":"K"},{"jersey":37,"name":"Tom Waring","pos":"P"},{"jersey":89,"name":"Andrew Waring","pos":"LS"}
+  ]
+}

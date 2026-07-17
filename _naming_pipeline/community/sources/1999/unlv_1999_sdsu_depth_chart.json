@@ -1,0 +1,13 @@
+{
+  "school": "UNLV",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://goaztecs.com/news/1999/11/15/football-on-road-for-final-time-in-99",
+  "sourceType": "San Diego State Athletics official November 1999 UNLV depth chart",
+  "evidenceRule": "The page's 'SDSU at UNLV Depth Charts' explicitly prints number, full player name, and position in the UNLV offense, defense, and specialists sections. Formation abbreviations are normalized only when unambiguous; all assignments still require exact jersey plus normalized position family.",
+  "players": [
+    {"jersey":6,"name":"Nate Turner","pos":"WR"},{"jersey":86,"name":"Troy Mason","pos":"WR"},{"jersey":3,"name":"Len Ware","pos":"WR"},{"jersey":16,"name":"Duane James","pos":"WR"},{"jersey":72,"name":"John Greer","pos":"LT"},{"jersey":69,"name":"Brandon Bair","pos":"LT"},{"jersey":92,"name":"Allen Williams","pos":"LG"},{"jersey":75,"name":"Shane Wagers","pos":"LG"},{"jersey":66,"name":"Danny Pacheco","pos":"C"},{"jersey":89,"name":"Peter Tramontanas","pos":"C"},{"jersey":70,"name":"Tony Terrell","pos":"RG"},{"jersey":67,"name":"Robert Grundy","pos":"RG"},{"jersey":79,"name":"Marquez Ologbosele","pos":"RT"},{"jersey":54,"name":"Brian Hart","pos":"RT"},{"jersey":84,"name":"Brad Osterhout","pos":"TE"},{"jersey":9,"name":"Matt Ray","pos":"QB"},{"jersey":11,"name":"Chris Hayward","pos":"QB"},{"jersey":8,"name":"Jeremi Rudolph","pos":"TB"},{"jersey":4,"name":"Coury Hankins","pos":"TB"},{"jersey":33,"name":"James Wofford","pos":"FB"},
+    {"jersey":49,"name":"Alonzo Jones","pos":"RUSH"},{"jersey":50,"name":"Dusty Pearce","pos":"RUSH"},{"jersey":44,"name":"Ahmad Miller","pos":"DT"},{"jersey":99,"name":"Kawika Sagapolu","pos":"DT"},{"jersey":98,"name":"Anthony Suggs","pos":"NT"},{"jersey":96,"name":"Roderick Jones","pos":"NT"},{"jersey":90,"name":"Ahmad Briggs","pos":"DE"},{"jersey":55,"name":"Jerrad Pierucci","pos":"WLB"},{"jersey":48,"name":"Tyler Brickell","pos":"WLB"},{"jersey":43,"name":"James Sunia","pos":"MLB"},{"jersey":59,"name":"Bill Cofer","pos":"MLB"},{"jersey":22,"name":"Randy Black","pos":"OLB"},{"jersey":18,"name":"Tosh Burrus","pos":"OLB"},{"jersey":26,"name":"Andre Hilliard","pos":"CB"},{"jersey":36,"name":"Jamal Wynn","pos":"CB"},{"jersey":31,"name":"Sharif Hamilton","pos":"SS"},{"jersey":5,"name":"Amar Brisco","pos":"SS"},{"jersey":2,"name":"Quincy Sanders","pos":"FS"},{"jersey":41,"name":"Ross Dalton","pos":"FS"},{"jersey":28,"name":"Kevin Thomas","pos":"CB"},
+    {"jersey":39,"name":"Ray Cheetany","pos":"P"},{"jersey":17,"name":"Tim O'Reilly","pos":"PK"}
+  ]
+}

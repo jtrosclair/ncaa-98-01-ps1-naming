@@ -1,0 +1,437 @@
+{
+  "school": "SYRACUSE",
+  "season": 2000,
+  "source": "https://cuse.com/sports/2002/1/1/200roster",
+  "players": [
+    {
+      "jersey": 69,
+      "name": "Alexander,Patrick (PJ)",
+      "pos": "OL"
+    },
+    {
+      "jersey": 25,
+      "name": "Allen,Will",
+      "pos": "CB"
+    },
+    {
+      "jersey": 5,
+      "name": "Anderson, Robin (R.J.)",
+      "pos": "QB"
+    },
+    {
+      "jersey": 27,
+      "name": "Baker, Barry",
+      "pos": "LB"
+    },
+    {
+      "jersey": 19,
+      "name": "Barber, Collin",
+      "pos": "PK"
+    },
+    {
+      "jersey": 86,
+      "name": "Benson, Andrew",
+      "pos": "CB"
+    },
+    {
+      "jersey": 36,
+      "name": "Bowman, Brandon",
+      "pos": "FB"
+    },
+    {
+      "jersey": 8,
+      "name": "Brinson, Andre",
+      "pos": "SS"
+    },
+    {
+      "jersey": 6,
+      "name": "Brown, Dee",
+      "pos": "RB"
+    },
+    {
+      "jersey": 68,
+      "name": "Buda, Chris",
+      "pos": "OL"
+    },
+    {
+      "jersey": 63,
+      "name": "Bulman, Andrew",
+      "pos": "DE"
+    },
+    {
+      "jersey": 37,
+      "name": "Burton, Charles",
+      "pos": "SS/FS"
+    },
+    {
+      "jersey": 65,
+      "name": "Burton, Joseph",
+      "pos": "OL"
+    },
+    {
+      "jersey": 10,
+      "name": "Campbell, Malik",
+      "pos": "WR"
+    },
+    {
+      "jersey": 4,
+      "name": "Cooper, Jeremy",
+      "pos": "CB"
+    },
+    {
+      "jersey": 31,
+      "name": "Cusumano, Lenny",
+      "pos": "FB"
+    },
+    {
+      "jersey": 47,
+      "name": "Darnell, William (B.J.)",
+      "pos": "CB"
+    },
+    {
+      "jersey": 55,
+      "name": "Damour, Peter",
+      "pos": "DE"
+    },
+    {
+      "jersey": 34,
+      "name": "Davis, Chris",
+      "pos": "FB"
+    },
+    {
+      "jersey": 71,
+      "name": "DeLoatch, Giovanni",
+      "pos": "OT"
+    },
+    {
+      "jersey": 40,
+      "name": "Donnelly, Joe",
+      "pos": "TE"
+    },
+    {
+      "jersey": 90,
+      "name": "Downing, Eric",
+      "pos": "DT"
+    },
+    {
+      "jersey": 50,
+      "name": "Dumas, Jameel",
+      "pos": "LB"
+    },
+    {
+      "jersey": 58,
+      "name": "Dumervil, James",
+      "pos": "DE"
+    },
+    {
+      "jersey": 7,
+      "name": "Elliott, Chad",
+      "pos": "QB"
+    },
+    {
+      "jersey": 93,
+      "name": "Ferrara, Christian",
+      "pos": "DT"
+    },
+    {
+      "jersey": 22,
+      "name": "Ferri, Diamond",
+      "pos": "RB"
+    },
+    {
+      "jersey": 24,
+      "name": "Ferris, Peter",
+      "pos": "P/K/S"
+    },
+    {
+      "jersey": 80,
+      "name": "Fontenette, Andre",
+      "pos": "WR"
+    },
+    {
+      "jersey": 15,
+      "name": "Ford, Willie",
+      "pos": "SS"
+    },
+    {
+      "jersey": 88,
+      "name": "Frazier, Jeremie",
+      "pos": "TE"
+    },
+    {
+      "jersey": 54,
+      "name": "Freeney, Dwight",
+      "pos": "DE"
+    },
+    {
+      "jersey": 99,
+      "name": "Gachelin, Louis",
+      "pos": "DT"
+    },
+    {
+      "jersey": 52,
+      "name": "Greenwood, Morlon",
+      "pos": "LB"
+    },
+    {
+      "jersey": 51,
+      "name": "Hall, Gerald",
+      "pos": "LB"
+    },
+    {
+      "jersey": 35,
+      "name": "Hanoian, Greg",
+      "pos": "RB"
+    },
+    {
+      "jersey": 29,
+      "name": "Harris, Quentin",
+      "pos": "FS"
+    },
+    {
+      "jersey": 87,
+      "name": "Hohensee, David",
+      "pos": "TE"
+    },
+    {
+      "jersey": 53,
+      "name": "Holtzman, Mark",
+      "pos": "DT"
+    },
+    {
+      "jersey": 96,
+      "name": "Hooper, Brian",
+      "pos": "DT"
+    },
+    {
+      "jersey": 30,
+      "name": "Hunter, Will",
+      "pos": "CB"
+    },
+    {
+      "jersey": 1,
+      "name": "Jackson, Maurice",
+      "pos": "WR"
+    },
+    {
+      "jersey": 45,
+      "name": "Johnson, JR",
+      "pos": "LB"
+    },
+    {
+      "jersey": 32,
+      "name": "Johnson, Kyle",
+      "pos": "FB"
+    },
+    {
+      "jersey": 12,
+      "name": "Jones, Jared",
+      "pos": "QB"
+    },
+    {
+      "jersey": 73,
+      "name": "Kaloyanides, Erik",
+      "pos": "OL"
+    },
+    {
+      "jersey": 62,
+      "name": "Kilgore, Emerson",
+      "pos": "OG"
+    },
+    {
+      "jersey": 48,
+      "name": "King, Sheldon",
+      "pos": "DE"
+    },
+    {
+      "jersey": 66,
+      "name": "LaVigne, Shane",
+      "pos": "OG"
+    },
+    {
+      "jersey": 82,
+      "name": "Leverette, Kwazi",
+      "pos": "WR"
+    },
+    {
+      "jersey": 41,
+      "name": "Lewis, Aaron",
+      "pos": "TE"
+    },
+    {
+      "jersey": 67,
+      "name": "Leyenaar, Brad",
+      "pos": "OL"
+    },
+    {
+      "jersey": 89,
+      "name": "Manley,Graham",
+      "pos": "TE"
+    },
+    {
+      "jersey": 46,
+      "name": "Mason, Jeremiah",
+      "pos": "CB"
+    },
+    {
+      "jersey": 72,
+      "name": "Mathis, Tre",
+      "pos": "OL"
+    },
+    {
+      "jersey": 20,
+      "name": "McClain, Maurice",
+      "pos": "FS"
+    },
+    {
+      "jersey": 70,
+      "name": "McCorkle, Jeremy",
+      "pos": "OT"
+    },
+    {
+      "jersey": 26,
+      "name": "Minter, Maurice",
+      "pos": "LB"
+    },
+    {
+      "jersey": 2,
+      "name": "Morant, Johnnie",
+      "pos": "WR"
+    },
+    {
+      "jersey": 23,
+      "name": "Mungro, James",
+      "pos": "RB"
+    },
+    {
+      "jersey": 11,
+      "name": "Nunes, Troy",
+      "pos": "QB"
+    },
+    {
+      "jersey": 76,
+      "name": "O'Connor, Sean",
+      "pos": "OL"
+    },
+    {
+      "jersey": 3,
+      "name": "Oliver, Latroy",
+      "pos": "CB"
+    },
+    {
+      "jersey": 49,
+      "name": "Pettijohn, Duke",
+      "pos": "DE"
+    },
+    {
+      "jersey": 39,
+      "name": "Reyes, Walter",
+      "pos": "RB"
+    },
+    {
+      "jersey": 14,
+      "name": "Riddle, Jamel",
+      "pos": "WR"
+    },
+    {
+      "jersey": 56,
+      "name": "Ridore, Alexander",
+      "pos": "DB"
+    },
+    {
+      "jersey": 74,
+      "name": "Sampson, Kevin",
+      "pos": "OL"
+    },
+    {
+      "jersey": 57,
+      "name": "Scanlon, Rich",
+      "pos": "LB"
+    },
+    {
+      "jersey": 38,
+      "name": "Scott, George",
+      "pos": "FB"
+    },
+    {
+      "jersey": 13,
+      "name": "Shafer, Mike",
+      "pos": "P/K"
+    },
+    {
+      "jersey": 98,
+      "name": "Simpkins, Rickie",
+      "pos": "DT"
+    },
+    {
+      "jersey": 95,
+      "name": "Simpson, Charles",
+      "pos": "DT"
+    },
+    {
+      "jersey": 9,
+      "name": "Smith, Clifton",
+      "pos": "LB"
+    },
+    {
+      "jersey": 77,
+      "name": "Smith, Vaughn",
+      "pos": "OG"
+    },
+    {
+      "jersey": 43,
+      "name": "Snell, Clifford",
+      "pos": "DE"
+    },
+    {
+      "jersey": 18,
+      "name": "Swittenburg, Troy",
+      "pos": "RB"
+    },
+    {
+      "jersey": 75,
+      "name": "Tarullo, Matt",
+      "pos": "OL"
+    },
+    {
+      "jersey": 78,
+      "name": "Terry, Adam",
+      "pos": "OL"
+    },
+    {
+      "jersey": 97,
+      "name": "Thomas, Josh",
+      "pos": "DE"
+    },
+    {
+      "jersey": 85,
+      "name": "Torres, Elvis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 81,
+      "name": "Tyree, David",
+      "pos": "WR"
+    },
+    {
+      "jersey": 28,
+      "name": "Walker, Keeon",
+      "pos": "SS"
+    },
+    {
+      "jersey": 42,
+      "name": "Wells, Rodney",
+      "pos": "LB"
+    },
+    {
+      "jersey": 17,
+      "name": "Williams, Madei",
+      "pos": "QB"
+    },
+    {
+      "jersey": 16,
+      "name": "Woodcock, Pat",
+      "pos": "WR"
+    }
+  ]
+}

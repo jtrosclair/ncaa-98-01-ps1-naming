@@ -1,0 +1,9 @@
+{
+  "school": "86 PENN STATE",
+  "season": 1986,
+  "gameSeason": 2001,
+  "source": "https://www.inquirer.com/philly/sports/colleges/penn_state/20140523_Conlan_among_College_Football_HOF_inductees.html",
+  "sourceType": "Philadelphia Inquirer article with Associated Press photo caption dated January 3, 1987",
+  "evidenceRule": "The reputable newspaper's AP photo caption directly identifies Penn State linebacker Shane Conlan wearing number 31 during the January 1987 Fiesta Bowl that concluded the 1986 season. The retained row is the only valid target intersection from this source; each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [{"jersey":31,"name":"Shane Conlan","pos":"LB"}]
+}

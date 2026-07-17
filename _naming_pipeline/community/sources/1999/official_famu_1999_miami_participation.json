@@ -1,0 +1,110 @@
+{
+  "school": "FLORIDA A&M",
+  "season": 1999,
+  "gameSeason": 1999,
+  "source": "https://static.famuathletics.com/stats/football/1999/miami.htm",
+  "sourceType": "official 1999 game participation report",
+  "evidenceRule": "Only explicit number-plus-position rows from Florida A&M are included; ambiguous SR rows are omitted.",
+  "players": [
+    {
+      "jersey": 86,
+      "name": "Demetr Bendross",
+      "pos": "WR"
+    },
+    {
+      "jersey": 70,
+      "name": "Freddie Moore",
+      "pos": "RT"
+    },
+    {
+      "jersey": 67,
+      "name": "James Agnew",
+      "pos": "RG"
+    },
+    {
+      "jersey": 77,
+      "name": "Salofi Nua",
+      "pos": "C"
+    },
+    {
+      "jersey": 65,
+      "name": "Damien Griffin",
+      "pos": "LG"
+    },
+    {
+      "jersey": 61,
+      "name": "Derrick Gay",
+      "pos": "LT"
+    },
+    {
+      "jersey": 9,
+      "name": "Troy Hart",
+      "pos": "WR"
+    },
+    {
+      "jersey": 17,
+      "name": "Quinn Gray",
+      "pos": "QB"
+    },
+    {
+      "jersey": 33,
+      "name": "Ken Williams",
+      "pos": "FB"
+    },
+    {
+      "jersey": 99,
+      "name": "Ebbie Parsons",
+      "pos": "LE"
+    },
+    {
+      "jersey": 97,
+      "name": "Tyronn Johnson",
+      "pos": "Defensive Tackle"
+    },
+    {
+      "jersey": 56,
+      "name": "Othello Vaughn",
+      "pos": "Defensive Tackle"
+    },
+    {
+      "jersey": 55,
+      "name": "Cedric Byrd",
+      "pos": "RE"
+    },
+    {
+      "jersey": 11,
+      "name": "Wendell Ashley",
+      "pos": "LB"
+    },
+    {
+      "jersey": 54,
+      "name": "Cory Johnson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 48,
+      "name": "Greg Ray",
+      "pos": "LB"
+    },
+    {
+      "jersey": 35,
+      "name": "Grover Fields",
+      "pos": "LB"
+    },
+    {
+      "jersey": 31,
+      "name": "Vernon Mitchell",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 3,
+      "name": "Darnell Vickers",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 2,
+      "name": "Aaron Gray",
+      "pos": "S"
+    }
+  ]
+}

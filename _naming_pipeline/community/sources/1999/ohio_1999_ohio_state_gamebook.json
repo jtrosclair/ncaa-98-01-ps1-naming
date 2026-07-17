@@ -1,0 +1,24 @@
+{
+  "school": "OHIO",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://ohiostatebuckeyes.com/news/1999/9/18/ohio-state-football-box-score-ohio-state-football-box-score",
+  "sourceType": "Ohio State Athletics official 1999 Ohio University vs. Ohio State gamebook",
+  "evidenceRule": "The official Participation Report is headed '1999 Ohio State Football, Ohio University vs Ohio State (Sep 18, 1999)' and prints position, jersey number, and player together for Ohio's starters. Only rows with an exact jersey and normalized position-family match are retained.",
+  "players": [
+    {"jersey": 10, "name": "Derrick Jenkins", "pos": "SE"},
+    {"jersey": 72, "name": "David Patton", "pos": "LT"},
+    {"jersey": 75, "name": "Nick Glowacki", "pos": "LG"},
+    {"jersey": 74, "name": "Zach Holt", "pos": "RG"},
+    {"jersey": 56, "name": "Steve Gaydosz", "pos": "RT"},
+    {"jersey": 86, "name": "Drew Dwyer", "pos": "TE"},
+    {"jersey": 46, "name": "Joe Fondale", "pos": "FB"},
+    {"jersey": 97, "name": "Mike Fox", "pos": "DE"},
+    {"jersey": 91, "name": "John Kraus", "pos": "NT"},
+    {"jersey": 54, "name": "Lamar Martin", "pos": "NT"},
+    {"jersey": 44, "name": "Mark Calgaro", "pos": "ILB"},
+    {"jersey": 51, "name": "Leigh Barbour", "pos": "OLB"},
+    {"jersey": 22, "name": "Chris London", "pos": "SS"},
+    {"jersey": 27, "name": "David Walker", "pos": "FS"}
+  ]
+}

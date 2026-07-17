@@ -1,0 +1,11 @@
+{
+ "school": "NE LOUISIANA",
+ "season": 1999,
+ "gameSeason": 2000,
+ "source": "https://gophersports.com/news/2006/4/17/minnesota_ul_monroe_1999_fb_box_score",
+ "sourceType": "University of Minnesota Athletics official 1999 Louisiana-Monroe gamebook",
+ "evidenceRule": "The Game Starters table is headed Louisiana-Monroe vs Minnesota (Sep. 11, 1999) and explicitly prints POS, jersey number, and player. Only full-name rows whose exact jersey and normalized position family match the game are retained; the J. Foster initial-only row is omitted.",
+ "players": [
+  {"jersey":20,"name":"Mike Mitchell","pos":"TB"},{"jersey":80,"name":"Chris Spencer","pos":"TE"},{"jersey":64,"name":"Shane Pittard","pos":"C"},{"jersey":76,"name":"Harvey Goins","pos":"RT"},{"jersey":4,"name":"Eric Jones","pos":"RE"},{"jersey":47,"name":"Carey Johnson","pos":"WLB"}
+ ]
+}

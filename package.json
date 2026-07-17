@@ -1,0 +1,14 @@
+{
+  "name": "ncaa-football-98-2001-roster-names",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Evidence-backed roster-name compiler for NCAA Football 98 through 2001.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node _naming_pipeline/compile_all_rosters.mjs",
+    "verify": "node _naming_pipeline/compile_all_rosters.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

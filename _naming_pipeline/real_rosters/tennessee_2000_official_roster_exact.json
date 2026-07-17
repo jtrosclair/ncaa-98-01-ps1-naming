@@ -1,0 +1,27 @@
+{
+  "school": "TENNESSEE",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://utsports.com/sports/football/roster/2000",
+  "sourceType": "University of Tennessee Athletics official numerical roster",
+  "players": [
+    { "jersey": 15, "name": "A.J. Suggs", "pos": "QB" },
+    { "jersey": 17, "name": "John Rattay", "pos": "QB" },
+    { "jersey": 45, "name": "Will Bartholomew", "pos": "FB" },
+    { "jersey": 27, "name": "Troy Fleming", "pos": "FB" },
+    { "jersey": 80, "name": "Eric Parker", "pos": "WR" },
+    { "jersey": 84, "name": "Neil Johnson", "pos": "TE" },
+    { "jersey": 94, "name": "Ed Butler", "pos": "TE" },
+    { "jersey": 70, "name": "Fred Weary", "pos": "OG" },
+    { "jersey": 53, "name": "Toby Champion", "pos": "C" },
+    { "jersey": 74, "name": "Bernard Gooden", "pos": "OG" },
+    { "jersey": 55, "name": "Terriea Smalls", "pos": "OG" },
+    { "jersey": 98, "name": "John Henderson", "pos": "DT" },
+    { "jersey": 81, "name": "Edward Kendrick", "pos": "DT" },
+    { "jersey": 58, "name": "Rashad Moore", "pos": "DT" },
+    { "jersey": 92, "name": "Albert Haynesworth", "pos": "DT" },
+    { "jersey": 24, "name": "Charles Small", "pos": "DB" },
+    { "jersey": 21, "name": "Kevin Burnett", "pos": "DB" }
+  ]
+}

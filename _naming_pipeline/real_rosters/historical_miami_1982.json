@@ -1,0 +1,26 @@
+{
+  "school": "'82 MIAMI",
+  "season": 1982,
+  "gameSeason": 1999,
+  "source": "https://miamihurricanes.com/sports/football/roster/season/1982-83/",
+  "players": [
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 3,
+      "name": "Jeff Davis",
+      "pos": "Placekicker"
+    },
+    {
+      "classYear": "Senior",
+      "jersey": 5,
+      "name": "Greg LaBelle",
+      "pos": "Punter"
+    },
+    {
+      "classYear": "Redshirt Junior",
+      "jersey": 7,
+      "name": "John Smatana",
+      "pos": "Wide Receiver / Defensive Back"
+    }
+  ]
+}

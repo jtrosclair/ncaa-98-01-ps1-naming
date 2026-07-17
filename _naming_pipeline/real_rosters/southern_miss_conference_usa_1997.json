@@ -1,0 +1,119 @@
+{
+  "school": "SOUTHERN MISS",
+  "season": 1997,
+  "applyMode": "rejected-garbled-ocr",
+  "eligibility": "rejected",
+  "rejectionReason": "Player names/positions are OCR-garbled and cannot support strict identity matching.",
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf",
+  "sourceType": "REJECTED: OCR-garbled extraction from official conference guide",
+  "players": [
+    {
+      "jersey": 46,
+      "name": "R,11 .il llrll I.II"
+    },
+    {
+      "jersey": 55,
+      "name": "K,\u00b7, i11 llird UI"
+    },
+    {
+      "jersey": 70,
+      "name": "Sh<T,Ti, k Hlackmnn"
+    },
+    {
+      "jersey": 42,
+      "name": "\u00b711 n>lll' l\\,1lw;irr RI\\"
+    },
+    {
+      "jersey": 26,
+      "name": "1:;.i, lltl,1th Rl1"
+    },
+    {
+      "jersey": 47,
+      "name": "M.irvin Browr: DE"
+    },
+    {
+      "jersey": 48,
+      "name": "R,,iil'l'l llrLlWll DE"
+    },
+    {
+      "jersey": 62,
+      "name": "Kril l: L\u00b7.11,,11 DS"
+    },
+    {
+      "jersey": 12,
+      "name": "Tornrnv l'rililis OR"
+    },
+    {
+      "jersey": 7,
+      "name": "lack L;ahricl I'"
+    },
+    {
+      "jersey": 2,
+      "name": "1,1sr L;,,nzaks Ill\\"
+    },
+    {
+      "jersey": 61,
+      "name": "Kn\u00b7i;1 l l.upcr c"
+    },
+    {
+      "jersey": 60,
+      "name": "kllll,1pg,1,1d ,11"
+    },
+    {
+      "jersey": 58,
+      "name": "K.is,\u00b71 Kril h L>l"
+    },
+    {
+      "jersey": 43,
+      "name": "\\t.irih.rnt Kern1cv- ll.B"
+    },
+    {
+      "jersey": 6,
+      "name": "!kn .(k!lwain \\\\'R"
+    },
+    {
+      "jersey": 18,
+      "name": "l;1111i,- K"
+    },
+    {
+      "jersey": 63,
+      "name": "i\\\\ik,, R,-.-d"
+    },
+    {
+      "jersey": 1,
+      "name": "1, 1sh Rirh.irdso-i P"
+    },
+    {
+      "jersey": 5,
+      "name": "1.,-,, R, ,lwrt s QI\\"
+    },
+    {
+      "jersey": 96,
+      "name": "L\u00b7,\u00b7dri, Sn1tt 171"
+    },
+    {
+      "jersey": 41,
+      "name": "11cric Snit I 171"
+    },
+    {
+      "jersey": 40,
+      "name": "Eri,\u00b7 :irnl t LR"
+    },
+    {
+      "jersey": 23,
+      "name": "K,irr Sh,rn1HH1 CB"
+    },
+    {
+      "jersey": 14,
+      "name": "I l.iroh! Sh.iw RB"
+    },
+    {
+      "jersey": 11,
+      "name": "Trahan llH"
+    },
+    {
+      "jersey": 12,
+      "name": "Kc-rnlrick \\ \\,1shi11gllltl \\"
+    }
+  ]
+}

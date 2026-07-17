@@ -1,0 +1,28 @@
+{
+  "school": "MIAMI UNIV.",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://en.wikipedia.org/wiki/1999_Miami_RedHawks_football_team",
+  "sourceType": "reputable tertiary exact-season roster",
+  "players": [
+    {"jersey":8,"name":"Mike Bath","pos":"QB"}, {"jersey":54,"name":"Bob Beinecke","pos":"OL"},
+    {"jersey":74,"name":"Jacob Bell","pos":"OL"}, {"jersey":83,"name":"Brett Bilins","pos":"TE"},
+    {"jersey":3,"name":"Sly Johnson","pos":"WR"}, {"jersey":53,"name":"Chris Kalafatis","pos":"OL"},
+    {"jersey":41,"name":"Travis Prentice","pos":"RB"}, {"jersey":27,"name":"Daryl Robinson","pos":"RB"},
+    {"jersey":91,"name":"Geoff Robinson","pos":"TE"}, {"jersey":79,"name":"Jon Ryder","pos":"OL"},
+    {"jersey":15,"name":"John Schacke","pos":"QB"}, {"jersey":14,"name":"Nate Sexton","pos":"WR"},
+    {"jersey":63,"name":"Justin Smith","pos":"OL"}, {"jersey":82,"name":"Ryan Sprague","pos":"WR"},
+    {"jersey":49,"name":"Will Stanley","pos":"RB"}, {"jersey":81,"name":"Randy Stegman","pos":"WR"},
+    {"jersey":12,"name":"James Sterling","pos":"RB"}, {"jersey":93,"name":"Brody Stipp","pos":"TE"},
+    {"jersey":75,"name":"Alex Sulfsted","pos":"OL"}, {"jersey":86,"name":"Mike Sullivan","pos":"TE"},
+    {"jersey":7,"name":"Rod Clark","pos":"DB"}, {"jersey":45,"name":"Nathan Clayton","pos":"LB"},
+    {"jersey":46,"name":"Dustin Cohen","pos":"LB"}, {"jersey":2,"name":"DeMarrio Jones","pos":"DB"},
+    {"jersey":48,"name":"Robert Jordan","pos":"LB"}, {"jersey":70,"name":"Richard Manuel","pos":"DL"},
+    {"jersey":97,"name":"Shane Martinkovic","pos":"DL"}, {"jersey":98,"name":"Andy Aracri","pos":"DL"},
+    {"jersey":92,"name":"Bob Petrovic","pos":"DL"}, {"jersey":55,"name":"Brian Potter","pos":"DL"},
+    {"jersey":22,"name":"Bryan McCullough","pos":"DB"}, {"jersey":23,"name":"Kevin Williams","pos":"DB"},
+    {"jersey":28,"name":"Jacob Yavasile","pos":"DB"}, {"jersey":36,"name":"Mike Yeager","pos":"LB"},
+    {"jersey":10,"name":"Kent McCullough","pos":"P"}
+  ]
+}

@@ -1,0 +1,102 @@
+1	Tony Metters	Sr.	WC	Mansfield, TX
+2	Bryan Blew	So.	QB	Edmond, OK
+3	Mike Thiessen	Sr.	QB	Modesto, CA
+4	Kurt Duffy	Sr.	SC	Windsor, CO
+5	Ryan Fleming	Jr.	WR	Wyoming, OH
+6	Brian LaBasco	So.	WR	Ft. Lauderdale, FL
+7	Adam Hanes	Jr.	FAL	Douglasville, GA
+8	Dustin Ireland	Sr.	WR	Farmington, ME
+9	Leotis Palmer	So.	HB	Darien, GA
+10	Dan Stuart	Jr.	HB	Friendswood, TX
+11	Dallas Thompson	Sr.	PK	Arlington, TX
+12	Jon Lee	Jr.	HB	Paola, KS
+13	Brandon Heaney	So.	SC	Trabuco Canyon, CA
+13	Tony Lopicolo	So.	WR	Rock Springs, WY
+14	Erik Svendsen	Jr.	FS	Steamboat Springs, CO
+14	Jacob Lindaman	So.	WR	Lewisville, TX
+15	Joe Brazier	So.	QB	Maple Valley, WA
+16	Calvin Jenkins	So.	FAL	Freemont, CA
+17	John Cortney	Jr.	PK	San Diego, CA
+18	Keith Boyea	Jr.	QB	George West, TX
+19	Tre' Cage	Jr.	OLB	Chantilly, VA
+19	Lance Easterling	So.	HB	Plano, TX
+20	Wes Crawley	So.	WC	Sacramento, CA
+21	Joel Buelow	So.	SC	Pulaski, WI
+22	Ben Bosscher	So.	P/PK	Louisville, KY
+23	Wes Glisson	Sr.	FS	Huntsville, TX
+24	Tom Heier	Jr.	HB	Redmond, WA
+25	Qualario Brown	Sr.	HB	Lake City, SC
+26	Don Clark	So.	HB	Valparaiso, IN
+27	Paul Mayo	So.	WC	Kountze, TX
+27	Michael Kelley	So.	FB	Garland, TX
+28	Mustafa Danquah	Jr.	HB	Killeen, TX
+29	Travis Logsdon	Sr.	FS	Loomis, CA
+29	Michael Fieberkorn	So.	HB	Sturgis, MI
+30	Scotty McKay	Sr.	HB	Santa Clara, CA
+31	Brandon Brown	So.	SC	McLean, VA
+32	Jimmy Burns	Jr.	FB	Chantilly, VA
+33	Drew Walters	So.	FB	Alamosa, CO
+34	Nate Beard	Sr.	FB	Grand Junction, CO
+35	Ryan Seekins	Jr.	ILB	Kirkland, WA
+35	Matt Karas	So.	FB	Evergreen, CO
+36	Sam Meinrod	Jr.	FAL	East lake, FL
+36	John Welsh	So.	P/PK	Valdosta, GA
+37	Brandon Knox	Jr.	OLB	Houston, TX
+37	Josh Cherkinsky	So.	TE	Coral Springs, FL
+38	John Hicks	So.	NG	North Hollywood, CA
+39	Andy Malin	Sr.	TE	Fond du Lac, WI
+40	Bert Giovanetti	Sr.	HB	Lake Geneva, WI
+41	Dustin Pratt	So.	ILB	Mission Viejo, CA
+42	Corey Nelson	Sr.	OLB	Rckingham, NC
+43	Jon Highley	So.	OLB	Gobles, MI
+44	Scotty Becker	Sr.	FB	Granger, IN
+46	Jamie Arthur	Jr.	ILB	Lakeland, FL
+46	William Sargetn	So.	FB	Santa Ana, CA
+47	Josh Sauls	So.	ILB	Fayettesville, CA
+48	Larry vanderOord	So.	OLB	Avon Lake, OH
+49	Andy Rule	Jr.	ILB	Bambridge, OH
+50	Matt Mai	Jr.	OC	Le Mars, IA
+51	Kevin Runyon	Jr.	OLB	Aurora, CO
+52	Matt Pommer	Sr.	ILB	Boulder, CO
+53	Andy Kerschbaum	So.	ILB	Xenia, OH
+54	C.J. Zanotti	Sr.	ILB	Bay City, MI
+55	Jon Eccles	Jr.	ILB	Fort Hood, TX
+56	Michael Gallagher	Sr.	OLB	Albuquerque, NM
+57	Ryan Finnan	Sr.	ILB	O'Fallon, IL
+58	Dan Alves	Sr.	ILB	Rocklin, CA
+59	Matt McCraney	Jr.	OLB	Coppell, TX
+60	Luke Porisch	Sr.	OT	St. Ansgar, IA
+61	Matt Dayoc	Sr.	OC	Victoria, TX
+62	Brian Strock	Jr.	OT	Downers Grove, IL
+63	David Hildebrand	Sr.	OG	Houston, TX
+64	Paul Cancino	Jr.	OC	El Paso, TX
+65	Joe Franciscovich	Jr.	OT	Lakeview, MN
+66	Dan Heil	Sr.	OG	Parker, CO
+67	Matt Joseph	Jr.	OG	White Bear Lake, MN
+69	Randall Gibbs	So.	OG	Powder Springs, GA
+70	Matt Greene	So.	OT	High Point, NC
+71	Ryan van Maarth	Jr.	OT	Burlington, CO
+72	Mark Hannon	Jr.	OC	Buffalo, MN
+74	Terrance Barreau	Jr.	OG	Aurora, CO
+75	Jonathan Pitts	So.	DT	Aiken, SC
+76	John Berger	So.	OG	Sioux City, IA
+78	Ben Miller	Jr.	OT	Aurora, CO
+79	Joseph Pugh	Jr.	DT	Atlantic Beach, FL
+80	Ricky Amezaga	So.	WR	Southlake, TX
+82	Brooks Walters	Jr.	PK	Park City, UT
+83	Shane Swenson	Jr.	NG	Minnetonka, MN
+84	Ramon Edison	So.	WR	Pittsburgh, PA
+85	Ben Staats	Jr.	TE	Madison, WI
+87	Chris Jessop	Sr.	TE	Vacaville, CA
+88	Dan Probert	Jr.	DT	Kalispell, MT
+89	Nate Osborne	Jr.	DT	Greeley, CO
+90	Christian Pierce	So.	DT	Colorado Springs, CO
+91	Eric Thompson	So.	DT	Woodland, TX
+92	Zach Johnson	Jr.	DT	Junction City, OR
+93	Dan Boyd	So.	DT	Corma, NY
+95	Kyle Allen	Sr.	DT	Olympia, WA
+96	Kirby Ingram	So.	DT	Vienna, GA
+96	Adam Thornton	So.	PK	Bedford, TX
+97	Jordan Bounds	Sr.	P	Powell, TN
+98	Dave Adams	Sr.	PK	Ft. Lauderdale, FL
+99	Justin Pendry	Jr.	DT	Bellingham< WA

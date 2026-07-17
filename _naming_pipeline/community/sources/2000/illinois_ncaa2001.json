@@ -1,0 +1,338 @@
+{
+  "school": "ILLINOIS",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/illinois-fighting-illini-423/roster/2000",
+  "players": [
+    {
+      "classYear": "",
+      "jersey": 7,
+      "name": "Muhammad Abdullah",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 95,
+      "name": "Neil Adams",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Nana Agyeman",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 33,
+      "name": "Joe Bevis",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 71,
+      "name": "Luke Butkus",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 34,
+      "name": "Jameel Cook",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 24,
+      "name": "Carey Davis",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 64,
+      "name": "David Diehl",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 97,
+      "name": "Jason Eberhart",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 10,
+      "name": "Steve Fitts",
+      "pos": "P"
+    },
+    {
+      "classYear": "",
+      "jersey": 30,
+      "name": "Robert Franklin",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 20,
+      "name": "Eric Garrett",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 91,
+      "name": "Charles Gilstrap",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 31,
+      "name": "Antoineo Harris",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 23,
+      "name": "Rocky Harvey",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 49,
+      "name": "Brad Haywood",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 51,
+      "name": "Nathan Hodel",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 80,
+      "name": "Brian Hodges",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 57,
+      "name": "Marcus Hood",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 43,
+      "name": "Anthony Hurd",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 2,
+      "name": "Bobby Jackson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 1,
+      "name": "Marc Jackson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 40,
+      "name": "Anthony Julian",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 55,
+      "name": "Brett Kautter",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 15,
+      "name": "Kurt Kittner",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 39,
+      "name": "Carlos Lattimore",
+      "pos": "RB"
+    },
+    {
+      "classYear": "",
+      "jersey": 17,
+      "name": "Greg Lewis",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 6,
+      "name": "Brandon Lloyd",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 47,
+      "name": "Mondrian Long",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 90,
+      "name": "Robby Long",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 3,
+      "name": "Eric McGoey",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 96,
+      "name": "Brandon Moore",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 86,
+      "name": "Aaron Moorehead",
+      "pos": "WR"
+    },
+    {
+      "classYear": "",
+      "jersey": 5,
+      "name": "Christian Morton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 29,
+      "name": "George Mumphard",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 27,
+      "name": "Ty Myers",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 93,
+      "name": "Mike O'Brien",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 79,
+      "name": "Tony Pashos",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 94,
+      "name": "Jemari Perry",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 82,
+      "name": "Nick Piazza",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 58,
+      "name": "Jeff Ruffin",
+      "pos": ""
+    },
+    {
+      "classYear": "",
+      "jersey": 42,
+      "name": "Jerry Schumacher",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 14,
+      "name": "Bobie Singleton",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 98,
+      "name": "Derrick Strong",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 59,
+      "name": "Marques Sullivan",
+      "pos": "OL"
+    },
+    {
+      "classYear": "",
+      "jersey": 54,
+      "name": "Winston Taylor",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 12,
+      "name": "J.J. Tubbs",
+      "pos": "K"
+    },
+    {
+      "classYear": "",
+      "jersey": 99,
+      "name": "Fred Wakefield",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 8,
+      "name": "Trayvon Waller",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 11,
+      "name": "Dustin Ward",
+      "pos": "QB"
+    },
+    {
+      "classYear": "",
+      "jersey": 85,
+      "name": "Terrell Washington",
+      "pos": "DL"
+    },
+    {
+      "classYear": "",
+      "jersey": 87,
+      "name": "Josh Whitman",
+      "pos": "TE"
+    },
+    {
+      "classYear": "",
+      "jersey": 28,
+      "name": "Eugene Wilson",
+      "pos": "DB"
+    },
+    {
+      "classYear": "",
+      "jersey": 52,
+      "name": "Michael Young",
+      "pos": "LB"
+    },
+    {
+      "classYear": "",
+      "jersey": 18,
+      "name": "Walter Young",
+      "pos": "WR"
+    }
+  ]
+}

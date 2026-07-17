@@ -1,0 +1,679 @@
+{
+  "school": "LSU",
+  "season": 1998,
+  "source": "https://lsusports.net/sports/fb/roster/season/1998/",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Fred Booker",
+      "pos": "Cornerback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 2,
+      "name": "Brandon Dale",
+      "pos": "Cornerback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 3,
+      "name": "Jeremy Witten",
+      "pos": "Punter",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 3,
+      "name": "Kevin Faulk",
+      "pos": "Running Back",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 4,
+      "name": "Nate Gates",
+      "pos": "Cornerback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 5,
+      "name": "Ryan Clark",
+      "pos": "Free Safety",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 6,
+      "name": "Rohan Davey",
+      "pos": "Quarterback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 7,
+      "name": "Rondell Mealey",
+      "pos": "Running Back",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 8,
+      "name": "Mark Roman",
+      "pos": "Free Safety",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 9,
+      "name": "Robert Davis",
+      "pos": "Cornerback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 11,
+      "name": "Michael Hayes",
+      "pos": "Split End",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 12,
+      "name": "Ricky Burke",
+      "pos": "Flanker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 12,
+      "name": "Kris Kessler",
+      "pos": "Placekicker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 13,
+      "name": "Damien James",
+      "pos": "Wide Receiver",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 13,
+      "name": "Lance Hecker",
+      "pos": "Quarterback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 14,
+      "name": "Herb Tyler",
+      "pos": "Quarterback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 15,
+      "name": "Walter Moreham",
+      "pos": "Inside Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 16,
+      "name": "Craig Nall",
+      "pos": "Quarterback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 17,
+      "name": "Bubba Alexander",
+      "pos": "Inside Linebacker",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 18,
+      "name": "Clarence LeBlanc",
+      "pos": "Strong Safety",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 19,
+      "name": "Chris Cummings",
+      "pos": "Cornerback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 21,
+      "name": "Raion Hill",
+      "pos": "Strong Safety",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 22,
+      "name": "Larry Foster",
+      "pos": "Flanker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 24,
+      "name": "Michael Mitchell",
+      "pos": "Placekicker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 24,
+      "name": "Michael Stamps",
+      "pos": "Cornerback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 25,
+      "name": "Josh Reed",
+      "pos": "Running Back",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 26,
+      "name": "Corey Gibbs",
+      "pos": "Punter",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 27,
+      "name": "Damien Woods",
+      "pos": "Cornerback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 27,
+      "name": "Jason Worley",
+      "pos": "Free Safety",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 28,
+      "name": "Brandon Smith",
+      "pos": "Placekicker/punter",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 29,
+      "name": "Terrence O'Bryant",
+      "pos": "Strong Safety",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 30,
+      "name": "Solomon Lee",
+      "pos": "F-back",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 30,
+      "name": "Scott Quigley",
+      "pos": "Cornerback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 31,
+      "name": "Isiah Franklin",
+      "pos": "Split End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 31,
+      "name": "Shane O'Toole",
+      "pos": "Cornerback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 32,
+      "name": "Kendall Cleveland",
+      "pos": "Tailback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 33,
+      "name": "Nemessis Bates",
+      "pos": "Flanker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 34,
+      "name": "Willie Elias",
+      "pos": "Fullback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 34,
+      "name": "Roger Williams",
+      "pos": "Cornerback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 35,
+      "name": "Charles Smith",
+      "pos": "Inside Linebacker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 36,
+      "name": "Joseph Barreca",
+      "pos": "Fullback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 36,
+      "name": "Daniel Desselle",
+      "pos": "Split End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 37,
+      "name": "Aaron Adams",
+      "pos": "Linebacker",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 38,
+      "name": "Oliver Smith",
+      "pos": "Cornerback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 38,
+      "name": "Andy Stroup",
+      "pos": "Split End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 39,
+      "name": "Broderick Williams",
+      "pos": "Inside Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 40,
+      "name": "Lionel Thomas",
+      "pos": "Free Safety",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 41,
+      "name": "Cisco Perkins",
+      "pos": "Fullback",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 42,
+      "name": "Markeith Spears",
+      "pos": "Inside Linebacker",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 43,
+      "name": "Tommy Banks",
+      "pos": "Fullback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 45,
+      "name": "Jamal Hill",
+      "pos": "Linebacker",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 46,
+      "name": "LaVar Johnson",
+      "pos": "Running Back",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 46,
+      "name": "Wardell Sykes",
+      "pos": "Inside Linebacker",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 47,
+      "name": "Reggie Robinson",
+      "pos": "Split End",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 48,
+      "name": "Joe Wesley",
+      "pos": "Inside Linebacker",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 49,
+      "name": "Korey Wales",
+      "pos": "Fullback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 50,
+      "name": "Wendell York",
+      "pos": "Deep Snapper",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 51,
+      "name": "Jason Green",
+      "pos": "Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 52,
+      "name": "Thomas Dunson",
+      "pos": "Inside Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 53,
+      "name": "Chris Cooper",
+      "pos": "Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 54,
+      "name": "Kenderick Allen",
+      "pos": "Defensive Line",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 55,
+      "name": "Willie Gray",
+      "pos": "Nose Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 56,
+      "name": "Jeremy Lawrence",
+      "pos": "Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 57,
+      "name": "Blaine McCorkle",
+      "pos": "Deep Snapper",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 59,
+      "name": "Jarvis Green",
+      "pos": "Defensive End",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 60,
+      "name": "Ryan Hebert",
+      "pos": "Offensive Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 61,
+      "name": "Sam Forehand",
+      "pos": "Offensive Tackle",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 62,
+      "name": "Shaun Wynn",
+      "pos": "Nose Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 63,
+      "name": "Jesse Harmon",
+      "pos": "Offensive Tackle",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 64,
+      "name": "John Compton",
+      "pos": "Center",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 65,
+      "name": "Ryan Thomassie",
+      "pos": "Offensive Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 66,
+      "name": "John Young",
+      "pos": "Center",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 67,
+      "name": "Alvin Puckett",
+      "pos": "Center",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 68,
+      "name": "Brandon Winey",
+      "pos": "Offensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 69,
+      "name": "Tim Donelon",
+      "pos": "Offensive Tackle",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 69,
+      "name": "Damien Salassi",
+      "pos": "Linebacker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 70,
+      "name": "Louis Williams",
+      "pos": "Offensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 71,
+      "name": "Alcender Jackson",
+      "pos": "Offensive Guard",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 72,
+      "name": "Todd McClure",
+      "pos": "Center",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 73,
+      "name": "Rob Sale",
+      "pos": "Offensive Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 74,
+      "name": "Eric Duhon",
+      "pos": "Offensive Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 74,
+      "name": "Brad Smalling",
+      "pos": "Offensive Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 75,
+      "name": "Trey Langley",
+      "pos": "Offensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 76,
+      "name": "Bob Wynne",
+      "pos": "Offensive Tackle",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 77,
+      "name": "Nathan Turner",
+      "pos": "Defensive End",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 78,
+      "name": "Dwayne Pierce",
+      "pos": "Offensive Guard",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 78,
+      "name": "Charles Thomas",
+      "pos": "Defensive Tackle",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 79,
+      "name": "Brandon Small",
+      "pos": "Offensive Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 79,
+      "name": "Jason Underwood",
+      "pos": "Offensive Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 80,
+      "name": "Zach Pendarvis",
+      "pos": "Tight End",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 81,
+      "name": "Jamal Pack",
+      "pos": "Tight End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 82,
+      "name": "Jason Baggett",
+      "pos": "Tight End",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 83,
+      "name": "Danny Boyd",
+      "pos": "Placekicker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 84,
+      "name": "Christian Chauvin",
+      "pos": "Placekicker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 84,
+      "name": "Robert Wilson",
+      "pos": "Placekicker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 85,
+      "name": "Kyle Kipps",
+      "pos": "Tight End",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 86,
+      "name": "Patrick Greene",
+      "pos": "Placekicker",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 86,
+      "name": "Robert Royal",
+      "pos": "F-back",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 87,
+      "name": "Joe Domingeaux",
+      "pos": "Tight End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 87,
+      "name": "Lonnie Roussel",
+      "pos": "Free Safety",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 88,
+      "name": "Abram Booty",
+      "pos": "Split End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 89,
+      "name": "Ed Dangerfield",
+      "pos": "Flanker",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 90,
+      "name": "Willie Harvey",
+      "pos": "Defensive End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 91,
+      "name": "Muskingum Barnes",
+      "pos": "Nose Guard",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 92,
+      "name": "Roshaun Matthews",
+      "pos": "Linebacker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 93,
+      "name": "Theo Williams",
+      "pos": "Linebacker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 94,
+      "name": "Anthony McFarland",
+      "pos": "Nose Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 95,
+      "name": "Johnny Mitchell",
+      "pos": "Defensive Tackle",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 96,
+      "name": "Byron Dawson",
+      "pos": "Defensive Tackle",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 97,
+      "name": "Kareem Mitchell",
+      "pos": "Defensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 98,
+      "name": "Arnold Miller",
+      "pos": "Linebacker",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 99,
+      "name": "Billy Dressler",
+      "pos": "Punter",
+      "classYear": "Sophomore"
+    }
+  ]
+}

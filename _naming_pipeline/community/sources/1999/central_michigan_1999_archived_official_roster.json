@@ -1,0 +1,33 @@
+{
+  "school": "CENT. MICH.",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://geocities.ws/cmufootball/99roster.html",
+  "sourceType": "archived contemporaneous Central Michigan Athletics numerical roster (revised 1999-09-03)",
+  "players": [
+    {"jersey":1,"name":"Tedaro France","pos":"CB"}, {"jersey":2,"name":"Vince Webber","pos":"TB"},
+    {"jersey":3,"name":"Finley Carter","pos":"DB"}, {"jersey":4,"name":"Wayne Dudley","pos":"CB"},
+    {"jersey":5,"name":"Rory Nevins","pos":"FL"}, {"jersey":7,"name":"Dan Myrick","pos":"WR"},
+    {"jersey":9,"name":"Abdullah Muhammad","pos":"ILB"}, {"jersey":10,"name":"Derrick Vickers","pos":"QB"},
+    {"jersey":14,"name":"Pete Shepherd","pos":"QB"}, {"jersey":17,"name":"Jake Kemp","pos":"P"},
+    {"jersey":19,"name":"Paul Savich","pos":"PK"}, {"jersey":20,"name":"Alan Parks","pos":"TB"},
+    {"jersey":23,"name":"Scott Naz","pos":"CB"}, {"jersey":26,"name":"Ralph Sewell","pos":"OLB"},
+    {"jersey":27,"name":"Jason Meyer","pos":"FB"}, {"jersey":29,"name":"Brian Leigeb","pos":"FS"},
+    {"jersey":30,"name":"Eric Flowers","pos":"TB"}, {"jersey":31,"name":"Darvin Lewis","pos":"ILB"},
+    {"jersey":33,"name":"Brian Colar","pos":"DB"}, {"jersey":34,"name":"Dean Baldwin","pos":"DB"},
+    {"jersey":35,"name":"Eric Salani","pos":"TE"}, {"jersey":38,"name":"Casey Laughlin","pos":"ILB"},
+    {"jersey":39,"name":"Joe Fuller","pos":"FB"}, {"jersey":47,"name":"James Westrich","pos":"LB"},
+    {"jersey":49,"name":"Walter Jenkins","pos":"DE"}, {"jersey":51,"name":"Kevin Barry","pos":"C"},
+    {"jersey":55,"name":"Darnell Wilson","pos":"DE"}, {"jersey":56,"name":"Gabe McMasters","pos":"DE"},
+    {"jersey":57,"name":"Kyle Croskey","pos":"OT"}, {"jersey":58,"name":"James Bocanegra","pos":"ILB"},
+    {"jersey":59,"name":"Anders Hill","pos":"C"}, {"jersey":63,"name":"Paul Brieger","pos":"OL"},
+    {"jersey":64,"name":"Spencer VanMeter","pos":"OL"}, {"jersey":68,"name":"Nick Ferguson","pos":"OG"},
+    {"jersey":69,"name":"Joe Adam","pos":"DT"}, {"jersey":70,"name":"Jerry Stempien","pos":"NG"},
+    {"jersey":71,"name":"Eric Page","pos":"OT"}, {"jersey":72,"name":"James Alexander","pos":"DT"},
+    {"jersey":79,"name":"Matt Brayton","pos":"OT"}, {"jersey":80,"name":"Shelton Lewis","pos":"WR"},
+    {"jersey":82,"name":"Jammarl O'Neal","pos":"WR"}, {"jersey":83,"name":"David Hannah","pos":"SE"},
+    {"jersey":88,"name":"Mark Swetz","pos":"TE"}, {"jersey":91,"name":"Jerry Zaremba","pos":"DE"},
+    {"jersey":98,"name":"Matt Reynolds","pos":"DL"}
+  ]
+}

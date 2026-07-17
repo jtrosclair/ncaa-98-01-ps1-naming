@@ -1,0 +1,5 @@
+game,real_season,raw_file,named_file
+NCAA 98,1997,rosters/1997/raw_rosters.json,rosters/1997/named_rosters.json
+NCAA 99,1998,rosters/1998/raw_rosters.json,rosters/1998/named_rosters.json
+NCAA 2000,1999,rosters/1999/raw_rosters.json,rosters/1999/named_rosters.json
+NCAA 2001,2000,rosters/2000/raw_rosters.json,rosters/2000/named_rosters.json

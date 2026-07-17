@@ -1,0 +1,11 @@
+{
+  "school": "'92 ALABAMA",
+  "season": 1992,
+  "gameSeason": 2001,
+  "source": "https://rolltide.com/documents/download/2010/4/21/92-m-footbl-roster.pdf | https://rolltide.com/sports/football/schedule/text/1992",
+  "sourceType": "Alabama Athletics official 1992 alphabetical roster PDF and 1992 schedule",
+  "evidenceRule": "The official alphabetical roster visibly prints jersey 48, Jay Brannen, and OLB. It is applied only to the historical game's #48 LOLB, which is the same normalized linebacker family.",
+  "players": [
+    {"jersey": 48, "name": "Jay Brannen", "pos": "OLB"}
+  ]
+}

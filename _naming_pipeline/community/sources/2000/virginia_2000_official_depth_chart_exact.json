@@ -1,0 +1,14 @@
+{
+  "school": "VIRGINIA",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://virginiasports.com/news/2000/09/05/2000-football-depth-chart",
+  "sourceType": "University of Virginia Athletics official 2000 football depth chart",
+  "players": [
+    { "jersey": 41, "name": "Patrick Washington", "pos": "FB" },
+    { "jersey": 74, "name": "Jermese Jones", "pos": "LT" },
+    { "jersey": 52, "name": "Josh Lawson", "pos": "LG" },
+    { "jersey": 44, "name": "Merrill Robertson", "pos": "DE" }
+  ]
+}

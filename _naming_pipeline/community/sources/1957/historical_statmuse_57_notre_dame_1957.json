@@ -1,0 +1,410 @@
+{
+  "school": "'57 NOTRE DAME",
+  "season": 1957,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1957",
+  "players": [
+    {
+      "classYear": "JR",
+      "jersey": 67,
+      "name": "Kenneth Adamson",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 51,
+      "name": "Richard Beschen",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 53,
+      "name": "Kevin Burke",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 41,
+      "name": "Jim Colosimo",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 69,
+      "name": "Robert Corson",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 40,
+      "name": "Donald Costa",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 24,
+      "name": "Jim Crotty",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 64,
+      "name": "Paul Djubasak",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 46,
+      "name": "Patrick Dolan",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 32,
+      "name": "Pat Doyle",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 1,
+      "name": "Michael Dugan",
+      "pos": "QB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 2,
+      "name": "Ronald Dznardo",
+      "pos": "FB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 60,
+      "name": "Allen Ecuyer",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 83,
+      "name": "Oliver Flor",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 38,
+      "name": "Charles Frederick",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 68,
+      "name": "Robert Gaydos",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 66,
+      "name": "Frank Geremia",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 78,
+      "name": "Michael Gorham",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 22,
+      "name": "Pat Healy",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 7,
+      "name": "Carl Hebert",
+      "pos": "QB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 37,
+      "name": "Bill Hickman",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 50,
+      "name": "David Hurd",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 3,
+      "name": "George Izo",
+      "pos": "QB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 44,
+      "name": "James Just",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 54,
+      "name": "Frank Kuchta",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 72,
+      "name": "Donald Lawrence",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 23,
+      "name": "Aubrey Lewis",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 48,
+      "name": "Charles Lima",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 74,
+      "name": "Mike Lodish",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 31,
+      "name": "Paul Loop",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 25,
+      "name": "Richard Lynch",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 90,
+      "name": "Louis Manzo",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 73,
+      "name": "Donald Mcallister",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 75,
+      "name": "John McGinley",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 16,
+      "name": "Douglas Mcginn",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 63,
+      "name": "Michael Muehlbauer",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 82,
+      "name": "Gary Myers",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 70,
+      "name": "Bronko Nagurski",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 86,
+      "name": "Edward Nebel",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 76,
+      "name": "Robert Nicolazzi",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 18,
+      "name": "Norm Odyniec",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 81,
+      "name": "William Owens",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 49,
+      "name": "Nick Pietrosante",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 61,
+      "name": "Robert Pietrzak",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 87,
+      "name": "Dick Prendergast",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 33,
+      "name": "Larry Pring",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 57,
+      "name": "Charles Puntillo",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 27,
+      "name": "Frank Reynolds",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 21,
+      "name": "Tom Rini",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 84,
+      "name": "Richard Royer",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 65,
+      "name": "Albin Sabal",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 29,
+      "name": "Peter Salsich",
+      "pos": "RB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 62,
+      "name": "James Schaaf",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 55,
+      "name": "Robert Scholtz",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 88,
+      "name": "Neil Seaman",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 10,
+      "name": "Richard Selcer",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 39,
+      "name": "Richard Shulsen",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 26,
+      "name": "Gary Steckler",
+      "pos": "OL"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 80,
+      "name": "Monty Stickles",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 52,
+      "name": "Edward Sullivan",
+      "pos": "OL"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 43,
+      "name": "Ron Toth",
+      "pos": "FB"
+    },
+    {
+      "classYear": "SR",
+      "jersey": 35,
+      "name": "Robert Ward",
+      "pos": "RB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 91,
+      "name": "Paul Weber",
+      "pos": "TE"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 89,
+      "name": "Bob Wetoska",
+      "pos": "TE"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 6,
+      "name": "Don White",
+      "pos": "QB"
+    },
+    {
+      "classYear": "SO",
+      "jersey": 4,
+      "name": "Henry Wilke",
+      "pos": "QB"
+    },
+    {
+      "classYear": "JR",
+      "jersey": 9,
+      "name": "Bob Williams",
+      "pos": "QB"
+    }
+  ]
+}

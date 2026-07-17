@@ -1,0 +1,416 @@
+{
+  "school": "'62 WISCONSIN",
+  "season": 1962,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/1962",
+  "players": [
+    {
+      "jersey": 90,
+      "name": "Kurt R. Abraham",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 17,
+      "name": "Robert Allison",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 21,
+      "name": "Bradley D. Armstrong",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 46,
+      "name": "William R. Barnett",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 73,
+      "name": "Lee A. Bernet",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 57,
+      "name": "Kenneth B. Bowmun",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 18,
+      "name": "Harold N. Brandt",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 52,
+      "name": "Charles W. Brooke",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 55,
+      "name": "Peter C. Bruhn",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 28,
+      "name": "Ron Carlson",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 95,
+      "name": "Michael J. Cox",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 82,
+      "name": "Elmars Ezerins",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 24,
+      "name": "John Fabry",
+      "pos": "QB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 89,
+      "name": "Ralph Farmer",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 14,
+      "name": "Lee P. Fawbush",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 71,
+      "name": "John L. Fox",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 42,
+      "name": "Ronald T Frain",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 94,
+      "name": "Robert M. Freimuth",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 65,
+      "name": "Michael P. Gross",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 69,
+      "name": "Joseph O. Heckl",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 22,
+      "name": "Peter Heebink",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 96,
+      "name": "Donald J. Hendrickson",
+      "pos": "K",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 16,
+      "name": "James Hennig",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 56,
+      "name": "Ronald C Henrici",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 84,
+      "name": "Duncan W. Hoffman",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 64,
+      "name": "Jon C. Hohman",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 27,
+      "name": "Lou Holland",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 81,
+      "name": "Larry Howard",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 12,
+      "name": "Gregory B. Howey",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 79,
+      "name": "Roger D. Jacobazzi",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 74,
+      "name": "James R. Jax",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 93,
+      "name": "Joel K. Jenson",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 67,
+      "name": "Dion Q. Kempthorne",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 47,
+      "name": "Gary Kroner",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 34,
+      "name": "Ralph Kurek",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 86,
+      "name": "Ron Leafblad",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 51,
+      "name": "Kenneth L. Luthy",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 72,
+      "name": "Dale F. Matthews",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 97,
+      "name": "Michael H. McCoy",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 33,
+      "name": "Gerald McKinney",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 75,
+      "name": "Niles J. McMaster",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 50,
+      "name": "James A. McMillin",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 36,
+      "name": "Joseph J. Milek",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 78,
+      "name": "Robert W. Monk",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 41,
+      "name": "Ken Montgomery",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 26,
+      "name": "James A. Nettles",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 44,
+      "name": "Merritt Norvell",
+      "pos": "FB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 35,
+      "name": "Steven H. Oleson",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 63,
+      "name": "Ronald V. Paar",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 91,
+      "name": "Dale W. Paddock",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 70,
+      "name": "Roger A. Pillath",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 77,
+      "name": "Albert J. Piraino",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 35,
+      "name": "Tom Posewitz",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 38,
+      "name": "James F. Purnell",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 10,
+      "name": "Arnold Quaerna",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 48,
+      "name": "Frederic C. Reichardt",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 88,
+      "name": "Hugh V. Richter",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 66,
+      "name": "James J. Schenk",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 45,
+      "name": "Carl Silvestri",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 25,
+      "name": "Ron Smith",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 40,
+      "name": "William R. Smith",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 53,
+      "name": "Duane L. Stremlau",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 60,
+      "name": "Steven C. Underwood",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 15,
+      "name": "Ron Vander Kelen",
+      "pos": "QB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 62,
+      "name": "Ernest K. von Heimburg",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 68,
+      "name": "William L. Weisendanger",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 76,
+      "name": "Andrew G. Wojdula",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 61,
+      "name": "Stephen C. Young",
+      "pos": "OL",
+      "classYear": "SO"
+    }
+  ]
+}

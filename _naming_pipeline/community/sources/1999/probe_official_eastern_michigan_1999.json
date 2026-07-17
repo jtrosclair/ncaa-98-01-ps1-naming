@@ -1,0 +1,497 @@
+{
+  "school": "EASTERN MICHIGAN",
+  "season": 1999,
+  "source": "https://emueagles.com/sports/football/roster/1999",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Emmanuel Sneed",
+      "pos": "So."
+    },
+    {
+      "jersey": 2,
+      "name": "Isaac Shipp",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 3,
+      "name": "Lincoln Dupree",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 4,
+      "name": "Idris Wells",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 5,
+      "name": "Tarance Simmons",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 6,
+      "name": "Rickey Scott",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 7,
+      "name": "Kenny Christian",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 8,
+      "name": "Clifton Robinson",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 9,
+      "name": "Keijuan Douglas",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 10,
+      "name": "Maurice Ryland",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 10,
+      "name": "Rich Schutt",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 11,
+      "name": "London Lindsey",
+      "pos": "So."
+    },
+    {
+      "jersey": 12,
+      "name": "Toller Starnes",
+      "pos": "So."
+    },
+    {
+      "jersey": 12,
+      "name": "Terry Turner",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 13,
+      "name": "Donald McCall",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 14,
+      "name": "Joe Cosgrove",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 15,
+      "name": "Ben Henderson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 16,
+      "name": "Troy Edwards",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 16,
+      "name": "Devaron Gray",
+      "pos": "So."
+    },
+    {
+      "jersey": 17,
+      "name": "Fred Bateman",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 17,
+      "name": "Rick Pyle",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 18,
+      "name": "Adrian Barbera",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 19,
+      "name": "Walter Church",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 20,
+      "name": "Nick Avondet",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 21,
+      "name": "Ethan Vannoy",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 22,
+      "name": "Kenny Philpot",
+      "pos": "So."
+    },
+    {
+      "jersey": 23,
+      "name": "Jelani Johnson",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 24,
+      "name": "Randy Santa",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 25,
+      "name": "Brandon Campbell",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 26,
+      "name": "Terrance Dills",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 26,
+      "name": "Kevin Walter",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 27,
+      "name": "Ryan Pratt",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 28,
+      "name": "David Taylor",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 29,
+      "name": "Erick Middleton",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 29,
+      "name": "T.J. Nelson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 30,
+      "name": "James Willingham",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 31,
+      "name": "Pete Nyikes",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 32,
+      "name": "Antone Hines",
+      "pos": "So."
+    },
+    {
+      "jersey": 33,
+      "name": "Mike Luna",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 34,
+      "name": "Joe Carroll",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 35,
+      "name": "Reggie Gage",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 36,
+      "name": "Matt Kelly",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 37,
+      "name": "Willie Hawkins",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 38,
+      "name": "Antonio Liddell",
+      "pos": "So."
+    },
+    {
+      "jersey": 39,
+      "name": "Jason Short",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 40,
+      "name": "Eric Powell",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 41,
+      "name": "Dale McGhee",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 42,
+      "name": "Sam Davis",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 43,
+      "name": "Josh Martin",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 44,
+      "name": "Scott Russell",
+      "pos": "So."
+    },
+    {
+      "jersey": 45,
+      "name": "Chris Whittington",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 46,
+      "name": "Andrae Brooks",
+      "pos": "So."
+    },
+    {
+      "jersey": 47,
+      "name": "Brandon Lewis",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 48,
+      "name": "Wesley Frost",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 49,
+      "name": "Jeremy Lingenfelter",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 50,
+      "name": "Mike Salvatori",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 51,
+      "name": "David Martin",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 52,
+      "name": "Ashley Travis",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 53,
+      "name": "Chris Roberson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 54,
+      "name": "David Clifton",
+      "pos": "So."
+    },
+    {
+      "jersey": 54,
+      "name": "David Lusky",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 55,
+      "name": "Aaron Powell",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 56,
+      "name": "Elliott Daniels",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 57,
+      "name": "Cody Lettiere",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 58,
+      "name": "Mark Horvath",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 59,
+      "name": "Roman Welter",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 62,
+      "name": "Craig Cipa",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 64,
+      "name": "Rich Chorak",
+      "pos": "So."
+    },
+    {
+      "jersey": 65,
+      "name": "DeWayne Geeter-Burns",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 66,
+      "name": "Luis Garcia",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 67,
+      "name": "Michael Johnson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 68,
+      "name": "Chuck Butkowski",
+      "pos": "So."
+    },
+    {
+      "jersey": 70,
+      "name": "Simeon Colbert",
+      "pos": "So."
+    },
+    {
+      "jersey": 71,
+      "name": "Francis Gojcaj",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 72,
+      "name": "Brian Rogers",
+      "pos": "So."
+    },
+    {
+      "jersey": 73,
+      "name": "Cory Annett",
+      "pos": "So."
+    },
+    {
+      "jersey": 74,
+      "name": "Tom Michel",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 75,
+      "name": "Matt Bolles",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 76,
+      "name": "Max Baker",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 77,
+      "name": "John Grabowski",
+      "pos": "So."
+    },
+    {
+      "jersey": 79,
+      "name": "Jason Pierce",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 80,
+      "name": "John White",
+      "pos": "So."
+    },
+    {
+      "jersey": 81,
+      "name": "Larry Clark",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 82,
+      "name": "Eddie Jackson",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 83,
+      "name": "Erik Ibom",
+      "pos": "So."
+    },
+    {
+      "jersey": 84,
+      "name": "Jermaine Sheffield",
+      "pos": "Sr."
+    },
+    {
+      "jersey": 86,
+      "name": "Jamal Stevens",
+      "pos": "So."
+    },
+    {
+      "jersey": 87,
+      "name": "Carson Dach",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 88,
+      "name": "Vince Nasca",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 89,
+      "name": "Brett Wells",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 91,
+      "name": "Hammond Russell",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 92,
+      "name": "Nikolaus Buckmeier",
+      "pos": "So."
+    },
+    {
+      "jersey": 93,
+      "name": "Jari Brown",
+      "pos": "So."
+    },
+    {
+      "jersey": 94,
+      "name": "Darren Gettis",
+      "pos": "So."
+    },
+    {
+      "jersey": 95,
+      "name": "Jeremaine Kyles",
+      "pos": "Jr."
+    },
+    {
+      "jersey": 96,
+      "name": "Chris Tolliver",
+      "pos": "So."
+    },
+    {
+      "jersey": 97,
+      "name": "Aaron Short",
+      "pos": "Fr."
+    },
+    {
+      "jersey": 99,
+      "name": "James Turner",
+      "pos": "Jr."
+    }
+  ]
+}

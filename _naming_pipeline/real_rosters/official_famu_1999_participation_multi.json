@@ -1,0 +1,200 @@
+{
+  "school": "FLORIDA A&M",
+  "season": 1999,
+  "gameSeason": 1999,
+  "source": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm",
+  "supportingSources": [
+    "https://static.famuathletics.com/stats/football/1999/miami.htm",
+    "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+  ],
+  "sourceType": "official 1999 game participation reports",
+  "evidenceRule": "Every row has an explicit jersey and position in a listed Florida A&M participation-report lineup.",
+  "players": [
+    {
+      "jersey": 86,
+      "name": "Demetr Bendross",
+      "pos": "WR",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 70,
+      "name": "Freddie Moore",
+      "pos": "RT",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 67,
+      "name": "James Agnew",
+      "pos": "RG",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 77,
+      "name": "Salofi Nua",
+      "pos": "C",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 65,
+      "name": "Damien Griffin",
+      "pos": "LG",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 61,
+      "name": "Derrick Gay",
+      "pos": "LT",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 9,
+      "name": "Troy Hart",
+      "pos": "WR",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 17,
+      "name": "Quinn Gray",
+      "pos": "QB",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 33,
+      "name": "Ken Williams",
+      "pos": "FB",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 99,
+      "name": "Ebbie Parsons",
+      "pos": "LE",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 97,
+      "name": "Tyronn Johnson",
+      "pos": "Defensive Tackle",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 56,
+      "name": "Othello Vaughn",
+      "pos": "Defensive Tackle",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 55,
+      "name": "Cedric Byrd",
+      "pos": "RE",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 11,
+      "name": "Wendell Ashley",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 54,
+      "name": "Cory Johnson",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 48,
+      "name": "Greg Ray",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 35,
+      "name": "Grover Fields",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 31,
+      "name": "Vernon Mitchell",
+      "pos": "Cornerback",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 3,
+      "name": "Darnell Vickers",
+      "pos": "Cornerback",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 2,
+      "name": "Aaron Gray",
+      "pos": "S",
+      "sourcePage": "https://static.famuathletics.com/stats/football/1999/miami.htm"
+    },
+    {
+      "jersey": 19,
+      "name": "Robert Walton",
+      "pos": "WR",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 85,
+      "name": "Jacqua Nunnally",
+      "pos": "WR",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 62,
+      "name": "Dwayne Carey",
+      "pos": "LG",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 4,
+      "name": "Cainon Lamb",
+      "pos": "WR",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 8,
+      "name": "Cedric Mitchell",
+      "pos": "WR",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 15,
+      "name": "JaJuan Seider",
+      "pos": "QB",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 75,
+      "name": "Terren Woodward",
+      "pos": "Defensive Tackle",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 1,
+      "name": "Jauron Dailey",
+      "pos": "LE",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 20,
+      "name": "Torre Warren",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 52,
+      "name": "Nakia Bynum",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    },
+    {
+      "jersey": 47,
+      "name": "Anthony Cola",
+      "pos": "LB",
+      "sourcePage": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm"
+    }
+  ]
+}

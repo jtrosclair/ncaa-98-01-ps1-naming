@@ -1,0 +1,15 @@
+{
+  "school": "LOUISVILLE",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://gocards.com/documents/download/2022/10/12/New_folder_Footballl_1998.pdf",
+  "sourceType": "Louisville Athletics official 1998 football guide roster (PDF pages 48-49)",
+  "players": [
+    { "jersey": 93, "name": "Anthony Bonner", "pos": "DT", "classYear": "So." },
+    { "jersey": 55, "name": "Andre Collins", "pos": "LB", "classYear": "Jr." },
+    { "jersey": 74, "name": "Mike Gantous", "pos": "DT", "classYear": "Jr." },
+    { "jersey": 99, "name": "Grant Johnson", "pos": "DT", "classYear": "R-Fr." },
+    { "jersey": 9, "name": "Casswell Goodman", "pos": "LB", "classYear": "Sr." }
+  ]
+}

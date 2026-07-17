@@ -1,0 +1,20 @@
+{
+  "school": "RICE",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/97/ut-rice.htm",
+  "sourceType": "University of Texas Athletics official 1997 gamebook starting lineup",
+  "players": [
+    {"jersey":80,"name":"Jason Blackwell","pos":"WR"}, {"jersey":66,"name":"Rod Beavan","pos":"LT"},
+    {"jersey":60,"name":"Neal Gray","pos":"LG"}, {"jersey":52,"name":"Mike Vietor","pos":"C"},
+    {"jersey":62,"name":"Charles Torello","pos":"RG"}, {"jersey":71,"name":"Mark Spinner","pos":"RT"},
+    {"jersey":84,"name":"Byron Godfrey","pos":"TE"}, {"jersey":11,"name":"Chad Nelson","pos":"QB"},
+    {"jersey":8,"name":"Michael Perry","pos":"RB"}, {"jersey":32,"name":"Benji Wood","pos":"FB"},
+    {"jersey":25,"name":"Rodd Newhouse","pos":"RB"}, {"jersey":87,"name":"Terrence Melton","pos":"DE"},
+    {"jersey":97,"name":"Andrew Hughes","pos":"DT"}, {"jersey":96,"name":"Judd Smith","pos":"NG"},
+    {"jersey":82,"name":"Andy Clifton","pos":"DE"}, {"jersey":44,"name":"Rashad Reynolds","pos":"LB"},
+    {"jersey":33,"name":"Thomas Benford","pos":"LB"}, {"jersey":46,"name":"Larry Ruffin","pos":"LB"},
+    {"jersey":14,"name":"Raphael Tillman","pos":"LS"}, {"jersey":27,"name":"Adrian Sadler","pos":"DB"}
+  ]
+}

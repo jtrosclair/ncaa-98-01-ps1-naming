@@ -1,0 +1,16 @@
+{
+ "school": "SAN JOSE ST.",
+ "season": 1999,
+ "gameSeason": 2000,
+ "source": "https://www.sfgate.com/sports/article/san-jose-state-roster-2910563.php | https://sjsuspartans.com/news/2018/08/03/1999-composite-schedule",
+ "sourceType": "San Francisco Chronicle/SFGATE contemporaneous numerical roster; 1999 season corroborated by SJSU Athletics archive",
+ "evidenceRule": "SFGATE's September 3, 1999 table explicitly prints No., Name, and Pos. for every retained row. The SJSU Athletics 1999 schedule independently confirms the season. Only single exact jersey-plus-position-family matches are eligible.",
+ "players": [
+  {"jersey":11,"name":"Chris Kasteler","pos":"QB"},{"jersey":2,"name":"Marcus Arroyo","pos":"QB"},{"jersey":21,"name":"Deonce Whitaker","pos":"TB"},{"jersey":28,"name":"Patrick Battle","pos":"TB"},
+  {"jersey":3,"name":"Eric Ruhle","pos":"WR"},{"jersey":1,"name":"Casey LeBlanc","pos":"WR"},{"jersey":19,"name":"Waking Bailey","pos":"WR"},{"jersey":6,"name":"Shawn Green","pos":"WR"},{"jersey":5,"name":"Donte Scarbrough","pos":"WR"},{"jersey":81,"name":"Steven Pulley","pos":"WR"},
+  {"jersey":93,"name":"Kevin Michaelis","pos":"TE"},{"jersey":89,"name":"Jesse Rogers","pos":"TE"},{"jersey":63,"name":"Roger Neadeau","pos":"OG"},{"jersey":62,"name":"Mike Allen","pos":"OG"},{"jersey":64,"name":"Bruno Contreras","pos":"C"},{"jersey":55,"name":"Chris Evans","pos":"C"},{"jersey":77,"name":"Jose Gomez","pos":"OG"},{"jersey":74,"name":"Chris Fe'esago","pos":"OT"},{"jersey":72,"name":"Scott Vandygrift","pos":"OT"},
+  {"jersey":80,"name":"James Ditch","pos":"DE"},{"jersey":94,"name":"Marty Peterson","pos":"DT"},{"jersey":99,"name":"David Coats","pos":"DE"},{"jersey":92,"name":"Abdul-Salam Noah","pos":"DT"},{"jersey":59,"name":"Steve Kapphahn","pos":"DT"},{"jersey":54,"name":"Edgar Nava","pos":"DT"},
+  {"jersey":33,"name":"Ron-Jon Acuna","pos":"OLB"},{"jersey":41,"name":"Jeff Wucinich","pos":"OLB"},{"jersey":8,"name":"Floyd Johnson","pos":"OLB"},{"jersey":20,"name":"Luke La Herran","pos":"OLB"},{"jersey":48,"name":"Josh Parry","pos":"ILB"},{"jersey":50,"name":"Alfonso Moran","pos":"ILB"},
+  {"jersey":23,"name":"Carlos Koustas","pos":"CB"},{"jersey":9,"name":"Chris Lawson","pos":"FS"},{"jersey":24,"name":"Dorae Lewis","pos":"CB"},{"jersey":34,"name":"Kenny Sanchez","pos":"FS"},{"jersey":7,"name":"Zack Rance","pos":"S"},{"jersey":30,"name":"Travis Seaton","pos":"SS"},{"jersey":27,"name":"Anwar Johnson","pos":"CB"}
+ ]
+}

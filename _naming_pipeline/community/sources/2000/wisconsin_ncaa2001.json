@@ -1,0 +1,314 @@
+{
+  "school": "WISCONSIN",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/wisconsin-badgers-1084/roster/2000",
+  "players": [
+    {
+      "jersey": 7,
+      "name": "Ryan Aiello",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 81,
+      "name": "Mark Anelli",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 29,
+      "name": "Michael Bennett",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 39,
+      "name": "Erik Bickerstaff",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "Joey Boese",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 5,
+      "name": "Brooks Bollinger",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 84,
+      "name": "David Braun",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Michael Broussard",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 1,
+      "name": "Byron Brown",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 77,
+      "name": "Wendell Bryant",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 10,
+      "name": "Bret Burlingame",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 88,
+      "name": "Chris Chambers",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 31,
+      "name": "Carlease Clark",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 22,
+      "name": "Nick Davis",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 8,
+      "name": "Jason Doering",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 52,
+      "name": "Mark Downing",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 36,
+      "name": "Mike Echols",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Lee Evans",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 4,
+      "name": "Eddie Faulkner",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 96,
+      "name": "John Favret",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 2,
+      "name": "Jamar Fletcher",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 45,
+      "name": "Nick Greisen",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 42,
+      "name": "Ben Herbert",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 20,
+      "name": "Josh Hunt",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 72,
+      "name": "Al Johnson",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 64,
+      "name": "Ben Johnson",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 19,
+      "name": "Roger Knight",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 78,
+      "name": "Ross Kolodziej",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 41,
+      "name": "Chad Kuhns",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 37,
+      "name": "Russ Kuhns",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 46,
+      "name": "Jeff Mack",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 98,
+      "name": "Eric Mahlik",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 30,
+      "name": "Ryan Marks",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 43,
+      "name": "Kyle McCorison",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 43,
+      "name": "Delante McGrew",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 20,
+      "name": "Vitaly Pisetsky",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 87,
+      "name": "Dague Retzlaff",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 21,
+      "name": "Jason Schick",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 85,
+      "name": "John Sigmund",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 15,
+      "name": "Ryan Simmons",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 93,
+      "name": "Chuck Smith",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 86,
+      "name": "Mike Solwold",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 19,
+      "name": "Jim Sorgi",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 99,
+      "name": "Jake Sprague",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 14,
+      "name": "Kevin Stemke",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 32,
+      "name": "Bryson Thompson",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 23,
+      "name": "B.J. Tucker",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 38,
+      "name": "Matt Unertl",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 12,
+      "name": "Stephon Watson",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 9,
+      "name": "Conroy Whyte",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 27,
+      "name": "Broderick Williams",
+      "pos": "LB",
+      "classYear": null
+    }
+  ]
+}

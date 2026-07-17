@@ -1,0 +1,320 @@
+{
+  "school": "OREGON",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/oregon-ducks-724/roster/2000",
+  "players": [
+    {
+      "jersey": 83,
+      "name": "Cy Aleman",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 34,
+      "name": "Allan Amundson",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 2,
+      "name": "Gary Barker",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 17,
+      "name": "Rashad Bauman",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 50,
+      "name": "Jed Boice",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 56,
+      "name": "Michael Callier",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 8,
+      "name": "Lacorey Collins",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 82,
+      "name": "Sonny Cook",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 34,
+      "name": "Kurtis Doerr",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 30,
+      "name": "Quinn Dorsey",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 7,
+      "name": "A.J. Feeley",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 12,
+      "name": "Jason Fife",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 32,
+      "name": "Matt Floberg",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 32,
+      "name": "Josh Frankel",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 54,
+      "name": "Zack Freiter",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 42,
+      "name": "Garret Graham",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 76,
+      "name": "Lee Gundy",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 21,
+      "name": "Jermaine Hanspard",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Joey Harrington",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 15,
+      "name": "Keenan Howry",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 19,
+      "name": "Jason Jenkins",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 13,
+      "name": "Brian Johnson",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 86,
+      "name": "Dan Katz",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 1,
+      "name": "Adam Kennybrew",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 16,
+      "name": "Keith Lewis",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 47,
+      "name": "Josh Line",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 18,
+      "name": "Wesly Mallard",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 43,
+      "name": "Seth McEwen",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 39,
+      "name": "Kevin Mitchell",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 24,
+      "name": "Ryan Mitchell",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 44,
+      "name": "David Moretti",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 9,
+      "name": "Maurice Morris",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 98,
+      "name": "Jason Nikolao",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 1,
+      "name": "Samie Parker",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 48,
+      "name": "Saul Patu",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 84,
+      "name": "Justin Peelle",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 57,
+      "name": "Billy Prince",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 41,
+      "name": "Josh Rogers",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 94,
+      "name": "James Rose",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 35,
+      "name": "Garrett Sabol",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 67,
+      "name": "Ryan Schmid",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 27,
+      "name": "Ryan Shaw",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 49,
+      "name": "Matt Smith",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "Steve Smith",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 99,
+      "name": "Walker Templeton",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 96,
+      "name": "Chris Tetterton",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 5,
+      "name": "Marshaun Tucker",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 55,
+      "name": "Ed Wangler",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 20,
+      "name": "Kenny Washington",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 22,
+      "name": "Rasuli Webster",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 8,
+      "name": "Jason Willis",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 81,
+      "name": "George Wrighster",
+      "pos": "TE",
+      "classYear": null
+    }
+  ]
+}

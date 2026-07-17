@@ -1,0 +1,536 @@
+{
+  "school": "'71 NEBRASKA",
+  "season": 1971,
+  "gameSeason": 1999,
+  "source": "https://huskers.com/sports/football/roster/season/1971",
+  "players": [
+    {
+      "jersey": 8,
+      "name": "Bruce Fuller",
+      "pos": "Safety",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 9,
+      "name": "Ron Coleman",
+      "pos": "Quarterback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 10,
+      "name": "Dave Humm",
+      "pos": "Quarterback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 11,
+      "name": "Steve Manstedt",
+      "pos": "Defensive End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 12,
+      "name": "Van Brownson",
+      "pos": "Quarterback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 13,
+      "name": "Steve Runty",
+      "pos": "Quarterback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 14,
+      "name": "Jerry Tagge",
+      "pos": "Quarterback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 15,
+      "name": "John Starkebaum",
+      "pos": "Monster",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 16,
+      "name": "Tom McClelland",
+      "pos": "Safety",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 17,
+      "name": "Bob Thornton",
+      "pos": "Right Cornerback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 18,
+      "name": "Jim Anderson",
+      "pos": "Right Cornerback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 19,
+      "name": "Randy Borg",
+      "pos": "Right Cornerback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 20,
+      "name": "Johnny Rodgers",
+      "pos": "Halfback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 21,
+      "name": "Don Westbrook",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 22,
+      "name": "Gary Dixon",
+      "pos": "Halfback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 23,
+      "name": "Bob Schmit",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 24,
+      "name": "Bill Kosch",
+      "pos": "Safety",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 25,
+      "name": "Dave Mason",
+      "pos": "Monster",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 26,
+      "name": "Jeff Hughes",
+      "pos": "Halfback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 27,
+      "name": "Joe Blahak",
+      "pos": "Left Cornerback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 28,
+      "name": "Dave Goeller",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 29,
+      "name": "Gary Hollstein",
+      "pos": "Left Cornerback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 30,
+      "name": "Jeff Moran",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 31,
+      "name": "John Bell",
+      "pos": "Middle Guard",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 32,
+      "name": "Woody Cox",
+      "pos": "Split End",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 33,
+      "name": "Mike Peetz",
+      "pos": "Monster",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 34,
+      "name": "John O'Connell",
+      "pos": "Safety",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 35,
+      "name": "Jeff Kinney",
+      "pos": "Halfback",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 36,
+      "name": "Randy Butts",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 37,
+      "name": "Monte Johnson",
+      "pos": "Middle Guard",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 38,
+      "name": "Mike O'Holleran",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 39,
+      "name": "Glen Garson",
+      "pos": "Halfback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 40,
+      "name": "Pat Morell",
+      "pos": "Linebacker",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 41,
+      "name": "Ralph Powell",
+      "pos": "Fullback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 42,
+      "name": "Bill Sloey",
+      "pos": "Linebacker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 43,
+      "name": "Rich Sanger",
+      "pos": "Linebacker",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 44,
+      "name": "Bill Olds",
+      "pos": "Fullback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 45,
+      "name": "Bob Terrio",
+      "pos": "Linebacker",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 46,
+      "name": "Maury Damkroger",
+      "pos": "Fullback",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 47,
+      "name": "Jim Carstens",
+      "pos": "Fullback",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 48,
+      "name": "Bruce Hauge",
+      "pos": "Linebacker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 49,
+      "name": "Jon Strong",
+      "pos": "Linebacker",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 50,
+      "name": "Doug Jamail",
+      "pos": "Center",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 51,
+      "name": "Jim Branch",
+      "pos": "Linebacker",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 52,
+      "name": "Joe Duffy",
+      "pos": "Left Guard",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 53,
+      "name": "John Kinsel",
+      "pos": "Center",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 54,
+      "name": "Doug Dumler",
+      "pos": "Center",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 55,
+      "name": "Bill Janssen",
+      "pos": "Defensive Tackle",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 56,
+      "name": "John Pitts",
+      "pos": "Monster",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 57,
+      "name": "John Adkins",
+      "pos": "Defensive End",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 58,
+      "name": "John Hyland",
+      "pos": "Defensive End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 59,
+      "name": "Dennis Zanrosso",
+      "pos": "Center",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 61,
+      "name": "Bruce Weber",
+      "pos": "Left Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 62,
+      "name": "Mike Beran",
+      "pos": "Right Guard",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 63,
+      "name": "Joe Henderson",
+      "pos": "Right Guard",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 64,
+      "name": "Doug Johnson",
+      "pos": "Defensive End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 65,
+      "name": "Keith Wortman",
+      "pos": "Right Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 66,
+      "name": "Bob Pabis",
+      "pos": "Middle Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 67,
+      "name": "Dan Anderson",
+      "pos": "Right Guard",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 68,
+      "name": "Tom Robison",
+      "pos": "Defensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 69,
+      "name": "Kim McKinley",
+      "pos": "Defensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 70,
+      "name": "Marvin Crenshaw",
+      "pos": "Right Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 71,
+      "name": "Carl Johnson",
+      "pos": "Right Tackle",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 72,
+      "name": "Daryl White",
+      "pos": "Left Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 73,
+      "name": "Dan Lynch",
+      "pos": "Defensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 74,
+      "name": "Phil Righetti",
+      "pos": "Left Tackle",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 75,
+      "name": "Larry Jacobson",
+      "pos": "Defensive Tackle",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 76,
+      "name": "Bob Wolfe",
+      "pos": "Left Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 77,
+      "name": "Dick Rupert",
+      "pos": "Left Guard",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 78,
+      "name": "Al Austin",
+      "pos": "Right Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 79,
+      "name": "Rich Glover",
+      "pos": "Middle Guard",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 80,
+      "name": "Tim Lackovic",
+      "pos": "Split End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 81,
+      "name": "Willie Harper",
+      "pos": "Defensive End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 82,
+      "name": "Phil Harvey",
+      "pos": "Tight End",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 83,
+      "name": "Steve Wieser",
+      "pos": "Defensive End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 84,
+      "name": "Dale Didur",
+      "pos": "Split End",
+      "classYear": "Senior"
+    },
+    {
+      "jersey": 85,
+      "name": "Jerry List",
+      "pos": "Tight End",
+      "classYear": "Junior"
+    },
+    {
+      "jersey": 86,
+      "name": "Brent Longwell",
+      "pos": "Tight End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 87,
+      "name": "Greg Guibord",
+      "pos": "Defensive End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 88,
+      "name": "Max Linder",
+      "pos": "Split End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 89,
+      "name": "Frosty Anderson",
+      "pos": "Split End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 90,
+      "name": "John Dutton",
+      "pos": "Defensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 92,
+      "name": "Stan Hegener",
+      "pos": "Left Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 93,
+      "name": "Mark Doak",
+      "pos": "Nose Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 94,
+      "name": "Tom Deyke",
+      "pos": "Defensive Tackle",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 96,
+      "name": "Dennis Henrichs",
+      "pos": "Left Guard",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 98,
+      "name": "Jeff Hill",
+      "pos": "Split End",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 99,
+      "name": "Chris Nelson",
+      "pos": "Tight End",
+      "classYear": "Sophomore"
+    }
+  ]
+}

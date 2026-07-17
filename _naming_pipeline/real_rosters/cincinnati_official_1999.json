@@ -1,0 +1,362 @@
+{
+  "school": "CINCINNATI",
+  "season": 1999,
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf",
+  "players": [
+    {
+      "jersey": 24,
+      "name": "Blue Adams",
+      "pos": "CB"
+    },
+    {
+      "jersey": 93,
+      "name": "Derrick Adams",
+      "pos": "LB"
+    },
+    {
+      "jersey": 76,
+      "name": "Nick Arzsman",
+      "pos": "OG"
+    },
+    {
+      "jersey": 12,
+      "name": "David Bertucci",
+      "pos": "QB"
+    },
+    {
+      "jersey": 95,
+      "name": "DeMarcus Billings",
+      "pos": "DT"
+    },
+    {
+      "jersey": 89,
+      "name": "Doug randt",
+      "pos": "TE"
+    },
+    {
+      "jersey": 8,
+      "name": "Jeff Burrow",
+      "pos": "WR"
+    },
+    {
+      "jersey": 19,
+      "name": "Aaron Butler",
+      "pos": "FS"
+    },
+    {
+      "jersey": 39,
+      "name": "Lewis Carter",
+      "pos": "LB"
+    },
+    {
+      "jersey": 64,
+      "name": "Dave Catanzaro",
+      "pos": "C"
+    },
+    {
+      "jersey": 2,
+      "name": "Jason Collins-Baker",
+      "pos": "WR"
+    },
+    {
+      "jersey": 33,
+      "name": "Robert Cooper",
+      "pos": "RB"
+    },
+    {
+      "jersey": 17,
+      "name": "Ryan Cooper",
+      "pos": "QB"
+    },
+    {
+      "jersey": 23,
+      "name": "Copp Ql a",
+      "pos": "WR"
+    },
+    {
+      "jersey": 74,
+      "name": "Sean Cronin",
+      "pos": "DT"
+    },
+    {
+      "jersey": 44,
+      "name": "Kwesi Daniels",
+      "pos": "LB"
+    },
+    {
+      "jersey": 86,
+      "name": "Bryan Davis",
+      "pos": "TE"
+    },
+    {
+      "jersey": 69,
+      "name": "Cliff Dawson",
+      "pos": "C"
+    },
+    {
+      "jersey": 68,
+      "name": "Joe Dixon",
+      "pos": "OL"
+    },
+    {
+      "jersey": 72,
+      "name": "Kirt Doolin",
+      "pos": "OT"
+    },
+    {
+      "jersey": 80,
+      "name": "Reuben Dunbar",
+      "pos": "RB"
+    },
+    {
+      "jersey": 78,
+      "name": "Sedrick Edwards",
+      "pos": "OT"
+    },
+    {
+      "jersey": 56,
+      "name": "Willis Edwards",
+      "pos": "LB"
+    },
+    {
+      "jersey": 85,
+      "name": "Dante Elliott",
+      "pos": "DT"
+    },
+    {
+      "jersey": 48,
+      "name": "Troy Evans",
+      "pos": "LB"
+    },
+    {
+      "jersey": 26,
+      "name": "Ivan Fields",
+      "pos": "FS"
+    },
+    {
+      "jersey": 73,
+      "name": "Ted Forrest",
+      "pos": "OG"
+    },
+    {
+      "jersey": 10,
+      "name": "Bobby Fuller",
+      "pos": "CB"
+    },
+    {
+      "jersey": 37,
+      "name": "Lloyd G a rden",
+      "pos": "RB"
+    },
+    {
+      "jersey": 67,
+      "name": "Josh Gardner",
+      "pos": "OT"
+    },
+    {
+      "jersey": 4,
+      "name": "LaVar Glover",
+      "pos": "WR"
+    },
+    {
+      "jersey": 22,
+      "name": "DeJuan Gossett",
+      "pos": "LB"
+    },
+    {
+      "jersey": 46,
+      "name": "Chas Hall",
+      "pos": "LB"
+    },
+    {
+      "jersey": 58,
+      "name": "Joe Hamilton",
+      "pos": "DE"
+    },
+    {
+      "jersey": 38,
+      "name": "Joe Harrison",
+      "pos": "FB"
+    },
+    {
+      "jersey": 11,
+      "name": "Greg Hergott",
+      "pos": "QB"
+    },
+    {
+      "jersey": 82,
+      "name": "Nate Hice",
+      "pos": "TE"
+    },
+    {
+      "jersey": 87,
+      "name": "Ashley Hunt",
+      "pos": "TE"
+    },
+    {
+      "jersey": 52,
+      "name": "Eddie Johnson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 60,
+      "name": "Dewayne Johnston",
+      "pos": "OG"
+    },
+    {
+      "jersey": 13,
+      "name": "Joe Judge",
+      "pos": "K"
+    },
+    {
+      "jersey": 3,
+      "name": "Tye Keith",
+      "pos": "WR"
+    },
+    {
+      "jersey": 9,
+      "name": "Tinker Keck",
+      "pos": "FS"
+    },
+    {
+      "jersey": 7,
+      "name": "Deontey Ke nr",
+      "pos": "QB"
+    },
+    {
+      "jersey": 21,
+      "name": "Frank Lang",
+      "pos": "CB"
+    },
+    {
+      "jersey": 98,
+      "name": "Greg Lee",
+      "pos": "DE"
+    },
+    {
+      "jersey": 23,
+      "name": "Melvin Lewis",
+      "pos": "CB"
+    },
+    {
+      "jersey": 70,
+      "name": "Jason Lisek",
+      "pos": "OG"
+    },
+    {
+      "jersey": 77,
+      "name": "Mike Love",
+      "pos": "OT"
+    },
+    {
+      "jersey": 15,
+      "name": "Jason Mammarelli",
+      "pos": "K"
+    },
+    {
+      "jersey": 35,
+      "name": "P.J. Mays",
+      "pos": "FB"
+    },
+    {
+      "jersey": 90,
+      "name": "Mario Monds",
+      "pos": "DT"
+    },
+    {
+      "jersey": 84,
+      "name": "Jon Olinger",
+      "pos": "WR"
+    },
+    {
+      "jersey": 83,
+      "name": "Antwan Peek",
+      "pos": "LB"
+    },
+    {
+      "jersey": 97,
+      "name": "Ben Peining",
+      "pos": "DT"
+    },
+    {
+      "jersey": 99,
+      "name": "Darryl Ransom",
+      "pos": "DE"
+    },
+    {
+      "jersey": 55,
+      "name": "Detreik Reed",
+      "pos": "LB"
+    },
+    {
+      "jersey": 61,
+      "name": "Chris Rehfuss",
+      "pos": "OG"
+    },
+    {
+      "jersey": 50,
+      "name": "Doug Rosfeld",
+      "pos": "C"
+    },
+    {
+      "jersey": 36,
+      "name": "Freddy Smith",
+      "pos": "SS"
+    },
+    {
+      "jersey": 91,
+      "name": "Paul Stephens",
+      "pos": "DE"
+    },
+    {
+      "jersey": 34,
+      "name": "TaJuan Stoker",
+      "pos": "RB"
+    },
+    {
+      "jersey": 49,
+      "name": "a rtlon Sykes",
+      "pos": "FS"
+    },
+    {
+      "jersey": 25,
+      "name": "Isaac Thomas",
+      "pos": "LB"
+    },
+    {
+      "jersey": 94,
+      "name": "Kirk Thompson",
+      "pos": "DE"
+    },
+    {
+      "jersey": 53,
+      "name": "Chad Vordem Esche",
+      "pos": "LS"
+    },
+    {
+      "jersey": 81,
+      "name": "Tim Walker",
+      "pos": "WR"
+    },
+    {
+      "jersey": 71,
+      "name": "An cjy Wein li eimer",
+      "pos": "OT"
+    },
+    {
+      "jersey": 32,
+      "name": "Nathan Wize",
+      "pos": "RB"
+    },
+    {
+      "jersey": 54,
+      "name": "Dan Wortman",
+      "pos": "DT"
+    },
+    {
+      "jersey": 14,
+      "name": "Adam Wulfeck",
+      "pos": "P"
+    }
+  ]
+}

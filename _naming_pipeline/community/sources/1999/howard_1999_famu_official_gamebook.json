@@ -1,0 +1,12 @@
+{
+  "school": "HOWARD",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://static.famuathletics.com/custompages/stats/football/1999/howard.htm",
+  "sourceType": "Florida A&M Athletics official October 9, 1999 Florida A&M at Howard gamebook",
+  "evidenceRule": "The official final participation report prints Howard starters' jersey number, name, and position. Broad defensive labels are normalized only within their unambiguous family (LDE/RDE as DL, RDT/LDT as DL, OLB/MLB as LB). Initials-only source entries are excluded rather than expanded from a second source. Each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":84,"name":"Elijah Thurmon","pos":"WR"},{"jersey":74,"name":"Rashod Parks","pos":"LT"},{"jersey":75,"name":"Mpumi Masimini","pos":"LG"},{"jersey":76,"name":"Ayo Harrison","pos":"C"},{"jersey":63,"name":"Glen Vinson","pos":"RG"},{"jersey":70,"name":"Eddie Hooper","pos":"RT"},{"jersey":86,"name":"Gary Grant","pos":"TE"},{"jersey":3,"name":"Jevont Philpot","pos":"WR"},{"jersey":6,"name":"Bobby Townsend","pos":"QB"},{"jersey":43,"name":"Donovan Burton","pos":"FB"},
+    {"jersey":46,"name":"Rashad Jackson","pos":"LDE"},{"jersey":96,"name":"Douglas Miller","pos":"LDT"},{"jersey":91,"name":"Oby Arah","pos":"RDE"},{"jersey":59,"name":"Chris Boston","pos":"OLB"},{"jersey":53,"name":"Rhoan Hill","pos":"MLB"},{"jersey":45,"name":"Tracy White","pos":"OLB"},{"jersey":24,"name":"Alton Perkins","pos":"RCB"},{"jersey":32,"name":"Vontrae Long","pos":"FS"},{"jersey":8,"name":"Brian McDonald","pos":"SS"},{"jersey":23,"name":"Omar Evans","pos":"LCB"}
+  ]
+}

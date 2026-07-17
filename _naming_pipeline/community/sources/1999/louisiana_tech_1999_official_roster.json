@@ -1,0 +1,28 @@
+{
+  "school": "LA. TECH",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://latechsports.com/sports/football/stats/1999/florida-state/boxscore/1799; https://usctrojans.com/news/1999/11/22/football_closes_1999_season_friday",
+  "sourceType": "official-athletics-gamebook-and-depth-chart",
+  "applyMode": "supplemental-exact",
+  "evidenceRule": "Official 1999 Louisiana Tech game book plus official USC Athletics depth chart. Apply only direct rows whose jersey and normalized position family match a game slot; ambiguous depth-chart abbreviations are excluded.",
+  "players": [
+    {"jersey":13,"name":"Tim Rattay","pos":"QB"},
+    {"jersey":22,"name":"Bobby Ray Tell","pos":"TB"},
+    {"jersey":8,"name":"John Simon","pos":"TB"},
+    {"jersey":83,"name":"James Jordan","pos":"WR"},
+    {"jersey":81,"name":"Sean Cangelosi","pos":"WR"},
+    {"jersey":66,"name":"Joey Chustz","pos":"LT"},
+    {"jersey":79,"name":"Randy Richard","pos":"LG"},
+    {"jersey":62,"name":"Joey Morgan","pos":"LG"},
+    {"jersey":61,"name":"David St. Marie","pos":"C"},
+    {"jersey":65,"name":"Rob Koontz","pos":"RG"},
+    {"jersey":77,"name":"Robert Skapura","pos":"RT"},
+    {"jersey":96,"name":"Chris Willis","pos":"DT"},
+    {"jersey":99,"name":"Jerome King","pos":"DE"},
+    {"jersey":59,"name":"Desmond Nunnery","pos":"LB"},
+    {"jersey":27,"name":"Freddie Lewis","pos":"CB"},
+    {"jersey":29,"name":"Dewey Simpson","pos":"Rover"},
+    {"jersey":23,"name":"Clint Davis","pos":"FS"}
+  ]
+}

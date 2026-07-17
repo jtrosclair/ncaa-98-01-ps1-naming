@@ -1,0 +1,12 @@
+{
+  "school": "MINNESOTA",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://gophersports.com/sports/football/roster/1997",
+  "sourceType": "University of Minnesota Athletics official 1997 football roster",
+  "players": [
+    { "jersey": 26, "name": "Steve Kemph", "pos": "P", "classYear": "So." },
+    { "jersey": 58, "name": "Antoine Richard", "pos": "DT", "classYear": "Jr." }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "school": "NORTH TEXAS",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "rejected-cross-source",
+  "eligibility": "rejected",
+  "source": "https://static.lsusports.net/assets/docs/fb/99stats/ls02.htm | https://www.sports-reference.com/cfb/schools/north-texas/1999-roster.html | https://meangreensports.com/sports/football/schedule/1999",
+  "sourceType": "REJECTED: cross-source construction (not eligible for strict roster naming)",
+  "evidenceRule": "Rejected under the current rule: a player's jersey number and position must appear together in one qualifying source. This audit record is retained only to prevent reuse of the cross-source construction.",
+  "players": [
+    {"jersey": 18, "name": "Jason Attaway", "pos": "QB"},
+    {"jersey": 34, "name": "Ja'Quay Wilburn", "pos": "RB"},
+    {"jersey": 3, "name": "Michael Hickmon", "pos": "RB"},
+    {"jersey": 84, "name": "Ron Sterling", "pos": "TE"},
+    {"jersey": 52, "name": "Jeff Rodgers", "pos": "LB"},
+    {"jersey": 29, "name": "Jason Ball", "pos": "K"},
+    {"jersey": 24, "name": "John Baker", "pos": "P"}
+  ]
+}

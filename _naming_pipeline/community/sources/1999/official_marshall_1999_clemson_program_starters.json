@@ -1,0 +1,65 @@
+{
+  "school": "MARSHALL",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://open.clemson.edu/fball_prgms/258/",
+  "sourceType": "Clemson University Libraries contemporaneous 1999 game program",
+  "evidenceRule": "Each retained row is explicitly printed in the Marshall starter lineup with jersey number and role; no OCR-only or unlisted rows are used.",
+  "players": [
+    {
+      "jersey": 9,
+      "name": "Lanier Washington",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 38,
+      "name": "Gregg Kellett",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 63,
+      "name": "Mike Guilliams",
+      "pos": "Left Guard"
+    },
+    {
+      "jersey": 69,
+      "name": "Irv Dotson",
+      "pos": "Left Guard"
+    },
+    {
+      "jersey": 62,
+      "name": "Jason Starkey",
+      "pos": "Center"
+    },
+    {
+      "jersey": 72,
+      "name": "Jimmy Cabellos",
+      "pos": "Right Guard"
+    },
+    {
+      "jersey": 75,
+      "name": "Steve Sciullo",
+      "pos": "Right Tackle"
+    },
+    {
+      "jersey": 10,
+      "name": "Chad Pennington",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 22,
+      "name": "Doug Chapman",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 83,
+      "name": "James Williams",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 49,
+      "name": "Billy Malashevich",
+      "pos": "Place Kicker"
+    }
+  ]
+}

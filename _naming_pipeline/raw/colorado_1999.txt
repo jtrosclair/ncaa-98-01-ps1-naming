@@ -1,0 +1,109 @@
+1	Ben Kelly	Jr.	DB	Cleveland, Ohio
+2	Katie Hnida	Fr.	PK	Littleton, Colo.
+2	Marcus Stiggers	Sr.	WR	Dallas, Texas
+2	Damen Wheeler	Sr.	CB	Sacramento, Calif.
+3	Rashidi Barnes	Sr.	FS	Berkley, Calif.
+4	Mike Moschetti	Sr.	QB	LaMirada, Calif.
+4	Donald Strickland	Fr.	CB	San Francisco, Calif.
+5	Roman Hollowell	So.	WR	Denver, Colo.
+6	Scott Nemeth	So.	RB	Laguna Niguel, Calif.
+7	Jashon Sykes	So.	ILB	Los Angeles, Calif.
+8	Zac Colvin	Fr.	QB	San Antonio, Texas
+8	Mark Mariscal	Fr.	PK/P	Tallahassee, Fla.
+9	Jeremy Aldrich	Sr.	PK	Federal Heights, Colo.
+9	Taylor Barton	Fr.	QB	Portland, Ore.
+10	Dwayne Cherrington	Sr.	TB	Santa Ana, California
+12	Adam Bledsoe	Jr.	QB	Yakima, Wash.
+13	Erik Greenberg	Fr.	QB	Colorado Springs, Colo.
+13	Fred Jones	Sr.	OLB	San Diego, Calif.
+14	Cedric Cormier	So.	WR	Houston, Texas
+15	Eric McCready	Jr.	WR	Cherry Hills Village, Colo.
+16	Walker Fletcher	Fr.	QB	Orlando, Fla.
+16	Drew Wahlroos	Fr.	OLB	Poway, Calif.
+17	Medford Moorer	Fr.	DB	Los Angeles, Calif.
+17	Robert Toler	Sr.	WR	Long Beach, Calif.
+18	Matt Altman	Sr.	PK	Newton, Mass.
+18	Robbie Robinson	So.	SS	Oceanside, Calif.
+19	Javon Green	Jr.	WR	Inglewood, Calif.
+20	Phil Jackson	Fr.	DB	Colorado Springs, Colo.
+21	Albus Brooks	So.	SS/OLB	Claremont, Calif.
+21	Jason Cassidy	So.	WR	Aurora, Colo.
+22	Damion Barton	Jr.	TB	Corona, Calif.
+22	Derek Moore	So.	PK	Lakeland, Fla.
+23	Terrence Wood	So.	FS	Pacifica, Calif.
+25	Nate Wright	So.	CB	San Diego, Calif.
+26	Roderick Sneed	So.	CB	Cedar Hill, Texas
+27	Cortlen Johnson	So.	TB	St. Louis, Mo.
+28	Ryan Phillips	So.	TB	Barrington, Ill.
+28	Mike Twisselman	Fr.	P	Littleton, Colo.
+29	Leon Kiel	Fr.	FB	Denver, Colo.
+30	Robert Haas	So.	DE	Boulder, Colo.
+31	Judd Johns	Fr.	TB	Murfreesboro, Tenn.
+31	Michael Lewis	So.	DB	Richmond, Texas
+32	Marcus Moore	Fr.	TB	Westmont, Ill.
+32	Vince Reed	Fr.	TB	Yorba Linda, Calif.
+33	Brandon Drumm	Fr.	FB	Anchorage, Alaska
+34	Andy Peeke	So.	ILB	Rancho Palos Verdes, Calif.
+35	Ty Gregorak	Jr.	ILB	Spokane, Wash.
+36	A.J. Page	Sr.	FB	Loveland, Colo.
+37	Vince Mitchell	Fr.	FB	Aurora, Colo.
+38	Ryan Chiaverini	Sr.	DB	Corona, Calif.
+39	Jeff Flora	Fr.	OLB	Arvada, Colo.
+39	Robert Taylor	Jr.	WR	Raleigh, N.C.
+40	Thomas Louden	Sr.	DB	Colorado Springs, Colo.
+41	Jelani Bryant	Jr.	CB	Denver, Colo.
+42	Gabe Leonard	Sr.	FS	Iron Mountain, Mich.
+43	Joey Johnson	Fr.	LB	San Antonio, TX
+44	Beau Williams	Fr.	FB	Palo Alto, Calif.
+45	David Andrews	So.	DE/FB	Tucson, Ariz.
+46	Joe Merrill	Fr.	FB	Boulder, Colo.
+47	Nick Pietsch	Sr.	P	Seattle, Wash.
+48	Terrell Cade	Rs.	OLB	San Diego, Calif.
+48	Kory Mossoni	Fr.	ILB	Broomfield, Colo.
+49	Dylan Thorpe	Jr.	DB	Woodland Park, Colo.
+50	Brandon Keslar	So.	OL	Loveland, Colo.
+51	Tom Ashworth	Jr.	OT	Englewood, Colo.
+51	Adam Schoenbaum	Fr.	ILB	Clearwater, Fla.
+52	Luke Sittner	Fr.	ILB	Orvid, Colo.
+53	Joel Harris	Fr.	DT	Sugarland , Texas.
+55	Dryden Dunsmore	Fr.	LB	Parker, Colo.
+56	Aaron Killion	Fr.	ILB	Kingwood, Texas
+57	Gabe Oderberg	Fr.	DE	Denver, Colo.
+58	Ryan Johanningmeier	Sr.	OL	Louisville, Colo.
+59	Jason Allison	Fr.	LB	Longmont, Colo.
+60	Tony Camp	So.	OL	Mesa, Ariz.
+61	Ryan Magrum	Fr.	DE	Boulder, CO
+62	Chris Morgan	Sr.	OL	Killeen, Texas
+63	Scott Burg	So.	OL	Littleton, Colo.
+64	Martin Simmons	Sr.	OL	Lewisville, Texas
+65	Andre Gurode	So.	C	Houston, Texas
+66	Pete Friedrich	Fr.	DT	Stevens Point, Wis.
+68	Brian Keogh	Fr.	DL	Longmont, Colo.
+69	Karl Allis	Fr.	OL	Little Rock, Ark.
+71	Victor Rogers	So.	OL	Federal Way, Wash.
+72	Shane Cook	Sr.	OT	Lakewood, Colo.
+73	Kane Cullum	Sr.	OT	Tarzana, Calif.
+74	Ryan Gray	Fr.	OL	Laguna Niguel, Calif.
+75	Jordan Gehring	Fr.	OL	American Falls, Idaho.
+76	Brad Bedell	Sr.	OG	Arcadia, Calif.
+77	Justin Bates	Fr.	OT	Arvada, Colo.
+78	Jason Powell	Jr.	OL	Nashville, Tenn.
+80	Derek McCoy	Fr.	WR	Thornton, Colo.
+81	Jason Burianek	Fr.	WR	Boulder, Colo.
+82	Brady McDonnell	Jr.	DE	Quinn, S.D.
+82	John Minardi	So.	WR	Laguna Niguel, Calif.
+83	Daniel Gonzales	Fr.	WR	Grand Junction, Colo.
+84	Jake Jones	Fr.	TE	Yucaipa, Calif.
+85	John Donahoe	Fr.	WR	Rancho Santa Fe, Calif.
+85	Josh Foster	Fr.	DT	Acton, Calif.
+86	Brody Heffner-Liddiard	Sr.	TE/FB	Del Mar, Calif.
+88	Miles Koon	So.	TE	Flower Mound, Texas
+89	Daniel Graham	So.	TE	Denver, Colo.
+91	Lindsay Conley	So.	OLB	Manitou Springs, Colo.
+92	Taylor Ryan	Fr.	DE	Highlands Ranch , Colo.
+94	Sean Jarne	Jr.	DT	Yorba Linda, Calif.
+95	Sam Taulealea	Fr.	DT	Aiea, Hawaii
+96	James Weingardt	Fr.	OLB	Broomfield, Colo.
+97	Justin Bannan	So.	DT	Fair Oaks, Calif.
+98	Jesse Warren	Sr.	DT	Dallas, Texas
+99	Tyler Brayton	Fr.	DE	Pasco, Wash.

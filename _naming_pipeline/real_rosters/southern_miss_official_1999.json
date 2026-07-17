@@ -1,0 +1,437 @@
+{
+  "school": "SOUTHERN MISS",
+  "season": 1999,
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf",
+  "players": [
+    {
+      "jersey": 8,
+      "name": "Brian Balazik",
+      "pos": "QB"
+    },
+    {
+      "jersey": 36,
+      "name": "Patrick Barker",
+      "pos": "TE"
+    },
+    {
+      "jersey": 20,
+      "name": "Leo Barnes",
+      "pos": "DB"
+    },
+    {
+      "jersey": 19,
+      "name": "Phillip Belchar",
+      "pos": "DB"
+    },
+    {
+      "jersey": 79,
+      "name": "Brian F. Bell",
+      "pos": "OL"
+    },
+    {
+      "jersey": 46,
+      "name": "Royal Bell",
+      "pos": "LB"
+    },
+    {
+      "jersey": 70,
+      "name": "Shederick Blackmon",
+      "pos": "OL"
+    },
+    {
+      "jersey": 40,
+      "name": "Kevin Blanks",
+      "pos": "TE"
+    },
+    {
+      "jersey": 50,
+      "name": "Mark Bonis",
+      "pos": "LB"
+    },
+    {
+      "jersey": 34,
+      "name": "Steve B QUNLJ rcL",
+      "pos": "WR"
+    },
+    {
+      "jersey": 47,
+      "name": "Marvin Brown",
+      "pos": "BAN"
+    },
+    {
+      "jersey": 12,
+      "name": "Daryon Brutley",
+      "pos": "DB"
+    },
+    {
+      "jersey": 66,
+      "name": "Tre' Chambers",
+      "pos": "OL"
+    },
+    {
+      "jersey": 39,
+      "name": "f ho ny man",
+      "pos": "LB"
+    },
+    {
+      "jersey": 58,
+      "name": "Scott Croley",
+      "pos": "OS"
+    },
+    {
+      "jersey": 38,
+      "name": "Matt Daniel",
+      "pos": "WR"
+    },
+    {
+      "jersey": 84,
+      "name": "Orlando Dantzle",
+      "pos": "TE"
+    },
+    {
+      "jersey": 7,
+      "name": "Cable Davis",
+      "pos": "QB"
+    },
+    {
+      "jersey": 35,
+      "name": "Sean Donnelly",
+      "pos": "DB"
+    },
+    {
+      "jersey": 92,
+      "name": "Travis Dorsey",
+      "pos": "DL"
+    },
+    {
+      "jersey": 27,
+      "name": "Jackie Duncan",
+      "pos": "RB"
+    },
+    {
+      "jersey": 63,
+      "name": "Dennis Evans",
+      "pos": "OL"
+    },
+    {
+      "jersey": 1,
+      "name": "JohnlToyd",
+      "pos": "WR"
+    },
+    {
+      "jersey": 81,
+      "name": "Dannye Fowler",
+      "pos": "WR"
+    },
+    {
+      "jersey": 35,
+      "name": "Brandon Francis",
+      "pos": "RB"
+    },
+    {
+      "jersey": 11,
+      "name": "Sherrod Gideon",
+      "pos": "WR"
+    },
+    {
+      "jersey": 68,
+      "name": "Nathan Grace",
+      "pos": "OL"
+    },
+    {
+      "jersey": 39,
+      "name": "Kwantrell Green",
+      "pos": "WR"
+    },
+    {
+      "jersey": 15,
+      "name": "Josh Gulley",
+      "pos": "QB/WR"
+    },
+    {
+      "jersey": 82,
+      "name": "LeRoy Handy",
+      "pos": "WR"
+    },
+    {
+      "jersey": 37,
+      "name": "Brant Hanna",
+      "pos": "K"
+    },
+    {
+      "jersey": 23,
+      "name": "Mark Haulman",
+      "pos": "K"
+    },
+    {
+      "jersey": 57,
+      "name": "Jimmy Holloway",
+      "pos": "LB"
+    },
+    {
+      "jersey": 17,
+      "name": "Wendell Holmes",
+      "pos": "DB"
+    },
+    {
+      "jersey": 38,
+      "name": "Zaid Houston",
+      "pos": "LB"
+    },
+    {
+      "jersey": 16,
+      "name": "Ben Jernigan",
+      "pos": "QB"
+    },
+    {
+      "jersey": 75,
+      "name": "Jason Jimenez",
+      "pos": "OL"
+    },
+    {
+      "jersey": 20,
+      "name": "Rodric Johnson",
+      "pos": "RB"
+    },
+    {
+      "jersey": 94,
+      "name": "Will Johnson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 21,
+      "name": "Jeff Klibert",
+      "pos": "K"
+    },
+    {
+      "jersey": 67,
+      "name": "Zeb Landers",
+      "pos": "OL"
+    },
+    {
+      "jersey": 48,
+      "name": "Chris Langston",
+      "pos": "LB"
+    },
+    {
+      "jersey": 26,
+      "name": "Cornelius Lassie",
+      "pos": "RB"
+    },
+    {
+      "jersey": 60,
+      "name": "Samuel Mayo",
+      "pos": "OL"
+    },
+    {
+      "jersey": 2,
+      "name": "Dameon McCray",
+      "pos": "DB"
+    },
+    {
+      "jersey": 33,
+      "name": "Patrick McCrory",
+      "pos": "OS"
+    },
+    {
+      "jersey": 88,
+      "name": "Buck Miciotto",
+      "pos": "TE"
+    },
+    {
+      "jersey": 23,
+      "name": "Charles Montgomery",
+      "pos": "DB"
+    },
+    {
+      "jersey": 21,
+      "name": "Keon Moore",
+      "pos": "DB"
+    },
+    {
+      "jersey": 28,
+      "name": "Joseph Mukes",
+      "pos": "RB"
+    },
+    {
+      "jersey": 93,
+      "name": "Gerald Mumford",
+      "pos": "DL"
+    },
+    {
+      "jersey": 32,
+      "name": "Kelby Nance",
+      "pos": "RB"
+    },
+    {
+      "jersey": 43,
+      "name": "Derrick Nix",
+      "pos": "RB"
+    },
+    {
+      "jersey": 98,
+      "name": "John Nix",
+      "pos": "DL"
+    },
+    {
+      "jersey": 24,
+      "name": "Terrance Parrish",
+      "pos": "DB"
+    },
+    {
+      "jersey": 3,
+      "name": "Joey Pinkston",
+      "pos": "DB"
+    },
+    {
+      "jersey": 80,
+      "name": "rocid Pinkston",
+      "pos": "WR"
+    },
+    {
+      "jersey": 18,
+      "name": "Jamie Purser",
+      "pos": "P"
+    },
+    {
+      "jersey": 72,
+      "name": "Dan Reber",
+      "pos": "OL"
+    },
+    {
+      "jersey": 29,
+      "name": "Bryan Reeves",
+      "pos": "K"
+    },
+    {
+      "jersey": 14,
+      "name": "George Sanders",
+      "pos": "DB"
+    },
+    {
+      "jersey": 96,
+      "name": "Cedric Scott",
+      "pos": "DL"
+    },
+    {
+      "jersey": 78,
+      "name": "DeQuincy Scott",
+      "pos": "DL"
+    },
+    {
+      "jersey": 41,
+      "name": "Deric Scott",
+      "pos": "DL"
+    },
+    {
+      "jersey": 40,
+      "name": "me Scott",
+      "pos": "BAN"
+    },
+    {
+      "jersey": 34,
+      "name": "T.J Slaughter",
+      "pos": "LB"
+    },
+    {
+      "jersey": 90,
+      "name": "Daleroy Stewart",
+      "pos": "DL"
+    },
+    {
+      "jersey": 43,
+      "name": "Bon Suarez",
+      "pos": "BAN"
+    },
+    {
+      "jersey": 97,
+      "name": "Adalius Thomas",
+      "pos": "BAN"
+    },
+    {
+      "jersey": 86,
+      "name": "Kevin Thompson",
+      "pos": "WR"
+    },
+    {
+      "jersey": 25,
+      "name": "Taqua Thrasher",
+      "pos": "WR"
+    },
+    {
+      "jersey": 16,
+      "name": "Ty Trahan",
+      "pos": "LB"
+    },
+    {
+      "jersey": 76,
+      "name": "Torrin Tucker",
+      "pos": "OL"
+    },
+    {
+      "jersey": 10,
+      "name": "Larry Turner",
+      "pos": "DB"
+    },
+    {
+      "jersey": 14,
+      "name": "Matt Turner",
+      "pos": "WR"
+    },
+    {
+      "jersey": 95,
+      "name": "Paul Ulrich",
+      "pos": "DL"
+    },
+    {
+      "jersey": 30,
+      "name": "Don Urquhart",
+      "pos": "K"
+    },
+    {
+      "jersey": 31,
+      "name": "Kyle Vanderford",
+      "pos": "K"
+    },
+    {
+      "jersey": 51,
+      "name": "Chris Vaughn",
+      "pos": "LB"
+    },
+    {
+      "jersey": 22,
+      "name": "Brandon Veit",
+      "pos": "DB"
+    },
+    {
+      "jersey": 31,
+      "name": "David Verdell",
+      "pos": "DB"
+    },
+    {
+      "jersey": 49,
+      "name": "Michael Villalonga",
+      "pos": "RB"
+    },
+    {
+      "jersey": 9,
+      "name": "Chad Williams",
+      "pos": "DB"
+    },
+    {
+      "jersey": 56,
+      "name": "James Williams",
+      "pos": "LB"
+    },
+    {
+      "jersey": 91,
+      "name": "Roamie Williams",
+      "pos": "DL"
+    },
+    {
+      "jersey": 29,
+      "name": "Corey Yates",
+      "pos": "DB"
+    }
+  ]
+}

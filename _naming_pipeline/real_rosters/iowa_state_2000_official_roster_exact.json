@@ -1,0 +1,24 @@
+{
+  "school": "IOWA STATE",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://cyclones.com/sports/football/roster/2000?path=football",
+  "sourceType": "Iowa State Athletics official 2000 roster",
+  "players": [
+    { "jersey": 20, "name": "Michael Wagner", "pos": "RB" },
+    { "jersey": 42, "name": "Frank Garcia", "pos": "FB" },
+    { "jersey": 67, "name": "Cory Hannen", "pos": "OL" },
+    { "jersey": 69, "name": "Scott Rickard", "pos": "OL" },
+    { "jersey": 63, "name": "Ben Bruns", "pos": "OL" },
+    { "jersey": 68, "name": "Zach Butler", "pos": "OL" },
+    { "jersey": 77, "name": "Brian Donahue", "pos": "OL" },
+    { "jersey": 65, "name": "Bob Montgomery", "pos": "OL" },
+    { "jersey": 55, "name": "Jared Bucksa", "pos": "OL" },
+    { "jersey": 90, "name": "Casey Shelton", "pos": "DE" },
+    { "jersey": 88, "name": "Erron Matthews", "pos": "DL" },
+    { "jersey": 46, "name": "Matt Word", "pos": "LB" },
+    { "jersey": 56, "name": "Tyrone Tucker", "pos": "LB" },
+    { "jersey": 8, "name": "Jamarcus Powers", "pos": "DB" }
+  ]
+}

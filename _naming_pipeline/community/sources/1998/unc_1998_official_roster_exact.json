@@ -1,0 +1,24 @@
+{
+  "school": "UNC",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://goheels.com/sports/football/roster/1998",
+  "sourceType": "University of North Carolina Athletics official 1998 football roster",
+  "players": [
+    { "jersey": 80, "name": "Joey Walters", "pos": "Tight End", "classYear": "Jr." },
+    { "jersey": 56, "name": "Joe Ellison", "pos": "Offensive Guard", "classYear": "Jr." },
+    { "jersey": 92, "name": "Ricco McCain", "pos": "Defensive Tackle", "classYear": "Jr." },
+    { "jersey": 95, "name": "Joey Evans", "pos": "Defensive End", "classYear": "Fr." },
+    { "jersey": 96, "name": "Russell Davis", "pos": "Defensive Tackle", "classYear": "Sr." },
+    { "jersey": 17, "name": "Greg King", "pos": "Defensive Back", "classYear": "So." },
+    { "jersey": 11, "name": "Anthony Anderson", "pos": "Cornerback", "classYear": "Fr." },
+    { "jersey": 30, "name": "David Thornton", "pos": "Safety", "classYear": "So." },
+    { "jersey": 3, "name": "Bosley Allen", "pos": "Wide Receiver", "classYear": "Fr." },
+    { "jersey": 73, "name": "James Wagstaff", "pos": "Offensive Tackle", "classYear": "So." },
+    { "jersey": 70, "name": "Louis Marchetti", "pos": "Offensive Tackle", "classYear": "Jr." },
+    { "jersey": 67, "name": "Jon Hall", "pos": "Offensive Guard", "classYear": "Jr." },
+    { "jersey": 26, "name": "Quinton Savage", "pos": "Safety", "classYear": "So." },
+    { "jersey": 28, "name": "Billy-Dee Greenwood", "pos": "Safety", "classYear": "Fr." }
+  ]
+}

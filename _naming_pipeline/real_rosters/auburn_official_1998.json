@@ -1,0 +1,487 @@
+{
+  "school": "AUBURN",
+  "season": 1998,
+  "source": "https://auburntigers.com/sports/football/roster/1998",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Demontray Carter",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 2,
+      "name": "Reggie Worthy",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 3,
+      "name": "Rusty Williams",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 4,
+      "name": "Jason Bray",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 5,
+      "name": "Karsten Bailey",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 6,
+      "name": "Ryan Taylor",
+      "pos": "Outside Linebacker"
+    },
+    {
+      "jersey": 8,
+      "name": "Errick Lowe",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 9,
+      "name": "Jeff Klein",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 10,
+      "name": "Rodney Crayton",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 12,
+      "name": "Meiko Collier",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 13,
+      "name": "Antwoine Nolan",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 14,
+      "name": "Ben Leard",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 14,
+      "name": "David McGill",
+      "pos": "Defensive Back"
+    },
+    {
+      "jersey": 15,
+      "name": "Clifton Robinson",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 16,
+      "name": "Gabe Gross",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 17,
+      "name": "Markeith Cooper",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 18,
+      "name": "Ryan Hooker",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 19,
+      "name": "Joe Whitt",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 20,
+      "name": "Damon Duval",
+      "pos": "Place Kicker/Punter"
+    },
+    {
+      "jersey": 21,
+      "name": "Michael Burks",
+      "pos": "Running Back"
+    },
+    {
+      "jersey": 21,
+      "name": "Dustin Byrd",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 22,
+      "name": "Rodney Daniels",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 23,
+      "name": "Don Page",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 24,
+      "name": "Larry Casher",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 25,
+      "name": "Damien Postell",
+      "pos": "Running Back"
+    },
+    {
+      "jersey": 26,
+      "name": "Mario Bynes",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 27,
+      "name": "Andrew Chambers",
+      "pos": "Place Kicker"
+    },
+    {
+      "jersey": 27,
+      "name": "Brad Ware",
+      "pos": "Free Safety"
+    },
+    {
+      "jersey": 29,
+      "name": "Tim Carter",
+      "pos": "Defensive Back"
+    },
+    {
+      "jersey": 30,
+      "name": "Courtney Rose",
+      "pos": "Strong Safety"
+    },
+    {
+      "jersey": 31,
+      "name": "Rob Pate",
+      "pos": "Strong Safety"
+    },
+    {
+      "jersey": 32,
+      "name": "Adlai Trone",
+      "pos": "Free Safety"
+    },
+    {
+      "jersey": 33,
+      "name": "Robert Bironas",
+      "pos": "Place Kicker"
+    },
+    {
+      "jersey": 35,
+      "name": "Jeremy Zills",
+      "pos": "Punter/Holder"
+    },
+    {
+      "jersey": 36,
+      "name": "Kenny Kelly",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 37,
+      "name": "Rashaud Walker",
+      "pos": "Defensive Back"
+    },
+    {
+      "jersey": 38,
+      "name": "Roman Nelsen",
+      "pos": "Fullback"
+    },
+    {
+      "jersey": 39,
+      "name": "Roderick Chambers",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 40,
+      "name": "Cencade Pennington",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 41,
+      "name": "Tavarreus Pounds",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 42,
+      "name": "Whit Smith",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 44,
+      "name": "Heath Evans",
+      "pos": "Fullback"
+    },
+    {
+      "jersey": 45,
+      "name": "Curtis Lee",
+      "pos": "Running Back"
+    },
+    {
+      "jersey": 46,
+      "name": "Cardova Hall",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 46,
+      "name": "Brandon Reed",
+      "pos": "Defensive Back"
+    },
+    {
+      "jersey": 47,
+      "name": "Michael Lindsey",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 48,
+      "name": "Tellie Embery",
+      "pos": "Fullback"
+    },
+    {
+      "jersey": 49,
+      "name": "Lorenzo Diamond",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 50,
+      "name": "Shawn Shaw",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 51,
+      "name": "James Callier",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 52,
+      "name": "Mark Brown",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 53,
+      "name": "Alex McRee",
+      "pos": "Snapper"
+    },
+    {
+      "jersey": 54,
+      "name": "Haven Fields",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 55,
+      "name": "Ben Nowland",
+      "pos": "Offensive Line"
+    },
+    {
+      "jersey": 56,
+      "name": "Manning Sumner",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 57,
+      "name": "Karl Lavine",
+      "pos": "Center"
+    },
+    {
+      "jersey": 58,
+      "name": "Nathan Gardner",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 59,
+      "name": "Dave Beasley",
+      "pos": "Outside Linebacker"
+    },
+    {
+      "jersey": 60,
+      "name": "Roderick Jones",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 61,
+      "name": "Cole Cubelic",
+      "pos": "Center"
+    },
+    {
+      "jersey": 62,
+      "name": "Brent Turner",
+      "pos": "Snapper"
+    },
+    {
+      "jersey": 63,
+      "name": "Larkin Deason",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 64,
+      "name": "Tim Castro",
+      "pos": "Offensive Tackle"
+    },
+    {
+      "jersey": 65,
+      "name": "Kendall Mack",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 66,
+      "name": "Brandon Taylor",
+      "pos": "Offensive Tackle"
+    },
+    {
+      "jersey": 67,
+      "name": "Marcus Autry",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 69,
+      "name": "DeMarcus Curry",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 70,
+      "name": "Anthony Van Deusen",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 71,
+      "name": "Colin Sears",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 72,
+      "name": "Jeremy Toungett",
+      "pos": "Offensive Tackle"
+    },
+    {
+      "jersey": 73,
+      "name": "Kendall Simmons",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 74,
+      "name": "Hart McGarry",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 75,
+      "name": "T.J. Meers",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 76,
+      "name": "Jeff Dunlap",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 77,
+      "name": "T.J. Dunigan",
+      "pos": "Center"
+    },
+    {
+      "jersey": 78,
+      "name": "Jeno James",
+      "pos": "Offensive Tackle"
+    },
+    {
+      "jersey": 79,
+      "name": "Mike Pucillo",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 80,
+      "name": "Jack Schwieger",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 81,
+      "name": "Derek Caldwell",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 82,
+      "name": "Marcus Washington",
+      "pos": "Outside Linebacker"
+    },
+    {
+      "jersey": 83,
+      "name": "Shawn Bushong",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 84,
+      "name": "Willie Northern",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 85,
+      "name": "Brian Parchinski",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 86,
+      "name": "Quinton Reese",
+      "pos": "Outside Linebacker"
+    },
+    {
+      "jersey": 87,
+      "name": "Brad Bourne",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 89,
+      "name": "Reid Tankersley",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 90,
+      "name": "Ezell Powell",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 91,
+      "name": "Charles Dorsey",
+      "pos": "Nose Tackle"
+    },
+    {
+      "jersey": 92,
+      "name": "Robert Malone",
+      "pos": "Defensive Line"
+    },
+    {
+      "jersey": 93,
+      "name": "Josh Weldon",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 94,
+      "name": "Davern Williams",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 95,
+      "name": "Leonardo Carson",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 96,
+      "name": "Jimmy Brumbaugh",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 97,
+      "name": "Brent Mueller",
+      "pos": "Nose Tackle"
+    },
+    {
+      "jersey": 98,
+      "name": "Jeremy Banks",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 99,
+      "name": "Derek Magwood",
+      "pos": "Defensive Line"
+    }
+  ]
+}

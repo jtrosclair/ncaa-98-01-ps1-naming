@@ -1,0 +1,11 @@
+{
+  "school": "COLORADO STATE",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://1998.ramline.com/sports/football/1997/roster.html",
+  "sourceType": "contemporaneous Colorado State football numerical roster archive (RamLine)",
+  "players": [
+    { "jersey": 74, "name": "DeVaughn Hawkins", "pos": "DT" }
+  ]
+}

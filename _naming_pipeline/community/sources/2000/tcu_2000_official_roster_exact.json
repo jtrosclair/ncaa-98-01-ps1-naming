@@ -1,0 +1,19 @@
+{
+  "school": "TCU",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://gofrogs.com/sports/football/roster/2000",
+  "sourceType": "TCU Athletics official numerical roster",
+  "players": [
+    { "jersey": 52, "name": "Michael Keathley", "pos": "T" },
+    { "jersey": 70, "name": "J.T. Aughinbaugh", "pos": "T" },
+    { "jersey": 78, "name": "Victor Payne", "pos": "G" },
+    { "jersey": 63, "name": "Brady Barrick", "pos": "G" },
+    { "jersey": 53, "name": "Shane Ladewig", "pos": "G" },
+    { "jersey": 72, "name": "Jeff Millican", "pos": "G" },
+    { "jersey": 68, "name": "Josh Harbuck", "pos": "T" },
+    { "jersey": 61, "name": "David Bobo", "pos": "T" },
+    { "jersey": 73, "name": "Jamal Powell", "pos": "G" }
+  ]
+}

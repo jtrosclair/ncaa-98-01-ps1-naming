@@ -1,0 +1,15 @@
+{
+  "school": "IDAHO",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "rejected-cross-source",
+  "eligibility": "rejected",
+  "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/govandals.com/documents/2026/5/16/Football_Record_Book_2026__GOOD__88_.pdf | https://wsucougars.com/news/1999/9/18/207859963",
+  "sourceType": "REJECTED: cross-source construction (not eligible for strict roster naming)",
+  "evidenceRule": "Rejected under the current rule: a player's jersey number and position must appear together in one qualifying source. This audit record is retained only to prevent reuse of the cross-source construction.",
+  "players": [
+    {"jersey": 10, "name": "Bryson Gardner", "pos": "SS"},
+    {"jersey": 38, "name": "Chris Nofoaiga", "pos": "LB"},
+    {"jersey": 98, "name": "Mao Tosi", "pos": "DT"}
+  ]
+}

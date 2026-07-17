@@ -1,0 +1,326 @@
+{
+  "school": "GEORGIA TECH",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/2000-georgia-tech-yellow-jackets-356/roster/2000",
+  "players": [
+    {
+      "jersey": 47,
+      "name": "Brian Albanese",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 39,
+      "name": "Shannon Ashmon",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 8,
+      "name": "Brett Basquin",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 43,
+      "name": "Ather Brown",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 40,
+      "name": "Dan Burnett",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 35,
+      "name": "Joe Burns",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "Kelly Campbell",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 1,
+      "name": "Jamara Clark",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 99,
+      "name": "Ira Claxton",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 97,
+      "name": "Felipe Claybrooks",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 4,
+      "name": "Cory Collins",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 90,
+      "name": "Bryan Corhen",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 23,
+      "name": "Jonathan Cox",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 5,
+      "name": "Nate Curry",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 30,
+      "name": "Dan Dyke",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 59,
+      "name": "Matthew Etheridge",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 2,
+      "name": "Sidney Ford",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 89,
+      "name": "J.P. Foschi",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 54,
+      "name": "Keyaron Fox",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 55,
+      "name": "Greg Gathers",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 3,
+      "name": "Will Glover",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 11,
+      "name": "George Godsey",
+      "pos": "QB",
+      "classYear": null
+    },
+    {
+      "jersey": 32,
+      "name": "Sean Gregory",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 6,
+      "name": "Jermaine Hatch",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 84,
+      "name": "Will Heller",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 29,
+      "name": "Marvious Hester",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 24,
+      "name": "Tony Hollings",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 96,
+      "name": "Gary Johnson",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 48,
+      "name": "Chris Koncul",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 71,
+      "name": "Reggie Koon",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 52,
+      "name": "Anthony Lawston",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 88,
+      "name": "Brian Lee",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 87,
+      "name": "Luke Manget",
+      "pos": "K",
+      "classYear": null
+    },
+    {
+      "jersey": 80,
+      "name": "Russell Matvay",
+      "pos": "TE",
+      "classYear": null
+    },
+    {
+      "jersey": 18,
+      "name": "Richard McCabe",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 48,
+      "name": "Matt Miller",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 45,
+      "name": "Ross Mitchell",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 20,
+      "name": "Chris Morehouse",
+      "pos": "P",
+      "classYear": null
+    },
+    {
+      "jersey": 27,
+      "name": "Jeremy Muyres",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 7,
+      "name": "Jon Muyres",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 41,
+      "name": "Kelley Rhino",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 93,
+      "name": "Tony Robinson",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 38,
+      "name": "Nick Rogers",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 51,
+      "name": "Daryl Smith",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 21,
+      "name": "Jonathan Smith",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 53,
+      "name": "Alex Tetterton",
+      "pos": "OL",
+      "classYear": null
+    },
+    {
+      "jersey": 25,
+      "name": "Troy Tolbert",
+      "pos": "DB",
+      "classYear": null
+    },
+    {
+      "jersey": 9,
+      "name": "Kerry Watkins",
+      "pos": "WR",
+      "classYear": null
+    },
+    {
+      "jersey": 98,
+      "name": "Merrix Watson",
+      "pos": null,
+      "classYear": null
+    },
+    {
+      "jersey": 47,
+      "name": "Ed Wilder",
+      "pos": "RB",
+      "classYear": null
+    },
+    {
+      "jersey": 42,
+      "name": "Recardo Wimbush",
+      "pos": "LB",
+      "classYear": null
+    },
+    {
+      "jersey": 58,
+      "name": "Fred Wright",
+      "pos": "DL",
+      "classYear": null
+    },
+    {
+      "jersey": 33,
+      "name": "Chris Young",
+      "pos": "DB",
+      "classYear": null
+    }
+  ]
+}

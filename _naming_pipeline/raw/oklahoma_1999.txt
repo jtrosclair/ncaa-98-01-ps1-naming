@@ -1,0 +1,89 @@
+1	Jackson, Jarrail	SR	WR	5-9	195	Houston, TX	Yates
+2	Woods, Mike	SR	CB	5-10	188	Del City, OK	Del City
+4	Woods, Pee Wee	SR	CB	5-8	178	Fork Union, VA	Fork Union Academy
+6	Mayhew, Matt	SO	DB	5-11	191	Midwest City, OK	Midwest City
+7	Thornton, Mike (C)	SR	RB	5-5	187	Dallas, TX	
+8	Daniels, Brandon	SR	WR/RB	5-10	207	Ada, OK	Ada
+9	Balous, Johnnie	SR	RB	6-1	230	Corsicana, TX	
+10	Marshall, Torrance	JR	LB	6-3	240	Miami, FL	Sunset/Kemper Mililtary Academy
+11	Jones, Ontei	JR	SS	5-9	191	Homestead, FL	Sunset
+12	Fagan, Curtis	FR	WR	5-11	184	Katy, TX	Mayde Creek
+13	Mackey, Damian	FR	WR	5-11	186	Union City, CA	James Logan
+14	Connor, John	FR	FS	6-0	205	Columbus, TX	Columbus
+14	Heupel, Josh (C)	JR	QB	6-2	205	Aberdeen, SD	Central
+14	Jackson, Michael	JR	WR	6-1	185	Idabel, OK	Idabel
+15	Duncan, Tim	SO	PK	6-1	195	Clinton, OK	Clinton
+15	Thatcher, J.T.	JR	DB	6-0	211	Norman, OK	Norman
+16	Fletcher, Patrick	JR	QB	5-10	167	Norman, OK	Norman
+16	Peters, Tony	SO	LB	5-11	234	Sapulpa, OK	Tulsa McClain
+17	Woolfolk, Andre	FR	WR	6-1	184	Denver, CO	Thomas Jefferson
+18	Johnson, Darryl	FR	DB	5-9	180	Tulsa, OK	Bishop Kelly
+18	Joseph, Jason	SR	SS	5-10	199	Miami, FL	
+20	Calmus, Rocky	SO	LB	6-3	233	Tulsa, OK	Jenks
+21	Hunt, Jay	FR	RB	5-11	206	Midwest City, OK	Carl Albert
+22	Griffin, Quentin	FR	RB	5-10	175	Aldine, TX	Nimitz
+24	Scott, Marcus	FR	DB	5-10	185	Orange, TX	Orange
+24	Skinner, Reggie	SR	RB	5-8	202	Claremore, OK	
+25	Peters, Stanley	SO	RB	5-8	175	Pauls Valley, OK	Pauls Valley
+26	McKissic, Dwight	SO	RB	5-10	216	Arlington, TX	Martin
+28	Bartee, William	SR	DB	6-1	200	Daytona Beach, FL	
+30	Norman, Josh	SO	RB	6-2	234	Midland, TX	Lee
+31	Shoulders, Marvin	JR	DB	5-10	180	Lawton, OK	MacArthur
+32	Kincannon, Ty	FR	DB	6-2	205	Moore, OK	Moore
+35	Littrell, Seth	JR	RB	5-10	223	Muskogee, OK	Muskogee
+37	Babb, Brandon	SO	LB	6-2	210	Ada, OK	Ada
+38	Kuhn, Buster	JR	RB	5-8	191	Coldwater, KS	Coldwater
+38	Williams, Roy	FR	DB	6-0	215	Union City, CA	James Logan
+42	Davis, Anthony	SR	LB	6-0	218	El Reno, OK	
+42	Reeves, Matt	SR	K	5-9	193	Grove, OK	
+43	Jackson, Brent	SO	DB	5-9	190	Santa Monica, CA	
+44	Ousley, Scott	JR	LB	6-1	229	Seminole, OK	Seminole
+45	Rideaux, Rodney (C)	SR	FS	6-1	197	Midwest City, OK	Midwest City
+46	Brewer, Bart	JR	WR	6-0	194	Edmond, OK	Sante Fe
+46	Moore, Brandon	JR	LB	6-1	223	Freeport, NY	Baldwin
+47	Spence, Armand	JR	LB	6-0	237	St. Louis, MO	Christian Brothers
+48	Jones, Sedric	SR	DL	6-2	254	Altus, OK	Altus
+50	Muhammad, Gregg/Greg	SO	DL	5-11	254	Dallas, TX	Carter
+51	Steffen, Roger	JR	LB	6-1	223	El Reno, OK	El Reno
+52	Reynolds, Tanner	FR	LB	6-1	243	Chickasha, OK	Chickasha
+55	Dunlaney/Dulaney, Michael	SO	LB	6-1	229	Turpin, OK	Turpin
+56	Pryor, Brandon	FR	LB	5-11	236	Denver, CO	Thomas Jefferson
+58	Simpson, Nick	SO	LB	6-0	210	Houston, TX	M.B. Smiley
+59	Burcham, Stephen	JR	OL	6-2	268	Mustang, OK	Mustang
+60	O'Neal, Matt (C)	SR	OL	6-3	266	San Marcos, CA	
+62	Ozumba, Chike	FR	DL	6-4	253	Houston, TX	Washington
+62	Ridenour, Jay	FR	OL	5-11	293	Turpin, OK	Turpin
+63	Bronson, Jason	JR	OL	6-3	272	Moore, OK	Westmoore
+64	Allen, Ryan	SR	OL	6-2	247	Enid, OK	Enid
+65	Mathis, Will	SO	OL	6-5	308	Jacksboro, TX	Jacksboro
+66	Travis, Reese	JR	OL	6-1	261	Midwest City, OK	
+67	Panter, Ben	SO	SN	5-10	211	Stilwell, OK	Stilwell
+68	Carpenter, Adam	JR	OL	6-1	299	Pilot Point, TX	Pilot Point
+69	Davis, Brad	FR	OL	6-0	319	Baton Rouge, LA	Belaire
+71	Smith, Jay	SR	OL	6-3	295	Arlington, TX	Lamar
+72	Kempenich, Scott	JR	OL	6-5	295	Wagoner, OK	Wagoner
+73	Hess, Jeremy	FR	DS	5-11	244	Newcastle, OK	Newcastle
+73	Nutt, Trevor	SO	DL	6-3	262	Norman, OK	Norman
+75	Skinner, Mike	FR	OL	6-4	315	Tahlequah, OK	Tahlequah
+76	Baysinger, Al	JR	OL	6-4	341	Dallas, TX	Carter
+77	Smith, Josh	FR	OL	6-1	268	Oklahoma City, OK	Westmoore
+78	McDougle, Stockar	SR	OL	6-5	348	Corsicana, TX	
+79	Riddles, Darren	JR	OL	6-3	300	Mustang, OK	
+80	Benning, DaWight	FR	WR	6-0	211	Katy, TX	Mayde Creek
+81	Hammons, Chris	JR	TE	6-3	245	Sulphur, OK	
+82	Neal, Parker	SO	P	6-0	207	Norman, OK	Norman
+83	Daniel, Ryan	FR	WR	6-0	194	Blanchard, OK	Bridge Creek/Blanchard
+83	Ferguson, Jeff	SO	K	5-10	183	Broken Arrow, OK	Holland Hall
+84	Scifres, Buck	FR	WR	6-2	201	Velma, OK	Velma-Alma
+85	Romero, Frank	SO	DL	6-3	263	Moore, OK	Moore
+87	Burton, Cornelius (C)	SR	DL	6-5	275	Houston, TX	Lamar
+88	Smith, Trent	FR	TE	6-5	229	Clinton, OK	Clinton
+89	Heinecke, Cory	SO	DL	6-1	218	Edmond, OK	Sante Fe
+90	Anderson, Matt	SR	TE	6-2	250	Moore, OK	Moore
+92	Callens, Corey	JR	DL	6-1	266	Jenks, OK	Jenks
+94	Fisher, Ryan	JR	DL	6-1	277	Arlington, TX	Arlington
+95	Bright, Rocky	JR	DL	6-4	269	Tulsa, OK	Washington
+96	Bellows, Chris	FR	DL	6-2	283	Flower Mound, TX	Marcus
+96	Wilson-Guest, Jeremy	JR	DL	6-1	299	Jones, OK	Jones
+98	Williams, John	FR	DL	6-3	251	Tulsa, OK	Tonkawa
+99	Holleyman, Barry	SO	DL	6-4	269	Oklahoma City, OK	Putnam City North

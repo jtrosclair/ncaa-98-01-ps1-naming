@@ -1,0 +1,567 @@
+{
+  "school": "HARVARD",
+  "season": 2000,
+  "source": "https://gocrimson.com/sports/football/roster/2000",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Anders Blewett",
+      "pos": "K"
+    },
+    {
+      "jersey": 2,
+      "name": "Willie Alford",
+      "pos": "CB"
+    },
+    {
+      "jersey": 3,
+      "name": "Kyle Cremarosa",
+      "pos": "WR"
+    },
+    {
+      "jersey": 4,
+      "name": "Xavier Goss",
+      "pos": "CB"
+    },
+    {
+      "jersey": 5,
+      "name": "Chuck Nwokocha",
+      "pos": "TB"
+    },
+    {
+      "jersey": 6,
+      "name": "Rodney Thomas",
+      "pos": "SS"
+    },
+    {
+      "jersey": 7,
+      "name": "Eric LaHaie",
+      "pos": "FS"
+    },
+    {
+      "jersey": 8,
+      "name": "Richard Bravin",
+      "pos": "WR"
+    },
+    {
+      "jersey": 9,
+      "name": "Carl Morris",
+      "pos": "WR"
+    },
+    {
+      "jersey": 9,
+      "name": "Ryan Neff",
+      "pos": "QB"
+    },
+    {
+      "jersey": 9,
+      "name": "Josh Staph",
+      "pos": "FB"
+    },
+    {
+      "jersey": 10,
+      "name": "Mante Dzakuma",
+      "pos": "CB"
+    },
+    {
+      "jersey": 11,
+      "name": "Conor Black",
+      "pos": "QB"
+    },
+    {
+      "jersey": 12,
+      "name": "Barry Wahlberg",
+      "pos": "QB"
+    },
+    {
+      "jersey": 13,
+      "name": "Kris Hopkins",
+      "pos": "QB"
+    },
+    {
+      "jersey": 14,
+      "name": "J.C. Harrington",
+      "pos": "QB"
+    },
+    {
+      "jersey": 15,
+      "name": "Robbie Wright",
+      "pos": "K"
+    },
+    {
+      "jersey": 16,
+      "name": "Neil Rose",
+      "pos": "QB"
+    },
+    {
+      "jersey": 17,
+      "name": "Chris Verdini",
+      "pos": "CB"
+    },
+    {
+      "jersey": 18,
+      "name": "Chris Raftery",
+      "pos": "DB/RB"
+    },
+    {
+      "jersey": 20,
+      "name": "Benny Butler",
+      "pos": "RB"
+    },
+    {
+      "jersey": 21,
+      "name": "Justin Hartley",
+      "pos": "DB"
+    },
+    {
+      "jersey": 22,
+      "name": "Danny Miree",
+      "pos": "SS"
+    },
+    {
+      "jersey": 23,
+      "name": "Jeremiah Miller",
+      "pos": "RB"
+    },
+    {
+      "jersey": 24,
+      "name": "Shawn Parker",
+      "pos": "OLB"
+    },
+    {
+      "jersey": 25,
+      "name": "David Bonanno",
+      "pos": "DB"
+    },
+    {
+      "jersey": 25,
+      "name": "Mike Brooks",
+      "pos": "SS"
+    },
+    {
+      "jersey": 26,
+      "name": "Ian McNeill",
+      "pos": "TB"
+    },
+    {
+      "jersey": 27,
+      "name": "Matt Leiszler",
+      "pos": "RB"
+    },
+    {
+      "jersey": 28,
+      "name": "jesse Milligan",
+      "pos": "K/P"
+    },
+    {
+      "jersey": 29,
+      "name": "Niall Murphy",
+      "pos": "FS"
+    },
+    {
+      "jersey": 30,
+      "name": "Justin Golden",
+      "pos": "DB"
+    },
+    {
+      "jersey": 30,
+      "name": "Juano Queen",
+      "pos": "WR/DB"
+    },
+    {
+      "jersey": 31,
+      "name": "John Perry",
+      "pos": "LB"
+    },
+    {
+      "jersey": 32,
+      "name": "Grady Smalling",
+      "pos": "FB"
+    },
+    {
+      "jersey": 33,
+      "name": "Sean Meeker",
+      "pos": "WR"
+    },
+    {
+      "jersey": 34,
+      "name": "Marc Laborsky",
+      "pos": "DE"
+    },
+    {
+      "jersey": 35,
+      "name": "Andy Fried",
+      "pos": "CB"
+    },
+    {
+      "jersey": 36,
+      "name": "Rob McIsaac",
+      "pos": "RB"
+    },
+    {
+      "jersey": 37,
+      "name": "Dusty Lewis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 38,
+      "name": "Kevin Reeves",
+      "pos": "ILB"
+    },
+    {
+      "jersey": 39,
+      "name": "Brent Chalmers",
+      "pos": "FB"
+    },
+    {
+      "jersey": 40,
+      "name": "Alan Rich",
+      "pos": "OLB"
+    },
+    {
+      "jersey": 41,
+      "name": "Will Saja",
+      "pos": "LB"
+    },
+    {
+      "jersey": 42,
+      "name": "Jared Lewis",
+      "pos": "TB"
+    },
+    {
+      "jersey": 43,
+      "name": "Chad Bayowski",
+      "pos": "LB"
+    },
+    {
+      "jersey": 44,
+      "name": "Nick Palazzo",
+      "pos": "TB"
+    },
+    {
+      "jersey": 45,
+      "name": "George Parry",
+      "pos": "RB"
+    },
+    {
+      "jersey": 45,
+      "name": "Chris Stakich",
+      "pos": "TE"
+    },
+    {
+      "jersey": 46,
+      "name": "Collin Blackburn",
+      "pos": "ILB"
+    },
+    {
+      "jersey": 47,
+      "name": "Jeffrey Reiman",
+      "pos": "FB/LB"
+    },
+    {
+      "jersey": 48,
+      "name": "Dante Balestracci",
+      "pos": "LB"
+    },
+    {
+      "jersey": 49,
+      "name": "Larry Larsen",
+      "pos": "TE"
+    },
+    {
+      "jersey": 50,
+      "name": "Mike Cataldo",
+      "pos": "ILB"
+    },
+    {
+      "jersey": 51,
+      "name": "Jesse Brush",
+      "pos": "DT"
+    },
+    {
+      "jersey": 52,
+      "name": "Jason Hove",
+      "pos": "C"
+    },
+    {
+      "jersey": 53,
+      "name": "James Bakken",
+      "pos": "DL"
+    },
+    {
+      "jersey": 53,
+      "name": "Sam Miller",
+      "pos": "OL"
+    },
+    {
+      "jersey": 54,
+      "name": "Robert Winson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 55,
+      "name": "Ryan Fitzgerald",
+      "pos": "DT"
+    },
+    {
+      "jersey": 56,
+      "name": "Jake Anderson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 57,
+      "name": "Danny Kistler",
+      "pos": "OL"
+    },
+    {
+      "jersey": 58,
+      "name": "Jon Berrier",
+      "pos": "LB"
+    },
+    {
+      "jersey": 59,
+      "name": "Greg Parker",
+      "pos": "DT"
+    },
+    {
+      "jersey": 60,
+      "name": "Spencer Knibbe",
+      "pos": "DT"
+    },
+    {
+      "jersey": 60,
+      "name": "Brendan McCafferty",
+      "pos": "DL"
+    },
+    {
+      "jersey": 61,
+      "name": "Phil Scherrer",
+      "pos": "DE"
+    },
+    {
+      "jersey": 62,
+      "name": "John Kadzielski",
+      "pos": "C"
+    },
+    {
+      "jersey": 62,
+      "name": "Dustin Stevens",
+      "pos": "C"
+    },
+    {
+      "jersey": 63,
+      "name": "Hunter Higdon",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Joe Traverso",
+      "pos": "OL"
+    },
+    {
+      "jersey": 65,
+      "name": "Brandon Molina",
+      "pos": "DL"
+    },
+    {
+      "jersey": 65,
+      "name": "Brian Sponheimer",
+      "pos": "C"
+    },
+    {
+      "jersey": 66,
+      "name": "Justin Udelhofen",
+      "pos": "OL"
+    },
+    {
+      "jersey": 67,
+      "name": "Andrew Clark",
+      "pos": "OL"
+    },
+    {
+      "jersey": 68,
+      "name": "Mitch Little",
+      "pos": "DE"
+    },
+    {
+      "jersey": 69,
+      "name": "Joe Price",
+      "pos": "OL"
+    },
+    {
+      "jersey": 70,
+      "name": "Lane Arnold",
+      "pos": "OT"
+    },
+    {
+      "jersey": 71,
+      "name": "Steve Collins",
+      "pos": "OT"
+    },
+    {
+      "jersey": 72,
+      "name": "Jamil Soriano",
+      "pos": "OT"
+    },
+    {
+      "jersey": 73,
+      "name": "Mike Clare",
+      "pos": "OT"
+    },
+    {
+      "jersey": 73,
+      "name": "Mike Frey",
+      "pos": "OL"
+    },
+    {
+      "jersey": 74,
+      "name": "Dan Weidle",
+      "pos": "OL"
+    },
+    {
+      "jersey": 75,
+      "name": "Justin Stark",
+      "pos": "OG"
+    },
+    {
+      "jersey": 76,
+      "name": "Nate Torinus",
+      "pos": "OL"
+    },
+    {
+      "jersey": 77,
+      "name": "Jack Fadule",
+      "pos": "OT"
+    },
+    {
+      "jersey": 78,
+      "name": "Shawn Colon",
+      "pos": "OT"
+    },
+    {
+      "jersey": 79,
+      "name": "Joe Mujalli",
+      "pos": "OL"
+    },
+    {
+      "jersey": 80,
+      "name": "Dan Farley",
+      "pos": "WR"
+    },
+    {
+      "jersey": 81,
+      "name": "Adam Kingston",
+      "pos": "WR"
+    },
+    {
+      "jersey": 82,
+      "name": "Zac Corker",
+      "pos": "WR"
+    },
+    {
+      "jersey": 82,
+      "name": "Brandan Kramer",
+      "pos": "TE"
+    },
+    {
+      "jersey": 83,
+      "name": "Jim Foreman",
+      "pos": "WR/DB"
+    },
+    {
+      "jersey": 83,
+      "name": "R.D. Kern",
+      "pos": "DT"
+    },
+    {
+      "jersey": 84,
+      "name": "Brian Acker",
+      "pos": "WR"
+    },
+    {
+      "jersey": 84,
+      "name": "Elias Shibley",
+      "pos": "DE"
+    },
+    {
+      "jersey": 85,
+      "name": "Adam Hayner",
+      "pos": "DB/WR"
+    },
+    {
+      "jersey": 86,
+      "name": "Sam Taylor",
+      "pos": "WR"
+    },
+    {
+      "jersey": 87,
+      "name": "James Kearney",
+      "pos": "TE"
+    },
+    {
+      "jersey": 88,
+      "name": "Andy St. Pierre",
+      "pos": "WR"
+    },
+    {
+      "jersey": 89,
+      "name": "Brandy Leahy",
+      "pos": "TE"
+    },
+    {
+      "jersey": 90,
+      "name": "Brian Garcia",
+      "pos": "DL"
+    },
+    {
+      "jersey": 91,
+      "name": "Kyle Sims",
+      "pos": "DT"
+    },
+    {
+      "jersey": 92,
+      "name": "Felix Isuk",
+      "pos": "DE"
+    },
+    {
+      "jersey": 93,
+      "name": "Luke Justice",
+      "pos": "TE"
+    },
+    {
+      "jersey": 94,
+      "name": "Michael Green",
+      "pos": "OLB"
+    },
+    {
+      "jersey": 94,
+      "name": "Marc Wayshak",
+      "pos": "LB"
+    },
+    {
+      "jersey": 95,
+      "name": "Todd Michael",
+      "pos": "ILB"
+    },
+    {
+      "jersey": 96,
+      "name": "Matt Fratto",
+      "pos": "DE"
+    },
+    {
+      "jersey": 97,
+      "name": "Patrick Lavin",
+      "pos": "DE"
+    },
+    {
+      "jersey": 98,
+      "name": "Patrick Salyer",
+      "pos": "LB/DE"
+    },
+    {
+      "jersey": 99,
+      "name": "Michael Armstrong",
+      "pos": "DE"
+    }
+  ]
+}

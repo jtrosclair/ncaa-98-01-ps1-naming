@@ -1,0 +1,92 @@
+4	Dulan, Mike	SO	DHB	5-10	169	Oklahoma City, OK	Douglass
+5	Caruthers, Steve	SR	K	5-10	165	Velma, OK	Velma
+6	Allen, Steve	SO	SE	6-2	192	Muskogee, OK	Central
+7	Reddell, John	SO	OE	6-0	166	Arlington, TX	
+8	Fulcher, Rick	JR	QB	6-0	191	Cupertino, CA	
+9	Stokely, James	SO	QB	5-11	177	Fort Worth, TX	Haltom
+10	Carroll, John	SO	SE	6-5	205	Norman, OK	Norman
+11	Mildren, Jack (C)	SR	QB	6-0	199	Abilene, TX	Cooper
+12	Harrison, Jon	SR	SE	5-9	157	Abilene, TX	Cooper
+14	Shotts, Steve	JR	DHB	6-0	192	Weatherford, OK	Weatherford
+15	Robertson, Dave	JR	QB	6-2	199	Garden Grove, CA	
+16	Ruster, Dan	JR	DHB	6-2	199	Littleton, CO	Arapahoe
+17	Crosswhite, Leon	JR	FB	6-2	203	Hennessey, OK	Hennessey
+18	O'Shaughnessy, Steve	SR	DHB	5-11	180	Midland, TX	
+19	Nordgren, Geoffrey	SR	DHB	6-2	190	Covington, LA	St. Paul's
+20	Berg, Bob	SO	HB	6-1	190	Wewoka, OK	Wewoka
+21	King, Glenn (C)	SR	DHB	5-9	190	Jacksboro, TX	
+22	Wylie, Joe	JR	HB	6-1	185	Henderson, TX	
+23	Dayton, Max	JR	DHB	6-1	189	Tulsa, OK	Kelley
+24	Marshall, Everett	SR	HB	5-10	185	Inglewood, CA	Morningside
+25	Burget, Grant	SO	DHB	6-2	190	Stroud, OK	Stroud
+26	Roach, Larry	JR	DHB	6-0	181	Watonga, OK	Watonga
+27	Carter, Gary	JR	DHB	6-2	191	Long Beach, CA	
+28	Pope, Kenith	SO	DHB	6-0	205	Galveston, TX	Ball
+29	Powers, Clyde	SO	DHB	6-1	193	Lawton, OK	
+30	Pruitt, Greg	JR	HB	5-9	176	Houston, TX	Elmore
+31	Kearney, Vic	JR	DHB	6-0	204	Milwaukee, WI	Pius XI
+32	Hulstein, Ken	SO	LB	6-3	215	McCook, NE	
+33	Shelley, John	SR	DHB	6-0	195	Oklahoma City, OK	Casady
+34	Bussey, Dexter	SO	HB	6-2	200	Dallas, TX	Kennedy
+35	Bell, Roy	SR	HB	5-11	205	Clinton, OK	Clinton
+36	Halfman, Pete	SR	HB	6-1	193	Sacramento, CA	Jesuit
+37	Young, Gary	SO	DHB	5-11	186	Clinton, OK	Clinton
+38	Smith, Dewayne	SO	DHB	6-0	168	Ada, OK	Ada
+40	Dodd, Steve	SO	FB	6-2	213	Lindsay, OK	Lindsay
+41	Hoffman, Wayne	SO	LB	6-5		Spiro, OK	Spiro
+42	Rhynes, Gary	SO	LB	6-1	211	Ada, OK	Ada
+43	Aycock, Steve (C)	SR	LB	6-2	205	Midland, TX	
+44	Waters, Ron	SO	FB	6-1	194	Oklahoma City, OK	John Marshall
+45	Welch, Tim	SO	FB	5-11	191	Bowie, TX	
+46	Stokes, Ricky	SO	LB	6-1	205	Brownwood, TX	
+47	Weibert, Gary	SO	LB	6-1	222	Limon, CO	
+48	Mildren, Richard	SO	LB	5-11	200	Abilene, TX	Cooper
+49	Milstead, Jon	JR	LB	6-1	201	Athens, TX	
+50	Davis, Kyle	SO	C	6-4	212	Altus, OK	Altus
+51	Baccus, Gary	JR	LB	6-4	225	Brownfield, TX	Brownfield
+53	Dewberry, Jeep	SR	C	6-1	218	Clinton, OK	Clinton
+54	Brahaney, Tom	JR	C	6-2	231	Midland, TX	
+55	Gibbs, Gary	SO	LB	6-1	206	Houston, TX	Spring Branch
+56	Bunge, Paul	SO	C	6-2	219	Omaha, NE	
+57	Hawpe, Mike	SR	LB	6-3	225	White Deer, TX	
+58	Mullen, Danny	JR	LB	6-0	196	Galveston, TX	Ball
+59	Driscoll, Mark	SR	LB	6-0	208	Ponca City, OK	Ponca City
+60	Unruh, Dean	JR	OT	6-3	235	Lakewood, CO	
+61	Perkey, Jerry	SO	OG	6-0	224	Hobart, OK	Hobart
+62	Riley, Sidney	SO	OG	6-3	215	Henderson, TX	
+63	Acker, Neil	SO	OG	6-1	232	Okmulgee, OK	Okmulgee
+64	Orendorff, Bill	SO	OG	6-1	225	Sallisaw, OK	Sallisaw
+65	Andarakes, Drake	SO	OT	6-4	234	Burkburnett, TX	
+66	Day, Lionell	SR	DT	6-0	236	Houston, TX	Elmore
+67	Taylor, Jim	SO	OT	6-4	217	Walters, OK	Walters
+69	McLaughlin, John	SO	OT	6-1	222	Westminster, CA	
+70	Saunders, Tommy	JR	DT	6-2	223	Garland, TX	South
+71	Todd, Nelson	SR	OT	6-2	225	Arlington, TX	
+72	Jones, Ken	JR	OG	6-4	236	Omaha, NE	Burke
+73	Emmert, Darryl	SR	OG	6-2	218	Tulsa, OK	Hale
+74	Jordan, Phil	JR	OT	6-2	220	Amarillo, TX	
+75	Teston, Jimmy	SO	OT	6-5	241	Sweetwater, TX	
+76	White, Brad	SO	OT	6-4	220	Rush Springs, OK	Rush Springs
+77	Foster, Eddie	SO	OT	6-4	240	Monahans, TX	Monahans
+78	Stacy, Ron	SR	OG	6-4	240	Pryor, OK	Pryor
+79	Jensen, Robert	JR	OT	6-5	244	Yukon, OK	Yukon
+80	Franklin, Willie	SR	SE	6-2	203	San Diego, CA	Lincoln
+81	Qualls, Al	SR	LB/DE	6-3	222	Houston, TX	Elmore
+82	Chandler, Al	JR	OE	6-3	234	Oklahoma City, OK	Douglass
+83	Thompson, Perry	SO	OG	6-3	216	Sweetwater, TX	
+84	Hull, Ron	SO	OE	6-4	216	McCook, NE	
+85	McLaughlin, Mike	SO	OE	6-5	224	Cherokee, OK	Cherokee
+86	McBride, Haynes	SO	DT	5-11	216	Memphis, TN	University School
+87	Geren, David	JR	OE	6-2	218	Fort Smith, AR	Northside
+88	DeLoney, Bruce	SR	DE	6-5	220	Oklahoma City, OK	Douglass
+89	Perryman, A.G.	JR	DT	6-1	240	Lubbock, TX	Dunbar
+90	Davis, George	SO	DT	6-5	228	Enid, OK	Enid
+91	West, Chris	SO	DT	6-3	245	El Paso, TX	Andress
+92	Struck, Mike	SO	DE	6-2	214	Clinton, OK	Clinton
+93	Woods, Dennis	SO	DT	6-1	223	Albuquerque, NM	Highland
+94	Whitaker, Joe	SO	DT	6-3	237	Throckmorton, TX	
+95	Hronopulos, Mike	SO	DE	6-1	216	Enid, OK	Enid
+96	Hamilton, Ray	JR	DE/DT	6-1	237	Oklahoma City, OK	Douglass
+97	Moore, Derland	JR	DT	6-4	252	Poplar Bluff, MO	
+98	Selmon, Lucious	SO	DE	6-1	221	Eufaula, OK	Eufaula
+99	Lundquist, Mark	SO	DE	6-4	230	Pryor, OK	Pryor

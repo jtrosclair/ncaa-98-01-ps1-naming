@@ -1,0 +1,505 @@
+{
+  "school": "TEXAS A&M",
+  "season": 1999,
+  "source": "https://12thman.com/sports/football/roster/1999",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Michael Jameson",
+      "pos": "DB"
+    },
+    {
+      "jersey": 2,
+      "name": "Christian Rodriguez",
+      "pos": "LB",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 3,
+      "name": "Eric Bernard",
+      "pos": "RB"
+    },
+    {
+      "jersey": 4,
+      "name": "Dwain Goynes",
+      "pos": "WR",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 5,
+      "name": "Ja'Mar Toombs",
+      "pos": "RB",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 6,
+      "name": "Shane Lechler",
+      "pos": "P"
+    },
+    {
+      "jersey": 7,
+      "name": "Chris Taylor",
+      "pos": "WR"
+    },
+    {
+      "jersey": 8,
+      "name": "Vance Smith",
+      "pos": "QB",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 9,
+      "name": "Bethel Johnson",
+      "pos": "WR",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 10,
+      "name": "Mark Farris",
+      "pos": "QB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 11,
+      "name": "Colby Freeman",
+      "pos": "QB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 13,
+      "name": "Terence Kitchens",
+      "pos": "K"
+    },
+    {
+      "jersey": 14,
+      "name": "Ry Marek",
+      "pos": "QB",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 15,
+      "name": "Randy McCown",
+      "pos": "QB"
+    },
+    {
+      "jersey": 16,
+      "name": "Derek Lechler",
+      "pos": "P",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 17,
+      "name": "Brian Gamble",
+      "pos": "LB",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 18,
+      "name": "Sedrick Curry",
+      "pos": "DB"
+    },
+    {
+      "jersey": 19,
+      "name": "Antoine Gandy",
+      "pos": "WR",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 20,
+      "name": "D'Andre Hardeman",
+      "pos": "RB"
+    },
+    {
+      "jersey": 21,
+      "name": "Jay Brooks",
+      "pos": "DB",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 22,
+      "name": "Sammy Davis",
+      "pos": "DB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 23,
+      "name": "Jason Glenn",
+      "pos": "LB"
+    },
+    {
+      "jersey": 24,
+      "name": "Richard Whitaker",
+      "pos": "RB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 25,
+      "name": "Michael Jennings",
+      "pos": "WR"
+    },
+    {
+      "jersey": 26,
+      "name": "Oschlor Flemming",
+      "pos": "RB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 27,
+      "name": "Jesse Hunnicutt",
+      "pos": "RB",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 28,
+      "name": "Joe Weber",
+      "pos": "RB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 29,
+      "name": "Maurice Harris",
+      "pos": "RB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 30,
+      "name": "Brandon Jennings",
+      "pos": "DB"
+    },
+    {
+      "jersey": 32,
+      "name": "Burnest Rhodes",
+      "pos": "RB"
+    },
+    {
+      "jersey": 33,
+      "name": "Damien West",
+      "pos": "LB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 34,
+      "name": "Dante Hall",
+      "pos": "RB"
+    },
+    {
+      "jersey": 35,
+      "name": "Jason Frederick",
+      "pos": "DB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 36,
+      "name": "Ronald Patton",
+      "pos": "DB"
+    },
+    {
+      "jersey": 37,
+      "name": "Russell Bynum",
+      "pos": "K"
+    },
+    {
+      "jersey": 38,
+      "name": "Ellison Collins",
+      "pos": "DB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 39,
+      "name": "Jason Webster",
+      "pos": "DB"
+    },
+    {
+      "jersey": 40,
+      "name": "Roylin Bradley",
+      "pos": "LB"
+    },
+    {
+      "jersey": 41,
+      "name": "Harold Robertson",
+      "pos": "LB",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 42,
+      "name": "Everett Smith",
+      "pos": "DB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 43,
+      "name": "Jarrod Penright",
+      "pos": "LB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 44,
+      "name": "Sean Coryatt",
+      "pos": "LB"
+    },
+    {
+      "jersey": 45,
+      "name": "Jared Morris",
+      "pos": "LB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 46,
+      "name": "Cornelius Anthony",
+      "pos": "LB"
+    },
+    {
+      "jersey": 47,
+      "name": "Jeremy Weisinger",
+      "pos": "DB"
+    },
+    {
+      "jersey": 48,
+      "name": "Terrence Kiel",
+      "pos": "DB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 49,
+      "name": "Sean Weston",
+      "pos": "DB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 50,
+      "name": "John Kirk",
+      "pos": "OL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 51,
+      "name": "Taylor Whitley",
+      "pos": "OL",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 52,
+      "name": "Amon Simon",
+      "pos": "LB",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 53,
+      "name": "Toron Wooldridge",
+      "pos": "LB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 54,
+      "name": "James Milkavich",
+      "pos": "OL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 55,
+      "name": "Terry Nichols",
+      "pos": "DE",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 56,
+      "name": "Toby McCarthy",
+      "pos": "OL"
+    },
+    {
+      "jersey": 58,
+      "name": "Chris Thierry",
+      "pos": "LB"
+    },
+    {
+      "jersey": 59,
+      "name": "Chad Frantzen",
+      "pos": "LB"
+    },
+    {
+      "jersey": 62,
+      "name": "Semisi Heimuli",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Brian West",
+      "pos": "DL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 65,
+      "name": "Andre Brooks",
+      "pos": "OL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 66,
+      "name": "Jason LeDoux",
+      "pos": "LB",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 68,
+      "name": "Britt Lively",
+      "pos": "OL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 70,
+      "name": "Moses Vakalahi",
+      "pos": "OL",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 71,
+      "name": "Chris Valletta",
+      "pos": "OL"
+    },
+    {
+      "jersey": 72,
+      "name": "Billy Yates",
+      "pos": "OL",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 73,
+      "name": "Alan Reuber",
+      "pos": "OL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 74,
+      "name": "Tango McCauley",
+      "pos": "OL",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 75,
+      "name": "Chris Montgomery",
+      "pos": "OL",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 76,
+      "name": "Michael Mahan",
+      "pos": "OL",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 77,
+      "name": "Seth McKinney",
+      "pos": "OL",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 78,
+      "name": "Andy Vincent",
+      "pos": "OL"
+    },
+    {
+      "jersey": 79,
+      "name": "Shea Holder",
+      "pos": "OL"
+    },
+    {
+      "jersey": 80,
+      "name": "Chris Cole",
+      "pos": "WR"
+    },
+    {
+      "jersey": 81,
+      "name": "Matt Bumgardner",
+      "pos": "WR"
+    },
+    {
+      "jersey": 82,
+      "name": "RoDerrick Broughton",
+      "pos": "TE"
+    },
+    {
+      "jersey": 83,
+      "name": "Mickey Jones",
+      "pos": "WR",
+      "classYear": "Sophomore"
+    },
+    {
+      "jersey": 84,
+      "name": "Tashumbrae' Brown",
+      "pos": "TE",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 85,
+      "name": "Greg Porter",
+      "pos": "WR",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 86,
+      "name": "Fred Spiller",
+      "pos": "TE",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 87,
+      "name": "Michael de la Torre",
+      "pos": "TE",
+      "classYear": "Redshirt Freshman"
+    },
+    {
+      "jersey": 88,
+      "name": "Leroy Hodge",
+      "pos": "WR"
+    },
+    {
+      "jersey": 90,
+      "name": "Stephen Young",
+      "pos": "DL"
+    },
+    {
+      "jersey": 90,
+      "name": "Mike Kazmierski",
+      "pos": "DL"
+    },
+    {
+      "jersey": 93,
+      "name": "Evan Perroni",
+      "pos": "DL",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 94,
+      "name": "Ty Warren",
+      "pos": "DL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 95,
+      "name": "Rocky Bernard",
+      "pos": "DL"
+    },
+    {
+      "jersey": 96,
+      "name": "Ron Edwards",
+      "pos": "DL"
+    },
+    {
+      "jersey": 97,
+      "name": "Lonnie Madison",
+      "pos": "DL",
+      "classYear": "Redshirt Sophomore"
+    },
+    {
+      "jersey": 98,
+      "name": "Shannon Mitchell",
+      "pos": "DL",
+      "classYear": "Freshman"
+    },
+    {
+      "jersey": 99,
+      "name": "Ronald Flemons",
+      "pos": "DE"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "school": "'46 NOTRE DAME",
+ "season": 1946,
+ "gameSeason": 2000,
+ "source": "https://www.sportswriters.net/pdf/fwaa/alltime.pdf",
+ "sourceType": "Football Writers Association of America historical All-America teams",
+ "evidenceRule": "The FWAA 1946 page visibly prints each retained player's position code, jersey number, name, and school. The B-position Johnny Lujack row is intentionally omitted because it is not a quarterback position-family match.",
+ "players": [{"jersey":60,"name":"George Strohmeyer","pos":"C"},{"jersey":81,"name":"George Connor","pos":"T"},{"jersey":75,"name":"John Mastrangelo","pos":"G"}]
+}

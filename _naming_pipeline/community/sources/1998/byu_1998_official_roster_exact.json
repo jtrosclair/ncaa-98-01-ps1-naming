@@ -1,0 +1,14 @@
+{
+  "school": "BYU",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://byucougars.com/sports/football/roster/season/1998",
+  "sourceType": "BYU Athletics official 1998 football roster",
+  "players": [
+    { "jersey": 83, "name": "Cliff Doman", "pos": "Wide Receiver" },
+    { "jersey": 43, "name": "Nick DiPadova", "pos": "Linebacker" },
+    { "jersey": 58, "name": "Chris Hoke", "pos": "Defensive Tackle" },
+    { "jersey": 46, "name": "Chris Jones", "pos": "Linebacker" }
+  ]
+}

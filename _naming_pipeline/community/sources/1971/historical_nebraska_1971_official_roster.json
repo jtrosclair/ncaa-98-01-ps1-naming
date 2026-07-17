@@ -1,0 +1,9 @@
+{
+  "school": "71 NEBRASKA",
+  "season": 1971,
+  "gameSeason": 2001,
+  "source": "https://huskers.com/sports/football/roster/season/1971",
+  "sourceType": "University of Nebraska Athletics official 1971 football roster",
+  "evidenceRule": "The official roster prints jersey number, full name, and position. This retained row is the only current target intersection with a valid game position and an unambiguous matching position family; all other official roster entries are deliberately omitted because they cannot apply safely to a target slot.",
+  "players": [{"jersey":29,"name":"Gary Hollstein","pos":"CB"}]
+}

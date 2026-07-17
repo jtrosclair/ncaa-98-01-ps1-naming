@@ -1,0 +1,268 @@
+{
+  "school": "UCLA",
+  "season": 2000,
+  "gameSeason": 2000,
+  "source": "https://www.statmuse.com/cfb/team/ucla-bruins-142/roster/2000",
+  "players": [
+    {
+      "jersey": 7,
+      "name": "Marques Anderson",
+      "pos": "DB"
+    },
+    {
+      "jersey": 43,
+      "name": "Dave Ball",
+      "pos": "DL"
+    },
+    {
+      "jersey": 49,
+      "name": "Mat Ball",
+      "pos": "DL"
+    },
+    {
+      "jersey": 12,
+      "name": "Jason Bell",
+      "pos": "DB"
+    },
+    {
+      "jersey": 11,
+      "name": "Drew Bennett",
+      "pos": "WR"
+    },
+    {
+      "jersey": 32,
+      "name": "Kevin Brant",
+      "pos": "DB"
+    },
+    {
+      "jersey": 11,
+      "name": "Brandon Chillar",
+      "pos": "LB"
+    },
+    {
+      "jersey": 99,
+      "name": "Kenyon Coleman",
+      "pos": "DL"
+    },
+    {
+      "jersey": 89,
+      "name": "Gabe Crecion",
+      "pos": "TE"
+    },
+    {
+      "jersey": 85,
+      "name": "Jon Dubravac",
+      "pos": "WR"
+    },
+    {
+      "jersey": 35,
+      "name": "Asi Faoa",
+      "pos": "DL"
+    },
+    {
+      "jersey": 19,
+      "name": "Nate Fikse",
+      "pos": "K"
+    },
+    {
+      "jersey": 96,
+      "name": "Anthony Fletcher",
+      "pos": ""
+    },
+    {
+      "jersey": 81,
+      "name": "Bryan Fletcher",
+      "pos": "TE"
+    },
+    {
+      "jersey": 26,
+      "name": "DeShaun Foster",
+      "pos": "RB"
+    },
+    {
+      "jersey": 58,
+      "name": "Jeff Grau",
+      "pos": "LB"
+    },
+    {
+      "jersey": 14,
+      "name": "Chris Griffith",
+      "pos": "K"
+    },
+    {
+      "jersey": 27,
+      "name": "John Hall",
+      "pos": "DB"
+    },
+    {
+      "jersey": 27,
+      "name": "Akil Harris",
+      "pos": "RB"
+    },
+    {
+      "jersey": 22,
+      "name": "Joe Hunter",
+      "pos": "DB"
+    },
+    {
+      "jersey": 97,
+      "name": "Ken Kocher",
+      "pos": ""
+    },
+    {
+      "jersey": 55,
+      "name": "Shane Lehmann",
+      "pos": "OL"
+    },
+    {
+      "jersey": 77,
+      "name": "Rodney Leisle",
+      "pos": ""
+    },
+    {
+      "jersey": 23,
+      "name": "Jermaine Lewis",
+      "pos": "RB"
+    },
+    {
+      "jersey": 42,
+      "name": "Dennis Link",
+      "pos": "LB"
+    },
+    {
+      "jersey": 57,
+      "name": "Kory Lombard",
+      "pos": ""
+    },
+    {
+      "jersey": 31,
+      "name": "Benjamin Lorier",
+      "pos": "LB"
+    },
+    {
+      "jersey": 93,
+      "name": "Saia Makakaufaki",
+      "pos": "TE"
+    },
+    {
+      "jersey": 9,
+      "name": "Ricky Manning",
+      "pos": "DB"
+    },
+    {
+      "jersey": 8,
+      "name": "Scott McEwan",
+      "pos": "QB"
+    },
+    {
+      "jersey": 3,
+      "name": "Freddie Mitchell",
+      "pos": "WR"
+    },
+    {
+      "jersey": 92,
+      "name": "Steve Morgan",
+      "pos": ""
+    },
+    {
+      "jersey": 47,
+      "name": "Ryan Nece",
+      "pos": "LB"
+    },
+    {
+      "jersey": 83,
+      "name": "Jerry Owens",
+      "pos": "WR"
+    },
+    {
+      "jersey": 10,
+      "name": "Cory Paus",
+      "pos": "QB"
+    },
+    {
+      "jersey": 1,
+      "name": "Tab Perry",
+      "pos": "WR"
+    },
+    {
+      "jersey": 98,
+      "name": "Sean Phillips",
+      "pos": ""
+    },
+    {
+      "jersey": 82,
+      "name": "Brian Poli-Dixon",
+      "pos": "WR"
+    },
+    {
+      "jersey": 28,
+      "name": "Devon Reese",
+      "pos": "WR"
+    },
+    {
+      "jersey": 44,
+      "name": "Marcus Reese",
+      "pos": "LB"
+    },
+    {
+      "jersey": 18,
+      "name": "Mike Seidman",
+      "pos": "TE"
+    },
+    {
+      "jersey": 3,
+      "name": "Keith Short",
+      "pos": "DB"
+    },
+    {
+      "jersey": 31,
+      "name": "Matt Stanley",
+      "pos": "RB"
+    },
+    {
+      "jersey": 15,
+      "name": "Ed Stansbury",
+      "pos": "RB"
+    },
+    {
+      "jersey": 4,
+      "name": "Jason Stephens",
+      "pos": "DB"
+    },
+    {
+      "jersey": 56,
+      "name": "Stephen Sua",
+      "pos": "DL"
+    },
+    {
+      "jersey": 8,
+      "name": "Robert Thomas",
+      "pos": "LB"
+    },
+    {
+      "jersey": 35,
+      "name": "Mike Vanis",
+      "pos": "RB"
+    },
+    {
+      "jersey": 51,
+      "name": "Tony White",
+      "pos": "LB"
+    },
+    {
+      "jersey": 20,
+      "name": "Ryan Wikert",
+      "pos": "DB"
+    },
+    {
+      "jersey": 94,
+      "name": "Rusty Williams",
+      "pos": "DL"
+    },
+    {
+      "jersey": 17,
+      "name": "Jason Zdenek",
+      "pos": "DB"
+    }
+  ]
+}

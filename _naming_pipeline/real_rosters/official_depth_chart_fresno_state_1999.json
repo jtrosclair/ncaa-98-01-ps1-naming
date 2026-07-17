@@ -1,0 +1,208 @@
+{
+  "school": "FRESNO STATE",
+  "season": 1999,
+  "source": "https://gobulldogs.com/news/1999/6/21/football_depth_chart.aspx",
+  "sourceType": "official_depth_chart_partial",
+  "players": [
+    {
+      "jersey": 18,
+      "name": "Charles Smith",
+      "pos": "WR"
+    },
+    {
+      "jersey": 89,
+      "name": "Saleem Mahdi",
+      "pos": "WR"
+    },
+    {
+      "jersey": 71,
+      "name": "Josh Kobdish",
+      "pos": "OL"
+    },
+    {
+      "jersey": 68,
+      "name": "Rob Gatrell",
+      "pos": "OL"
+    },
+    {
+      "jersey": 62,
+      "name": "Ken Foersch",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Jessie Watson",
+      "pos": "OL"
+    },
+    {
+      "jersey": 55,
+      "name": "Mike Stovall",
+      "pos": "OL"
+    },
+    {
+      "jersey": 61,
+      "name": "Amed Bhatti",
+      "pos": "OL"
+    },
+    {
+      "jersey": 77,
+      "name": "Jeremiah Ross",
+      "pos": "OL"
+    },
+    {
+      "jersey": 63,
+      "name": "Johnny Potasi",
+      "pos": "OL"
+    },
+    {
+      "jersey": 80,
+      "name": "Scott Thompson",
+      "pos": "TE"
+    },
+    {
+      "jersey": 86,
+      "name": "Vince Branstetter",
+      "pos": "TE"
+    },
+    {
+      "jersey": 2,
+      "name": "Atnaf Harris",
+      "pos": "WR"
+    },
+    {
+      "jersey": 87,
+      "name": "Eric Mahanke",
+      "pos": "WR"
+    },
+    {
+      "jersey": 7,
+      "name": "Billy Volek",
+      "pos": "QB"
+    },
+    {
+      "jersey": 15,
+      "name": "David Carr",
+      "pos": "QB"
+    },
+    {
+      "jersey": 3,
+      "name": "Akka-Ar Moses",
+      "pos": "FB"
+    },
+    {
+      "jersey": 31,
+      "name": "Jeromy Blackwell",
+      "pos": "FB"
+    },
+    {
+      "jersey": 34,
+      "name": "Jaime Kimbrough",
+      "pos": "RB"
+    },
+    {
+      "jersey": 1,
+      "name": "Paris Gaines",
+      "pos": "RB"
+    },
+    {
+      "jersey": 95,
+      "name": "Justin Johnson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 98,
+      "name": "Alan Harper",
+      "pos": "DL"
+    },
+    {
+      "jersey": 93,
+      "name": "Brock Torresdal",
+      "pos": "DL"
+    },
+    {
+      "jersey": 67,
+      "name": "Jerry Lemon",
+      "pos": "DL"
+    },
+    {
+      "jersey": 96,
+      "name": "Frank Battle",
+      "pos": "DL"
+    },
+    {
+      "jersey": 59,
+      "name": "Jake Probst",
+      "pos": "DL"
+    },
+    {
+      "jersey": 40,
+      "name": "Bobby Brooks",
+      "pos": "LB"
+    },
+    {
+      "jersey": 9,
+      "name": "Tyrell Grayson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 51,
+      "name": "Tim Skipper",
+      "pos": "LB"
+    },
+    {
+      "jersey": 45,
+      "name": "Kevin Adams",
+      "pos": "LB"
+    },
+    {
+      "jersey": 32,
+      "name": "Rasheed Saafir",
+      "pos": "LB"
+    },
+    {
+      "jersey": 27,
+      "name": "Dante Marsh",
+      "pos": "DB"
+    },
+    {
+      "jersey": 4,
+      "name": "Tierre Sams",
+      "pos": "DB"
+    },
+    {
+      "jersey": 5,
+      "name": "Cory Hall",
+      "pos": "DB"
+    },
+    {
+      "jersey": 33,
+      "name": "Vernon Fox",
+      "pos": "DB"
+    },
+    {
+      "jersey": 36,
+      "name": "Lawrence Deck",
+      "pos": "DB"
+    },
+    {
+      "jersey": 24,
+      "name": "Payton Williams",
+      "pos": "DB"
+    },
+    {
+      "jersey": 42,
+      "name": "Carlos Mack",
+      "pos": "DB"
+    },
+    {
+      "jersey": 39,
+      "name": "Jeff Hanna",
+      "pos": "K"
+    },
+    {
+      "jersey": 35,
+      "name": "Jeff Roberts",
+      "pos": "P"
+    }
+  ]
+}

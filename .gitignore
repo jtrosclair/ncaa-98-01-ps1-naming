@@ -1,0 +1,14 @@
+# Local research, scratch files, and safety quarantines
+tmp/
+work/
+_naming_pipeline/matched/
+_naming_pipeline/matched_quarantine_*/
+
+# Out-of-scope game folders; this repository covers NCAA Football 98-2001.
+NCAA 02 (not yet extracted)/
+NCAA 03/
+NCAA 04/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db

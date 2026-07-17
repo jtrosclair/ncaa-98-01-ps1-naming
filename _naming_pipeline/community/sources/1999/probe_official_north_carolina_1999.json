@@ -1,0 +1,272 @@
+{
+  "school": "NORTH CAROLINA",
+  "season": 1999,
+  "source": "https://goheels.com/sports/football/roster/1999",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Ronald Curry",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 3,
+      "name": "Bosley Allen",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 5,
+      "name": "Daniel Davis",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 6,
+      "name": "Danny Davis",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 7,
+      "name": "J.P. Bomar",
+      "pos": "Safety"
+    },
+    {
+      "jersey": 7,
+      "name": "Rufus Brown",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 11,
+      "name": "Anthony Anderson",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 12,
+      "name": "Kory Bailey",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 13,
+      "name": "Justin Browne",
+      "pos": "Defensive Back"
+    },
+    {
+      "jersey": 14,
+      "name": "Antwon Black",
+      "pos": "Safety"
+    },
+    {
+      "jersey": 15,
+      "name": "Jonathan Dry",
+      "pos": "Safety"
+    },
+    {
+      "jersey": 16,
+      "name": "Bill Bigham",
+      "pos": "Quarterback"
+    },
+    {
+      "jersey": 19,
+      "name": "Jason Peace",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 23,
+      "name": "Richard Bohart",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 23,
+      "name": "Brian Schmitz",
+      "pos": "Punter/Kicker"
+    },
+    {
+      "jersey": 24,
+      "name": "Tyrell Godwin",
+      "pos": "Kick Returner"
+    },
+    {
+      "jersey": 25,
+      "name": "DeFonte Coleman",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 26,
+      "name": "Quinton Savage",
+      "pos": "Safety"
+    },
+    {
+      "jersey": 27,
+      "name": "Jason Horton",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 30,
+      "name": "Greg Harris",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 33,
+      "name": "Derrick DePriest",
+      "pos": "Punter"
+    },
+    {
+      "jersey": 33,
+      "name": "Travis Kelley",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 34,
+      "name": "Emeka Asika",
+      "pos": "Tailback"
+    },
+    {
+      "jersey": 36,
+      "name": "Tim Burgess",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 37,
+      "name": "Josh McGee",
+      "pos": "Place-Kicker"
+    },
+    {
+      "jersey": 38,
+      "name": "Deon Dyer",
+      "pos": "Fullback"
+    },
+    {
+      "jersey": 39,
+      "name": "Chelsey Borders",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 40,
+      "name": "Pat Fox",
+      "pos": "Fullback"
+    },
+    {
+      "jersey": 42,
+      "name": "David Bomar",
+      "pos": "Safety"
+    },
+    {
+      "jersey": 43,
+      "name": "Doug Greene",
+      "pos": "Fullback"
+    },
+    {
+      "jersey": 45,
+      "name": "Ian Alexander",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 45,
+      "name": "T.J. Sutton",
+      "pos": "Cornerback"
+    },
+    {
+      "jersey": 47,
+      "name": "Eric Davis",
+      "pos": "Defensive End"
+    },
+    {
+      "jersey": 48,
+      "name": "Shawn Woodard",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 53,
+      "name": "Palmer Blair",
+      "pos": "Deep Snapper"
+    },
+    {
+      "jersey": 56,
+      "name": "Tim Kincaid",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 57,
+      "name": "Ryan Carfley",
+      "pos": "Center"
+    },
+    {
+      "jersey": 62,
+      "name": "Jason Beamon",
+      "pos": "Deep Snapper"
+    },
+    {
+      "jersey": 62,
+      "name": "Jake Wiltshire",
+      "pos": "Deep Snapper"
+    },
+    {
+      "jersey": 64,
+      "name": "Cliff Hooper",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 65,
+      "name": "Kareem Ellis",
+      "pos": "Offensive Tackle"
+    },
+    {
+      "jersey": 65,
+      "name": "Frank Palmeri",
+      "pos": "Defensive Tackle"
+    },
+    {
+      "jersey": 75,
+      "name": "Allen Mogridge",
+      "pos": "Offensive Tackle"
+    },
+    {
+      "jersey": 76,
+      "name": "Mike Gimbol",
+      "pos": "Offensive Guard"
+    },
+    {
+      "jersey": 81,
+      "name": "Doug Brown",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 82,
+      "name": "Alge Crumpler",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 84,
+      "name": "Bryan Griffin",
+      "pos": "Tight End"
+    },
+    {
+      "jersey": 88,
+      "name": "Sam Aiken",
+      "pos": "Wide Receiver"
+    },
+    {
+      "jersey": 89,
+      "name": "Sherrod Peace",
+      "pos": "Defensive Tackle"
+    },
+    {
+      "jersey": 90,
+      "name": "Brian Norwood",
+      "pos": "Defensive Tackle"
+    },
+    {
+      "jersey": 94,
+      "name": "Donti Coats",
+      "pos": "Linebacker"
+    },
+    {
+      "jersey": 95,
+      "name": "Chris Bender",
+      "pos": "Place-Kicker"
+    },
+    {
+      "jersey": 98,
+      "name": "Teto Simpson",
+      "pos": "Defensive End"
+    }
+  ]
+}

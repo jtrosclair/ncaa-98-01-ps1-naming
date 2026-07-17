@@ -1,0 +1,11 @@
+{
+  "school": "MICHIGAN",
+  "season": 1999,
+  "gameSeason": 2000,
+  "applyMode": "supplemental-exact",
+  "source": "https://bentley.umich.edu/athdept/rosters/search.php?data=football&find=FIND&sortby=lastname%2C+firstname%2C+year&year=1999&year_option=equals",
+  "sourceType": "University of Michigan Bentley Historical Library official 1999 football roster database",
+  "players": [
+    { "jersey": 97, "name": "Shawn Lazarus", "pos": "RLB", "classYear": "So." }
+  ]
+}

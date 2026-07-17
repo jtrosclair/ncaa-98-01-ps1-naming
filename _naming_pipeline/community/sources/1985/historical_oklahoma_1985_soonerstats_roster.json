@@ -1,0 +1,11 @@
+{
+  "school": "85 OKLAHOMA",
+  "season": 1985,
+  "gameSeason": 2001,
+  "source": "https://www.soonerstats.com/football/players/roster.cfm?seasonid=1985",
+  "sourceType": "reputable-historical-stats-database",
+  "evidenceRule": "SoonerStats 1985 roster; apply only an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":18,"name":"Troy Aikman","pos":"QB"}
+  ]
+}

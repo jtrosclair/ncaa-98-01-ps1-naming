@@ -1,0 +1,15 @@
+{
+  "school": "EAST CAROLINA",
+  "season": 1997,
+  "gameSeason": 98,
+  "source": "https://digital.lib.ecu.edu/encore/ncgre000/00000059/00058742/00058742.pdf",
+  "sourceType": "official-university-digital-archive-contemporary-newspaper",
+  "applyMode": "supplemental-exact",
+  "evidenceRule": "Contemporaneous East Carolinian roster preserved by ECU Digital Collections. Apply only direct rows whose jersey and normalized position family match a game slot.",
+  "players": [
+    {"jersey":9,"name":"Dan Gonzalez","pos":"Quarterback"},
+    {"jersey":30,"name":"Dwight Henry","pos":"Cornerback"},
+    {"jersey":49,"name":"Matt Semenza","pos":"Linebacker"},
+    {"jersey":80,"name":"Larry Shannon","pos":"Split End"}
+  ]
+}

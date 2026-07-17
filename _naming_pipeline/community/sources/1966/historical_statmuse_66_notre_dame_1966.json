@@ -1,0 +1,470 @@
+{
+  "school": "'66 NOTRE DAME",
+  "season": 1966,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/notre-dame-fighting-irish-698/roster/1966",
+  "players": [
+    {
+      "classYear": "240",
+      "jersey": 77,
+      "name": "Harry Alexander",
+      "pos": "OL"
+    },
+    {
+      "classYear": "190",
+      "jersey": 90,
+      "name": "Joe Azzaro",
+      "pos": "K"
+    },
+    {
+      "classYear": "212",
+      "jersey": 36,
+      "name": "Bill Bartholomew",
+      "pos": "LB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 2,
+      "name": "Bob Belden",
+      "pos": "QB"
+    },
+    {
+      "classYear": "185",
+      "jersey": 28,
+      "name": "Bob Bleier",
+      "pos": "RB"
+    },
+    {
+      "classYear": "182",
+      "jersey": 33,
+      "name": "Mike Burgener",
+      "pos": "RB"
+    },
+    {
+      "classYear": "200",
+      "jersey": 37,
+      "name": "Leo Collins",
+      "pos": "LB"
+    },
+    {
+      "classYear": "212",
+      "jersey": 32,
+      "name": "Larry Conjar",
+      "pos": "FB"
+    },
+    {
+      "classYear": "173",
+      "jersey": 21,
+      "name": "Frank Criniti",
+      "pos": "RB"
+    },
+    {
+      "classYear": "235",
+      "jersey": 64,
+      "name": "Pete Duranko",
+      "pos": "OL"
+    },
+    {
+      "classYear": "200",
+      "jersey": 10,
+      "name": "Mike Earley",
+      "pos": "TE"
+    },
+    {
+      "classYear": "195",
+      "jersey": 47,
+      "name": "Nick Eddy",
+      "pos": "RB"
+    },
+    {
+      "classYear": "220",
+      "jersey": 53,
+      "name": "Ray Fischer",
+      "pos": "OL"
+    },
+    {
+      "classYear": "230",
+      "jersey": 68,
+      "name": "Roger Fox",
+      "pos": "OL"
+    },
+    {
+      "classYear": "185",
+      "jersey": 4,
+      "name": "Mike Franger",
+      "pos": "RB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 95,
+      "name": "Tom Furlong",
+      "pos": "TE"
+    },
+    {
+      "classYear": "185",
+      "jersey": 20,
+      "name": "Bob Gladieux",
+      "pos": "RB"
+    },
+    {
+      "classYear": "210",
+      "jersey": 80,
+      "name": "Don Gmitter",
+      "pos": "TE"
+    },
+    {
+      "classYear": "228",
+      "jersey": 54,
+      "name": "George Goeddeke",
+      "pos": "OL"
+    },
+    {
+      "classYear": "220",
+      "jersey": 57,
+      "name": "Tim Gorman",
+      "pos": "OL"
+    },
+    {
+      "classYear": "215",
+      "jersey": 52,
+      "name": "Chuck Grable",
+      "pos": "LB"
+    },
+    {
+      "classYear": "230",
+      "jersey": 39,
+      "name": "Bob Hagerty",
+      "pos": "FB"
+    },
+    {
+      "classYear": "190",
+      "jersey": 22,
+      "name": "Dave Haley",
+      "pos": "RB"
+    },
+    {
+      "classYear": "190",
+      "jersey": 5,
+      "name": "Terry Hanratty",
+      "pos": "QB"
+    },
+    {
+      "classYear": "270",
+      "jersey": 74,
+      "name": "Kevin Hardy",
+      "pos": "OL"
+    },
+    {
+      "classYear": "190",
+      "jersey": 34,
+      "name": "Dan Harshman",
+      "pos": "RB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 84,
+      "name": "Mike Heaton",
+      "pos": "TE"
+    },
+    {
+      "classYear": "190",
+      "jersey": 86,
+      "name": "Curt Heneghan",
+      "pos": "TE"
+    },
+    {
+      "classYear": "200",
+      "jersey": 44,
+      "name": "Mike Holtzapfel",
+      "pos": "FB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 51,
+      "name": "John Horney",
+      "pos": "LB"
+    },
+    {
+      "classYear": "210",
+      "jersey": 65,
+      "name": "Ron Jeziorski",
+      "pos": "OL"
+    },
+    {
+      "classYear": "205",
+      "jersey": 58,
+      "name": "Gerald Kelly",
+      "pos": "OL"
+    },
+    {
+      "classYear": "195",
+      "jersey": 30,
+      "name": "Jim Kelly",
+      "pos": "RB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 66,
+      "name": "Dennis Kiliany",
+      "pos": "LB"
+    },
+    {
+      "classYear": "225",
+      "jersey": 73,
+      "name": "Rude Konieczny",
+      "pos": "OL"
+    },
+    {
+      "classYear": "225",
+      "jersey": 75,
+      "name": "Bob Kuechenberg",
+      "pos": "OL"
+    },
+    {
+      "classYear": "228",
+      "jersey": 82,
+      "name": "George Kunz",
+      "pos": "TE"
+    },
+    {
+      "classYear": "235",
+      "jersey": 78,
+      "name": "Mike Kuzmicz",
+      "pos": "OL"
+    },
+    {
+      "classYear": "204",
+      "jersey": 17,
+      "name": "Chuck Landolfi",
+      "pos": "RB"
+    },
+    {
+      "classYear": "200",
+      "jersey": 93,
+      "name": "Chuck Lauck",
+      "pos": "TE"
+    },
+    {
+      "classYear": "220",
+      "jersey": 41,
+      "name": "John Lavin",
+      "pos": "LB"
+    },
+    {
+      "classYear": "225",
+      "jersey": 61,
+      "name": "Jim Lynch",
+      "pos": "LB"
+    },
+    {
+      "classYear": "220",
+      "jersey": 69,
+      "name": "Joe Marsico",
+      "pos": "OL"
+    },
+    {
+      "classYear": "210",
+      "jersey": 56,
+      "name": "Dave Martin",
+      "pos": "LB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 31,
+      "name": "Paul May",
+      "pos": "FB"
+    },
+    {
+      "classYear": "220",
+      "jersey": 60,
+      "name": "Mike McGill",
+      "pos": "LB"
+    },
+    {
+      "classYear": "218",
+      "jersey": 79,
+      "name": "Tom McKinley",
+      "pos": "OL"
+    },
+    {
+      "classYear": "198",
+      "jersey": 55,
+      "name": "Tim Monty",
+      "pos": "OL"
+    },
+    {
+      "classYear": "240",
+      "jersey": 72,
+      "name": "Eric Norri",
+      "pos": "OL"
+    },
+    {
+      "classYear": "173",
+      "jersey": 3,
+      "name": "Coley O'Brien",
+      "pos": "QB"
+    },
+    {
+      "classYear": "185",
+      "jersey": 40,
+      "name": "Tom O'Leary",
+      "pos": "RB"
+    },
+    {
+      "classYear": "238",
+      "jersey": 81,
+      "name": "Alan Page",
+      "pos": "TE"
+    },
+    {
+      "classYear": "235",
+      "jersey": 49,
+      "name": "Vic Paternostro",
+      "pos": "OL"
+    },
+    {
+      "classYear": "210",
+      "jersey": 50,
+      "name": "John Pergine",
+      "pos": "LB"
+    },
+    {
+      "classYear": "215",
+      "jersey": 62,
+      "name": "Steve Quinn",
+      "pos": "OL"
+    },
+    {
+      "classYear": "192",
+      "jersey": 19,
+      "name": "Tom Quinn",
+      "pos": "RB"
+    },
+    {
+      "classYear": "190",
+      "jersey": 1,
+      "name": "Kevin Rassas",
+      "pos": "RB"
+    },
+    {
+      "classYear": "245",
+      "jersey": 76,
+      "name": "Tom Regner",
+      "pos": "OL"
+    },
+    {
+      "classYear": "185",
+      "jersey": 12,
+      "name": "Tom Reynolds",
+      "pos": "LB"
+    },
+    {
+      "classYear": "220",
+      "jersey": 87,
+      "name": "Tom Rhoads",
+      "pos": "TE"
+    },
+    {
+      "classYear": "185",
+      "jersey": 11,
+      "name": "Jim Ryan",
+      "pos": "K"
+    },
+    {
+      "classYear": "205",
+      "jersey": 88,
+      "name": "Allen Sack",
+      "pos": "TE"
+    },
+    {
+      "classYear": "245",
+      "jersey": 70,
+      "name": "Fred Schnurr",
+      "pos": "OL"
+    },
+    {
+      "classYear": "178",
+      "jersey": 7,
+      "name": "Tom Schoen",
+      "pos": "RB"
+    },
+    {
+      "classYear": "235",
+      "jersey": 71,
+      "name": "Paul Seiler",
+      "pos": "OL"
+    },
+    {
+      "classYear": "205",
+      "jersey": 85,
+      "name": "Jim Seymour",
+      "pos": "TE"
+    },
+    {
+      "classYear": "210",
+      "jersey": 94,
+      "name": "Bill Skoglund",
+      "pos": "TE"
+    },
+    {
+      "classYear": "202",
+      "jersey": 18,
+      "name": "Tom Slettvet",
+      "pos": "FB"
+    },
+    {
+      "classYear": "190",
+      "jersey": 25,
+      "name": "Jim Smithberger",
+      "pos": "RB"
+    },
+    {
+      "classYear": "180",
+      "jersey": 92,
+      "name": "Paul Snow",
+      "pos": "TE"
+    },
+    {
+      "classYear": "210",
+      "jersey": 91,
+      "name": "Brian Stenger",
+      "pos": "TE"
+    },
+    {
+      "classYear": "225",
+      "jersey": 59,
+      "name": "Dick Swatland",
+      "pos": "OL"
+    },
+    {
+      "classYear": "210",
+      "jersey": 89,
+      "name": "Alan VanHuffel",
+      "pos": "LB"
+    },
+    {
+      "classYear": "205",
+      "jersey": 35,
+      "name": "Ed Vuillemin",
+      "pos": "LB"
+    },
+    {
+      "classYear": "185",
+      "jersey": 46,
+      "name": "Tim Wengierski",
+      "pos": "RB"
+    },
+    {
+      "classYear": "220",
+      "jersey": 83,
+      "name": "Bob Zubek",
+      "pos": "TE"
+    },
+    {
+      "classYear": "190",
+      "jersey": 48,
+      "name": "Dave Zurowski",
+      "pos": "RB"
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "school": "'70 STANFORD",
+  "season": 1970,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/1970-stanford-cardinal-921/roster/1970",
+  "players": [
+    {
+      "jersey": 57,
+      "name": "Douglas C. Adams",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 72,
+      "name": "William F. Alexander",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 85,
+      "name": "Don Alvarado",
+      "pos": "WR",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 29,
+      "name": "Ben Barnes",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 81,
+      "name": "Robert M. Berry",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 12,
+      "name": "Mike Boryla",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 33,
+      "name": "Jackie Brown",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 46,
+      "name": "Mark W. Brown",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 60,
+      "name": "Robert Brown",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 73,
+      "name": "Lawrence A. Butler",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 22,
+      "name": "Ned H. Chambers",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 93,
+      "name": "Roger D. Cowan",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 40,
+      "name": "Eric Cross",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 30,
+      "name": "Barr C. Curry",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 3,
+      "name": "Mike T. Ewing",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 66,
+      "name": "Lee P. Fair",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 14,
+      "name": "Jesse Freitas",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 65,
+      "name": "Jonathan Graves",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 68,
+      "name": "David J. Grossi",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 80,
+      "name": "Efton Hall",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 71,
+      "name": "Pete A. Hanson",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 56,
+      "name": "Steven C. Horowitz",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 77,
+      "name": "Larry Jones",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 79,
+      "name": "Stephen W. Jubb",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 87,
+      "name": "Ronald D. Kadziel",
+      "pos": "TE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 23,
+      "name": "James H. Kauffman",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 59,
+      "name": "Wade Killefer",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 63,
+      "name": "Younger Klippert",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 24,
+      "name": "Michael Kloos",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 89,
+      "name": "John P. Koehn",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 48,
+      "name": "Vic Lamanuzzi",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 43,
+      "name": "Richard W. Lasater",
+      "pos": "WR",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 78,
+      "name": "Peter G. Lazetich",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 69,
+      "name": "Dan R. Lightfoot",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 53,
+      "name": "Kenneth J. Margala",
+      "pos": "LB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 21,
+      "name": "Charles E. McCloud",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 51,
+      "name": "Timothy J. McClure",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 31,
+      "name": "James Merrill",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 75,
+      "name": "William J. Meyers",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 82,
+      "name": "Dennis J. Moore",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 45,
+      "name": "Miles Moore",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 10,
+      "name": "Patrick S. Moore",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 86,
+      "name": "Robert R. Moore",
+      "pos": "TE",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 25,
+      "name": "Steve Murray",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 90,
+      "name": "Pierre Perreault",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 67,
+      "name": "Dennis Peterson",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 16,
+      "name": "James W. Plunkett",
+      "pos": "QB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 42,
+      "name": "Tim Robnett",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 61,
+      "name": "Charles M. Saibel",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 91,
+      "name": "Gregory R. Sampson",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 55,
+      "name": "John P. Sande III",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 32,
+      "name": "Reginald J. Sanderson",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 52,
+      "name": "Philip G. Satre",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 74,
+      "name": "Timothy R. Schallich",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 4,
+      "name": "Jack Schultz",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 46,
+      "name": "Robert Scott",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 84,
+      "name": "William D. Scott",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 58,
+      "name": "Dennis J. Sheehan",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 38,
+      "name": "Hillary Shockley",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 92,
+      "name": "Jeff G. Siemon",
+      "pos": "LB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 50,
+      "name": "Mike Simone",
+      "pos": "LB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 64,
+      "name": "Arthur C. Smiley",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 62,
+      "name": "Terrell Smith",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 83,
+      "name": "Thomas H. Sones",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 76,
+      "name": "David L. Tipton",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 18,
+      "name": "Randel E. Vataha",
+      "pos": "WR",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 36,
+      "name": "Demea Washington",
+      "pos": "WR",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 88,
+      "name": "Darrell E. Waters",
+      "pos": "LB",
+      "classYear": "JR"
+    }
+  ]
+}

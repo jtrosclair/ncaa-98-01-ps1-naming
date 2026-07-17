@@ -1,0 +1,24 @@
+{
+  "school": "W. VIRGINIA",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://archives.nd.edu/observer/1997-11-20_v31_058.pdf",
+  "sourceType": "University of Notre Dame Archives, The Observer contemporaneous November 21, 1997 West Virginia roster table",
+  "players": [
+    {"jersey": 88, "name": "Don Quesenberry", "pos": "WR"},
+    {"jersey": 68, "name": "Rick Oleyar", "pos": "OG"},
+    {"jersey": 79, "name": "Tanner Russell", "pos": "OT"},
+    {"jersey": 94, "name": "Richard Allara", "pos": "DT"},
+    {"jersey": 98, "name": "Kevin Landolt", "pos": "DE"},
+    {"jersey": 3, "name": "Perla Bastien", "pos": "DB"},
+    {"jersey": 22, "name": "Jason Belcher", "pos": "DB"},
+    {"jersey": 34, "name": "Leroy White", "pos": "RB"},
+    {"jersey": 85, "name": "Mike Matela", "pos": "TE"},
+    {"jersey": 72, "name": "David Siljanoski", "pos": "OG"},
+    {"jersey": 64, "name": "Mike Enick", "pos": "OG"},
+    {"jersey": 62, "name": "Steve Ford", "pos": "OG"},
+    {"jersey": 95, "name": "Steve Johnson", "pos": "DE"},
+    {"jersey": 5, "name": "Dwayne Potts", "pos": "DB"}
+  ]
+}

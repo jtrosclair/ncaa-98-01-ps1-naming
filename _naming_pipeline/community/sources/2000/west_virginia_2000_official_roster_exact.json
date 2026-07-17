@@ -1,0 +1,26 @@
+{
+  "school": "WEST VIRGINIA",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://wvusports.com/sports/football/roster/2000",
+  "sourceType": "West Virginia University Athletics official 2000 roster",
+  "players": [
+    { "jersey": 17, "name": "Scott McBrien", "pos": "QB" },
+    { "jersey": 81, "name": "Sean Berton", "pos": "TE" },
+    { "jersey": 83, "name": "Brad Cusick", "pos": "TE" },
+    { "jersey": 71, "name": "Matt Wilson", "pos": "OT" },
+    { "jersey": 72, "name": "Terry Dixon", "pos": "OG" },
+    { "jersey": 64, "name": "Mike Enick", "pos": "C" },
+    { "jersey": 69, "name": "Rick Gilliam", "pos": "C" },
+    { "jersey": 60, "name": "Tim Brown", "pos": "C" },
+    { "jersey": 79, "name": "Tanner Russell", "pos": "OT" },
+    { "jersey": 75, "name": "Brad Knell", "pos": "OG" },
+    { "jersey": 97, "name": "Shane Watkins", "pos": "DT" },
+    { "jersey": 95, "name": "David Upchurch", "pos": "DT" },
+    { "jersey": 87, "name": "Antwan Lake", "pos": "DT" },
+    { "jersey": 94, "name": "William Perry", "pos": "DT" },
+    { "jersey": 9, "name": "Shawn Swindall", "pos": "DB" },
+    { "jersey": 31, "name": "Bill Martin", "pos": "DB" }
+  ]
+}

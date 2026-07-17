@@ -1,0 +1,19 @@
+{
+  "school": "TULANE",
+  "season": 1997,
+  "gameSeason": 98,
+  "applyMode": "supplemental-exact",
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1997_Football.pdf",
+  "sourceType": "Conference USA official 1997 football guide spring-signees table",
+  "players": [
+    {"jersey":33,"name":"Meldon Barnes","pos":"DB"}, {"jersey":57,"name":"Ryan Brewer","pos":"LB"},
+    {"jersey":83,"name":"Adrian Burnette","pos":"WR"}, {"jersey":71,"name":"Charles Caldwell","pos":"OL"},
+    {"jersey":23,"name":"Toney Converse","pos":"RB"}, {"jersey":84,"name":"Kerwin Cook","pos":"WR"},
+    {"jersey":57,"name":"Tony Cunningham","pos":"DL"}, {"jersey":49,"name":"David Dorsey","pos":"LB"},
+    {"jersey":94,"name":"Derrick Elzy","pos":"DE"}, {"jersey":2,"name":"Jamal Jones","pos":"DB"},
+    {"jersey":91,"name":"Glenn Lemoine","pos":"DE"}, {"jersey":52,"name":"Jon-Robert Mouton","pos":"LB"},
+    {"jersey":72,"name":"Stephen Parrish","pos":"DL"}, {"jersey":7,"name":"Patrick Ramsey","pos":"QB"},
+    {"jersey":37,"name":"Zander Robinson","pos":"WR"}, {"jersey":21,"name":"Barry Smith","pos":"RB"},
+    {"jersey":95,"name":"Mark Tyler","pos":"OT"}, {"jersey":69,"name":"Bryson Westbrook","pos":"DL"}
+  ]
+}

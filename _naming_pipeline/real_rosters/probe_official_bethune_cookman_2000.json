@@ -1,0 +1,312 @@
+{
+  "school": "BETHUNE-COOKMAN",
+  "season": 2000,
+  "source": "https://bcuathletics.com/sports/football/roster/2000",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Stephen Holley",
+      "pos": "RB"
+    },
+    {
+      "jersey": 2,
+      "name": "Antonio Stanley",
+      "pos": "WR"
+    },
+    {
+      "jersey": 3,
+      "name": "Jay Rogers",
+      "pos": "RB"
+    },
+    {
+      "jersey": 4,
+      "name": "Treran Porter",
+      "pos": "RB"
+    },
+    {
+      "jersey": 5,
+      "name": "Norman Graham",
+      "pos": "RB"
+    },
+    {
+      "jersey": 6,
+      "name": "Marquis Williams",
+      "pos": "RB"
+    },
+    {
+      "jersey": 7,
+      "name": "Allen Suber",
+      "pos": "QB"
+    },
+    {
+      "jersey": 9,
+      "name": "Pa'tell Troutman",
+      "pos": "QB"
+    },
+    {
+      "jersey": 10,
+      "name": "Taji Parrish",
+      "pos": "QB"
+    },
+    {
+      "jersey": 11,
+      "name": "Gary Woulard",
+      "pos": "QB"
+    },
+    {
+      "jersey": 14,
+      "name": "Larry Jones",
+      "pos": "WR"
+    },
+    {
+      "jersey": 16,
+      "name": "Rashean Mathis",
+      "pos": "DB"
+    },
+    {
+      "jersey": 17,
+      "name": "Deandrick Patrick",
+      "pos": "LB"
+    },
+    {
+      "jersey": 18,
+      "name": "Alex Goins",
+      "pos": "DB"
+    },
+    {
+      "jersey": 19,
+      "name": "Eric Lash",
+      "pos": "WR"
+    },
+    {
+      "jersey": 23,
+      "name": "Carlos Lawrence",
+      "pos": "DB"
+    },
+    {
+      "jersey": 25,
+      "name": "Jason McCoy",
+      "pos": "RB"
+    },
+    {
+      "jersey": 27,
+      "name": "Avery Burke",
+      "pos": "DB"
+    },
+    {
+      "jersey": 28,
+      "name": "Marcus Goggins",
+      "pos": "RB"
+    },
+    {
+      "jersey": 30,
+      "name": "W. \"Johnny\" Vickers",
+      "pos": "RB"
+    },
+    {
+      "jersey": 31,
+      "name": "Cameron Burke",
+      "pos": "DB"
+    },
+    {
+      "jersey": 32,
+      "name": "Reginald Williams",
+      "pos": "RB"
+    },
+    {
+      "jersey": 34,
+      "name": "Brian Walker",
+      "pos": "DB"
+    },
+    {
+      "jersey": 35,
+      "name": "Lonnie Estes",
+      "pos": "DB"
+    },
+    {
+      "jersey": 39,
+      "name": "Jarett Willis",
+      "pos": "LB"
+    },
+    {
+      "jersey": 41,
+      "name": "Joe Giddens",
+      "pos": "DB"
+    },
+    {
+      "jersey": 45,
+      "name": "Jovan Henry",
+      "pos": "RB"
+    },
+    {
+      "jersey": 47,
+      "name": "Willie Burt",
+      "pos": "DL"
+    },
+    {
+      "jersey": 48,
+      "name": "Jimmy Williams",
+      "pos": "LB"
+    },
+    {
+      "jersey": 49,
+      "name": "Chuck Powell",
+      "pos": "LB"
+    },
+    {
+      "jersey": 50,
+      "name": "Tephny Petite-Jeune",
+      "pos": "LB"
+    },
+    {
+      "jersey": 51,
+      "name": "Willie Doby",
+      "pos": "LB"
+    },
+    {
+      "jersey": 53,
+      "name": "Anthony Hubbard",
+      "pos": "LB"
+    },
+    {
+      "jersey": 54,
+      "name": "Quinton Pompey",
+      "pos": "OL"
+    },
+    {
+      "jersey": 56,
+      "name": "Andy Bennett",
+      "pos": "LB"
+    },
+    {
+      "jersey": 57,
+      "name": "Charles Washington",
+      "pos": "LB"
+    },
+    {
+      "jersey": 59,
+      "name": "Daron Herndon",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Hildrick Garrison",
+      "pos": "OL"
+    },
+    {
+      "jersey": 65,
+      "name": "Napoleon Joseph",
+      "pos": "OL"
+    },
+    {
+      "jersey": 66,
+      "name": "Iseah Smith",
+      "pos": "DL"
+    },
+    {
+      "jersey": 67,
+      "name": "Matt Burke",
+      "pos": "OL"
+    },
+    {
+      "jersey": 68,
+      "name": "Javari Kelly",
+      "pos": "OL"
+    },
+    {
+      "jersey": 69,
+      "name": "Lashawn Dixon",
+      "pos": "OL"
+    },
+    {
+      "jersey": 70,
+      "name": "Brandon Suber",
+      "pos": "OL"
+    },
+    {
+      "jersey": 71,
+      "name": "Jesus Sarduy",
+      "pos": "OL"
+    },
+    {
+      "jersey": 72,
+      "name": "Gabe Piniella",
+      "pos": "OL"
+    },
+    {
+      "jersey": 73,
+      "name": "Hilary Poole",
+      "pos": "DL"
+    },
+    {
+      "jersey": 75,
+      "name": "Tyrone Sapp",
+      "pos": "OL"
+    },
+    {
+      "jersey": 77,
+      "name": "Scott Smith",
+      "pos": "OL"
+    },
+    {
+      "jersey": 78,
+      "name": "Torrence Green",
+      "pos": "OL"
+    },
+    {
+      "jersey": 79,
+      "name": "Robbie Reese",
+      "pos": "OL"
+    },
+    {
+      "jersey": 82,
+      "name": "Curtis Williams",
+      "pos": "WR"
+    },
+    {
+      "jersey": 83,
+      "name": "Rahkiem Davis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 85,
+      "name": "Eric Reed",
+      "pos": "WR"
+    },
+    {
+      "jersey": 89,
+      "name": "Tarion Hubbard",
+      "pos": "WR"
+    },
+    {
+      "jersey": 90,
+      "name": "Greg Minnick",
+      "pos": "LB"
+    },
+    {
+      "jersey": 92,
+      "name": "Quintin Lewis",
+      "pos": "DL"
+    },
+    {
+      "jersey": 93,
+      "name": "Raynard Lee",
+      "pos": "DL"
+    },
+    {
+      "jersey": 95,
+      "name": "Damion Cook",
+      "pos": "DL"
+    },
+    {
+      "jersey": 98,
+      "name": "Chauncey Micthell",
+      "pos": "DL"
+    },
+    {
+      "jersey": 99,
+      "name": "Fred Flowers",
+      "pos": "DL"
+    }
+  ]
+}

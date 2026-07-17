@@ -1,0 +1,352 @@
+{
+ "school": "LOUISVILLE",
+ "season": 2000,
+ "source": "https://conferenceusa.com/news/2000/6/27/Louisville_Football_Roster.aspx",
+ "players": [
+  {
+   "jersey": 79,
+   "name": "Donovan Arp",
+   "pos": "DT"
+  },
+  {
+   "jersey": 30,
+   "name": "David Ashby",
+   "pos": "DB"
+  },
+  {
+   "jersey": 27,
+   "name": "Don Bibb",
+   "pos": "CB"
+  },
+  {
+   "jersey": 89,
+   "name": "Nat Bingham",
+   "pos": "WR"
+  },
+  {
+   "jersey": 12,
+   "name": "Lavell Boyd",
+   "pos": "WR"
+  },
+  {
+   "jersey": 9,
+   "name": "Anthony Branch",
+   "pos": "WR"
+  },
+  {
+   "jersey": 35,
+   "name": "Michael Brown",
+   "pos": "DB"
+  },
+  {
+   "jersey": 18,
+   "name": "Jeff Brunelli",
+   "pos": "DB"
+  },
+  {
+   "jersey": 41,
+   "name": "Xavier Burrell",
+   "pos": "DB"
+  },
+  {
+   "jersey": 46,
+   "name": "Zach Butler",
+   "pos": "DB"
+  },
+  {
+   "jersey": 65,
+   "name": "Anthony Byrd",
+   "pos": "OT"
+  },
+  {
+   "jersey": 84,
+   "name": "Allen Carroll",
+   "pos": "WR"
+  },
+  {
+   "jersey": 53,
+   "name": "Jeremy Collins",
+   "pos": "LB"
+  },
+  {
+   "jersey": 61,
+   "name": "Aaron Dardzinski",
+   "pos": "OG"
+  },
+  {
+   "jersey": 58,
+   "name": "Toby Dawson",
+   "pos": "DE"
+  },
+  {
+   "jersey": 19,
+   "name": "Courtney Dinkins",
+   "pos": "DB"
+  },
+  {
+   "jersey": 85,
+   "name": "Damien Dorsey",
+   "pos": "WR"
+  },
+  {
+   "jersey": 76,
+   "name": "Rob Eble",
+   "pos": "OT"
+  },
+  {
+   "jersey": 17,
+   "name": "Otis Floyd",
+   "pos": "DE"
+  },
+  {
+   "jersey": 4,
+   "name": "Brian Gaines",
+   "pos": "DB"
+  },
+  {
+   "jersey": 74,
+   "name": "Mike Gantous",
+   "pos": "DT"
+  },
+  {
+   "jersey": 50,
+   "name": "Craig Gotcher",
+   "pos": "LB"
+  },
+  {
+   "jersey": 6,
+   "name": "Ibn Green",
+   "pos": "TE"
+  },
+  {
+   "jersey": 71,
+   "name": "Mark Grivna",
+   "pos": "OL"
+  },
+  {
+   "jersey": 13,
+   "name": "Gary Gumm",
+   "pos": "QB"
+  },
+  {
+   "jersey": 90,
+   "name": "Reggie Hargrove",
+   "pos": "DE"
+  },
+  {
+   "jersey": 52,
+   "name": "Rashad Harris",
+   "pos": "LB"
+  },
+  {
+   "jersey": 20,
+   "name": "Bud Herring",
+   "pos": "LB"
+  },
+  {
+   "jersey": 23,
+   "name": "Jon Hilbert",
+   "pos": "PK"
+  },
+  {
+   "jersey": 2,
+   "name": "Rashad Holman",
+   "pos": "DB"
+  },
+  {
+   "jersey": 10,
+   "name": "Arnold Jackson",
+   "pos": "WR"
+  },
+  {
+   "jersey": 99,
+   "name": "Grant Johnson",
+   "pos": "DL"
+  },
+  {
+   "jersey": 81,
+   "name": "Jason Jones",
+   "pos": "TE"
+  },
+  {
+   "jersey": 92,
+   "name": "Michael Josiah",
+   "pos": "DE"
+  },
+  {
+   "jersey": 96,
+   "name": "Derrick Kennedy",
+   "pos": "DL"
+  },
+  {
+   "jersey": 97,
+   "name": "Kevin Kos",
+   "pos": "DT"
+  },
+  {
+   "jersey": 75,
+   "name": "Geoff McBarnette",
+   "pos": "OG"
+  },
+  {
+   "jersey": 86,
+   "name": "Brian McDonald",
+   "pos": "WR"
+  },
+  {
+   "jersey": 18,
+   "name": "Kaelin Matthews",
+   "pos": "P"
+  },
+  {
+   "jersey": 56,
+   "name": "Chip Mattingly",
+   "pos": "LB"
+  },
+  {
+   "jersey": 44,
+   "name": "Henry Miller",
+   "pos": "LB"
+  },
+  {
+   "jersey": 32,
+   "name": "Frank Moreau",
+   "pos": "RB"
+  },
+  {
+   "jersey": 77,
+   "name": "Joe O'Shaughnessy",
+   "pos": "OG"
+  },
+  {
+   "jersey": 73,
+   "name": "Jason Padget",
+   "pos": "C"
+  },
+  {
+   "jersey": 80,
+   "name": "Zek Parker",
+   "pos": "WR"
+  },
+  {
+   "jersey": 26,
+   "name": "Jeremy Porter",
+   "pos": "DB"
+  },
+  {
+   "jersey": 15,
+   "name": "Dave Ragone",
+   "pos": "QB"
+  },
+  {
+   "jersey": 7,
+   "name": "Chris Redman",
+   "pos": "QB"
+  },
+  {
+   "jersey": 82,
+   "name": "Matt Reecer",
+   "pos": "WR"
+  },
+  {
+   "jersey": 72,
+   "name": "Ariel Rodriguez",
+   "pos": "OT"
+  },
+  {
+   "jersey": 3,
+   "name": "Antonio Roundtree",
+   "pos": "DB"
+  },
+  {
+   "jersey": 24,
+   "name": "Jaguar Sanders",
+   "pos": "WR"
+  },
+  {
+   "jersey": 59,
+   "name": "Matt Sexton",
+   "pos": "DE"
+  },
+  {
+   "jersey": 8,
+   "name": "Charles Sheffield",
+   "pos": "WR"
+  },
+  {
+   "jersey": 64,
+   "name": "Antoine Sims",
+   "pos": "OL"
+  },
+  {
+   "jersey": 57,
+   "name": "Erin Smith",
+   "pos": "DE"
+  },
+  {
+   "jersey": 42,
+   "name": "Tony Stallings",
+   "pos": "DB"
+  },
+  {
+   "jersey": 28,
+   "name": "Dewayne Taylor",
+   "pos": "RB"
+  },
+  {
+   "jersey": 47,
+   "name": "Justin Thomas",
+   "pos": "DB"
+  },
+  {
+   "jersey": 95,
+   "name": "Devon Thomas",
+   "pos": "DE"
+  },
+  {
+   "jersey": 34,
+   "name": "Derek Tronzo",
+   "pos": "WR"
+  },
+  {
+   "jersey": 4,
+   "name": "Steve Veeneman",
+   "pos": "PK"
+  },
+  {
+   "jersey": 39,
+   "name": "Adriel Walker",
+   "pos": "DB"
+  },
+  {
+   "jersey": 30,
+   "name": "Robert Walker",
+   "pos": "PK"
+  },
+  {
+   "jersey": 26,
+   "name": "Corey Wallace",
+   "pos": "DB"
+  },
+  {
+   "jersey": 36,
+   "name": "Kevin Ware",
+   "pos": "DB"
+  },
+  {
+   "jersey": 11,
+   "name": "Mike Watkins",
+   "pos": "QB"
+  },
+  {
+   "jersey": 21,
+   "name": "Mike White",
+   "pos": "DB"
+  },
+  {
+   "jersey": 2,
+   "name": "Frank Zebich",
+   "pos": "PK"
+  }
+ ]
+}

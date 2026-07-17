@@ -1,0 +1,422 @@
+{
+  "school": "'69 ARKANSAS",
+  "season": 1969,
+  "gameSeason": 1999,
+  "source": "https://www.statmuse.com/cfb/team/arkansas-razorbacks-41/roster/1969",
+  "players": [
+    {
+      "jersey": 69,
+      "name": "Ronnie Bennett",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 58,
+      "name": "Steve Benoit",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 36,
+      "name": "Dennis Berner",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 31,
+      "name": "Steve Birdwell",
+      "pos": null,
+      "classYear": "SO"
+    },
+    {
+      "jersey": 26,
+      "name": "Paul Blevins",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 59,
+      "name": "Mike Boschetti",
+      "pos": "LB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 57,
+      "name": "Rodney Brand",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 25,
+      "name": "Don Brennan",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 61,
+      "name": "Dick Bumpas",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 33,
+      "name": "Bill Burnett",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 37,
+      "name": "Louis Campbell",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 10,
+      "name": "Bill Carter",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 45,
+      "name": "Russell Cody",
+      "pos": "RB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 32,
+      "name": "Richard Coleman",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 80,
+      "name": "David Cox",
+      "pos": "WR",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 46,
+      "name": "Robert Dew",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 87,
+      "name": "Tommy Dew",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 20,
+      "name": "Chuck Dicus",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 68,
+      "name": "Terry Don Phillips",
+      "pos": null,
+      "classYear": "SR"
+    },
+    {
+      "jersey": 74,
+      "name": "Jerry Dossey",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 15,
+      "name": "John Eichler",
+      "pos": "QB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 81,
+      "name": "Roy Fears",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 49,
+      "name": "Robby Field",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 29,
+      "name": "Dick Fuller",
+      "pos": "FB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 38,
+      "name": "Russ Garber",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 53,
+      "name": "Lynn Garner",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 66,
+      "name": "Mike Griffin",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 70,
+      "name": "Ronnie Hammers",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 63,
+      "name": "Roger Harnish",
+      "pos": "DL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 23,
+      "name": "Mike Hendren",
+      "pos": "RB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 22,
+      "name": "Steve Hockersmith",
+      "pos": "WR",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 21,
+      "name": "David Hogue",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 50,
+      "name": "Terry Hopkins",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 82,
+      "name": "Tommy Hopper",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 85,
+      "name": "Bruce James",
+      "pos": "DL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 35,
+      "name": "Ronnie Jones",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 78,
+      "name": "Mike Kelson",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 72,
+      "name": "Rick Kersey",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 52,
+      "name": "Robert Lewis",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 42,
+      "name": "Billy Lively",
+      "pos": "TE",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 14,
+      "name": "Dave Lundquist",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 73,
+      "name": "Tom Mabry",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 34,
+      "name": "Bruce Maxwell",
+      "pos": "FB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 19,
+      "name": "Bill McClard",
+      "pos": "K",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 71,
+      "name": "Gordon McNulty",
+      "pos": "DL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 10,
+      "name": "Bill Montgomery",
+      "pos": "QB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 18,
+      "name": "Jerry Moore",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 88,
+      "name": "Pat Morrison",
+      "pos": "TE",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 65,
+      "name": "Jim Mullins",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 16,
+      "name": "Walter Nelson",
+      "pos": "QB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 27,
+      "name": "Bobby Nichols",
+      "pos": "FB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 77,
+      "name": "Gary Parson",
+      "pos": "OL",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 64,
+      "name": "Cliff Powell",
+      "pos": "LB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 28,
+      "name": "Ronnie Price",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 48,
+      "name": "John Rees",
+      "pos": "WR",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 17,
+      "name": "Gus Rusher",
+      "pos": "DB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 44,
+      "name": "Mike Saint",
+      "pos": "RB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 47,
+      "name": "Mike Schaufele",
+      "pos": "WR",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 62,
+      "name": "DeWitt Smith",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 75,
+      "name": "Bob Stankovich",
+      "pos": "OL",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 24,
+      "name": "Terry Stewart",
+      "pos": "DB",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 43,
+      "name": "Cary Stockdell",
+      "pos": "P",
+      "classYear": "SR"
+    },
+    {
+      "jersey": 76,
+      "name": "Lendel Thomas",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 79,
+      "name": "John Turner",
+      "pos": null,
+      "classYear": "JR"
+    },
+    {
+      "jersey": 51,
+      "name": "Terry Turner",
+      "pos": "OL",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 41,
+      "name": "Steve Vestal",
+      "pos": "LB",
+      "classYear": "SO"
+    },
+    {
+      "jersey": 60,
+      "name": "Rick Vickers",
+      "pos": null,
+      "classYear": "SO"
+    },
+    {
+      "jersey": 30,
+      "name": "Steve Walters",
+      "pos": "DB",
+      "classYear": "JR"
+    },
+    {
+      "jersey": 83,
+      "name": "Tim Webster",
+      "pos": null,
+      "classYear": "JR"
+    }
+  ]
+}

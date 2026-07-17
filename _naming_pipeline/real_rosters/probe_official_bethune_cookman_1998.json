@@ -1,0 +1,377 @@
+{
+  "school": "BETHUNE-COOKMAN",
+  "season": 1998,
+  "source": "https://bcuathletics.com/sports/football/roster/1998",
+  "players": [
+    {
+      "jersey": 2,
+      "name": "Mikal Koonce",
+      "pos": "HB"
+    },
+    {
+      "jersey": 3,
+      "name": "Jay Rogers",
+      "pos": "HB"
+    },
+    {
+      "jersey": 5,
+      "name": "Ted Lee",
+      "pos": "RB"
+    },
+    {
+      "jersey": 6,
+      "name": "Nickia Black",
+      "pos": "WR"
+    },
+    {
+      "jersey": 7,
+      "name": "Shervin Fulford",
+      "pos": "DB"
+    },
+    {
+      "jersey": 8,
+      "name": "Larry Jones",
+      "pos": "QB"
+    },
+    {
+      "jersey": 9,
+      "name": "Pa'tell Troutman",
+      "pos": "QB"
+    },
+    {
+      "jersey": 10,
+      "name": "Trevor Harris",
+      "pos": "DB"
+    },
+    {
+      "jersey": 11,
+      "name": "Isaac Hall",
+      "pos": "QB"
+    },
+    {
+      "jersey": 14,
+      "name": "Delvin Hodges",
+      "pos": "QB"
+    },
+    {
+      "jersey": 15,
+      "name": "Randall Foster",
+      "pos": "QB"
+    },
+    {
+      "jersey": 16,
+      "name": "Clifton Gordon",
+      "pos": "WR"
+    },
+    {
+      "jersey": 17,
+      "name": "Taji Parrish",
+      "pos": "QB"
+    },
+    {
+      "jersey": 18,
+      "name": "Frayson Grayson",
+      "pos": "DB"
+    },
+    {
+      "jersey": 19,
+      "name": "Eric Lash",
+      "pos": "WR"
+    },
+    {
+      "jersey": 20,
+      "name": "Johnny Hart",
+      "pos": "DB"
+    },
+    {
+      "jersey": 21,
+      "name": "Antonio Stanley",
+      "pos": "WR"
+    },
+    {
+      "jersey": 22,
+      "name": "Reginald Foster",
+      "pos": "DB"
+    },
+    {
+      "jersey": 23,
+      "name": "Carlos Lawrence",
+      "pos": "DB"
+    },
+    {
+      "jersey": 24,
+      "name": "Kenneth Findley",
+      "pos": "DB"
+    },
+    {
+      "jersey": 25,
+      "name": "Jason McCoy",
+      "pos": "DB"
+    },
+    {
+      "jersey": 26,
+      "name": "Nick Rawls",
+      "pos": "DB"
+    },
+    {
+      "jersey": 27,
+      "name": "Avery Burke",
+      "pos": "DB"
+    },
+    {
+      "jersey": 28,
+      "name": "Doug Mitchem",
+      "pos": "WR"
+    },
+    {
+      "jersey": 31,
+      "name": "James Souder",
+      "pos": "LB"
+    },
+    {
+      "jersey": 32,
+      "name": "Reginald Williams",
+      "pos": "HB"
+    },
+    {
+      "jersey": 35,
+      "name": "Lonnie Estes",
+      "pos": "DB"
+    },
+    {
+      "jersey": 40,
+      "name": "Filmore Wester",
+      "pos": "FB"
+    },
+    {
+      "jersey": 41,
+      "name": "Joe Mitchell",
+      "pos": "LB"
+    },
+    {
+      "jersey": 42,
+      "name": "Hosea Simmons",
+      "pos": "DB"
+    },
+    {
+      "jersey": 43,
+      "name": "Robert Barnes",
+      "pos": "DB"
+    },
+    {
+      "jersey": 44,
+      "name": "Paul James",
+      "pos": "LB"
+    },
+    {
+      "jersey": 45,
+      "name": "Marcus Dixon",
+      "pos": "LB"
+    },
+    {
+      "jersey": 47,
+      "name": "Zach Adrian",
+      "pos": "WR"
+    },
+    {
+      "jersey": 48,
+      "name": "Jimmy Williams",
+      "pos": "LB"
+    },
+    {
+      "jersey": 50,
+      "name": "Tephany Petit-Jeune",
+      "pos": "LB"
+    },
+    {
+      "jersey": 51,
+      "name": "Chris Sibley",
+      "pos": "DL"
+    },
+    {
+      "jersey": 52,
+      "name": "Antron Wright",
+      "pos": "LB"
+    },
+    {
+      "jersey": 53,
+      "name": "Anthony Hubbard",
+      "pos": "LB"
+    },
+    {
+      "jersey": 54,
+      "name": "Dontel Wright",
+      "pos": "OL"
+    },
+    {
+      "jersey": 55,
+      "name": "Terry Doctor",
+      "pos": "LB"
+    },
+    {
+      "jersey": 56,
+      "name": "Andy Bennett",
+      "pos": "LB"
+    },
+    {
+      "jersey": 57,
+      "name": "Shemico Henfield",
+      "pos": "LB"
+    },
+    {
+      "jersey": 59,
+      "name": "Lester Williams",
+      "pos": "LB"
+    },
+    {
+      "jersey": 61,
+      "name": "Darrell Dean",
+      "pos": "DL"
+    },
+    {
+      "jersey": 62,
+      "name": "Willie Cooper",
+      "pos": "OL"
+    },
+    {
+      "jersey": 63,
+      "name": "Terrence Butler",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Shawn Banks",
+      "pos": "OL"
+    },
+    {
+      "jersey": 65,
+      "name": "Stephen Holley",
+      "pos": "LB"
+    },
+    {
+      "jersey": 66,
+      "name": "Brian Frierson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 67,
+      "name": "Matt Burke",
+      "pos": "OL"
+    },
+    {
+      "jersey": 69,
+      "name": "Jesus Sarduy",
+      "pos": "OL"
+    },
+    {
+      "jersey": 70,
+      "name": "Karel Rodriquez",
+      "pos": "OL"
+    },
+    {
+      "jersey": 71,
+      "name": "Damion Cook",
+      "pos": "DL"
+    },
+    {
+      "jersey": 72,
+      "name": "Michael Bradley",
+      "pos": "OL"
+    },
+    {
+      "jersey": 73,
+      "name": "Glen Chapman",
+      "pos": "DL"
+    },
+    {
+      "jersey": 74,
+      "name": "LaMorris Cook",
+      "pos": "DL"
+    },
+    {
+      "jersey": 76,
+      "name": "Chris Brown",
+      "pos": "OL"
+    },
+    {
+      "jersey": 78,
+      "name": "Torrence Green",
+      "pos": "OL"
+    },
+    {
+      "jersey": 79,
+      "name": "Gabriel Piniella",
+      "pos": "OL"
+    },
+    {
+      "jersey": 81,
+      "name": "James Adderley",
+      "pos": "WR"
+    },
+    {
+      "jersey": 82,
+      "name": "Curtis Williams",
+      "pos": "TE"
+    },
+    {
+      "jersey": 83,
+      "name": "Lee Charmichael",
+      "pos": "WR"
+    },
+    {
+      "jersey": 84,
+      "name": "Raynard Lee",
+      "pos": "TE"
+    },
+    {
+      "jersey": 85,
+      "name": "Doron WIllis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 86,
+      "name": "VInce Covington",
+      "pos": "WR"
+    },
+    {
+      "jersey": 87,
+      "name": "Robert Doctor",
+      "pos": "WR"
+    },
+    {
+      "jersey": 88,
+      "name": "Justin Goldsmith",
+      "pos": "TE"
+    },
+    {
+      "jersey": 89,
+      "name": "Tarion Hubbard",
+      "pos": "WR"
+    },
+    {
+      "jersey": 92,
+      "name": "Quintin Lewis",
+      "pos": "DL"
+    },
+    {
+      "jersey": 94,
+      "name": "Wilie Doby",
+      "pos": "LB"
+    },
+    {
+      "jersey": 96,
+      "name": "Rod Smith",
+      "pos": "DL"
+    },
+    {
+      "jersey": 97,
+      "name": "Adul Yates",
+      "pos": "DL"
+    },
+    {
+      "jersey": 99,
+      "name": "Fred Flowers",
+      "pos": "DL"
+    }
+  ]
+}

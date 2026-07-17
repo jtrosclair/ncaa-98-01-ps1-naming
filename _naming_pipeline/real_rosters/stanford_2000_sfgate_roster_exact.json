@@ -1,0 +1,28 @@
+{
+  "school": "STANFORD",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://www.sfgate.com/sports/article/stanford-university-roster-2741606.php",
+  "sourceType": "SFGATE contemporary 2000 Stanford football roster",
+  "players": [
+    { "jersey": 33, "name": "Casey Moore", "pos": "FB" },
+    { "jersey": 25, "name": "Emory Brock", "pos": "FB" },
+    { "jersey": 83, "name": "Matt Wright", "pos": "TE" },
+    { "jersey": 76, "name": "Paul Weinacht", "pos": "OT" },
+    { "jersey": 66, "name": "Edmond O'Neal III", "pos": "OG" },
+    { "jersey": 65, "name": "Mike Holman", "pos": "C" },
+    { "jersey": 62, "name": "Andy Clavin", "pos": "OG" },
+    { "jersey": 75, "name": "Eric Heitmann", "pos": "OG" },
+    { "jersey": 64, "name": "Damion Tinsley", "pos": "OG" },
+    { "jersey": 69, "name": "Greg Schindler", "pos": "OT" },
+    { "jersey": 68, "name": "Ben Garrison", "pos": "OT" },
+    { "jersey": 77, "name": "Willie Howard", "pos": "DT" },
+    { "jersey": 56, "name": "Craig Albrecht", "pos": "NT" },
+    { "jersey": 78, "name": "Travis Pfeifer", "pos": "DT" },
+    { "jersey": 99, "name": "Matt Leonard", "pos": "DE" },
+    { "jersey": 40, "name": "Scott Giles", "pos": "OLB" },
+    { "jersey": 50, "name": "Mike Burke", "pos": "ILB" },
+    { "jersey": 28, "name": "Stanley Wilson", "pos": "CB" }
+  ]
+}

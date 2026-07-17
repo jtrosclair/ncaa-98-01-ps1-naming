@@ -1,0 +1,12 @@
+{
+  "school": "LOUISIANA LAFAYETTE",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://latechsports.com/sports/football/stats/1999/louisiana-lafayette/boxscore/1803",
+  "sourceType": "Louisiana Tech Athletics official October 2, 1999 Louisiana-Lafayette gamebook",
+  "evidenceRule": "The official Starters tables print Louisiana-Lafayette player number, full name, and position. Defensive formation labels are normalized only when unambiguous: NG as NT and WS as defensive back. Each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":56,"name":"David Gaar","pos":"C"},{"jersey":75,"name":"Jason Boyer","pos":"LG"},{"jersey":74,"name":"Jonathon Raush","pos":"LT"},{"jersey":15,"name":"Barton Folse","pos":"QB"},{"jersey":67,"name":"Wayne Smith","pos":"RG"},{"jersey":21,"name":"Darren Brister","pos":"TB"},{"jersey":94,"name":"Ronnie Adams","pos":"TE"},{"jersey":81,"name":"James Stewart","pos":"WR"},{"jersey":84,"name":"Jeremy Joshua","pos":"WR"},
+    {"jersey":10,"name":"Charles Woods","pos":"CB"},{"jersey":37,"name":"Charles Tillman","pos":"DB"},{"jersey":49,"name":"Walter Sampson","pos":"DT"},{"jersey":11,"name":"Kyries Hebert","pos":"FS"},{"jersey":25,"name":"Victor Hart","pos":"LB"},{"jersey":55,"name":"Travis Schwartz","pos":"LB"},{"jersey":50,"name":"Matt Merry","pos":"LE"},{"jersey":63,"name":"Eugene Chambers","pos":"NT"},{"jersey":43,"name":"Matt Cieslak","pos":"SS"},{"jersey":6,"name":"Brad Franklin","pos":"DB"}
+  ]
+}

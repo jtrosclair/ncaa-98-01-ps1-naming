@@ -1,0 +1,12 @@
+{
+  "school": "COLUMBIA",
+  "season": 2000,
+  "gameSeason": 2001,
+  "source": "https://bucknellbison.com/news/2000/9/29/209020460",
+  "sourceType": "Bucknell University Athletics official September 23, 2000 Columbia vs. Bucknell gamebook",
+  "evidenceRule": "The official Game Starters table prints Columbia player's jersey number, name, and position. SE/FL are normalized as WR and defensive line labels as DL. The undefined H starter is excluded. Each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":1,"name":"Doug Peck","pos":"SE"},{"jersey":77,"name":"Pat Girardi","pos":"LT"},{"jersey":70,"name":"Matt Himelstein","pos":"LG"},{"jersey":79,"name":"Brian Gordon","pos":"C"},{"jersey":57,"name":"Kimball Payne","pos":"RG"},{"jersey":61,"name":"Joe Pine","pos":"RT"},{"jersey":42,"name":"Jason Pease","pos":"TE"},{"jersey":25,"name":"Jarel Cockburn","pos":"FL"},{"jersey":18,"name":"Jeff McCall","pos":"QB"},{"jersey":7,"name":"Johnathan Reese","pos":"TB"},
+    {"jersey":99,"name":"Steve Dance","pos":"LE"},{"jersey":92,"name":"Jerry Bailey","pos":"LT"},{"jersey":75,"name":"Matt Stary","pos":"RT"},{"jersey":90,"name":"Nate Neibauer","pos":"RE"},{"jersey":3,"name":"Kirby Mack","pos":"LB"},{"jersey":55,"name":"Matt Porter","pos":"LB"},{"jersey":96,"name":"Joe Cook","pos":"LB"},{"jersey":27,"name":"Avery Moseley","pos":"CB"},{"jersey":45,"name":"Ray Waters","pos":"SS"},{"jersey":39,"name":"Philip Murray","pos":"FS"},{"jersey":22,"name":"Justin Logan","pos":"CB"}
+  ]
+}

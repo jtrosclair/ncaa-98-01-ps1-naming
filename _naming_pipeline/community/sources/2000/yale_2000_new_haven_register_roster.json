@@ -1,0 +1,12 @@
+{
+  "school": "YALE",
+  "season": 2000,
+  "gameSeason": 2001,
+  "source": "https://www.nhregister.com/news/article/25-Elis-ready-to-suit-up-one-more-time-11704962.php",
+  "sourceType": "New Haven Register reputable contemporaneous 2000 roster report",
+  "applyMode": "supplemental-exact",
+  "evidenceRule": "The contemporaneous report prints this player's full name, jersey number, and linebacker position. This retained row is the only verified current target intersection with both an exact jersey and normalized position-family match; no other player is inferred.",
+  "players": [
+    {"jersey":22,"name":"Peter Mazza","pos":"LB"}
+  ]
+}

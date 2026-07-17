@@ -1,0 +1,572 @@
+{
+  "school": "AUBURN",
+  "season": 1997,
+  "source": "https://auburntigers.com/sports/football/roster/1997",
+  "players": [
+    {
+      "jersey": 1,
+      "name": "Demontray Carter",
+      "pos": "TAILBACK"
+    },
+    {
+      "jersey": 1,
+      "name": "Jason Long",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 2,
+      "name": "John Pass",
+      "pos": "PLACE KICKER"
+    },
+    {
+      "jersey": 2,
+      "name": "Reggie Worthy",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 3,
+      "name": "Rusty Williams",
+      "pos": "TAILBACK"
+    },
+    {
+      "jersey": 4,
+      "name": "Jason Bray",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 5,
+      "name": "Karsten Bailey",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 6,
+      "name": "Brandon Holcomb",
+      "pos": "PUNTER"
+    },
+    {
+      "jersey": 6,
+      "name": "Ryan Taylor",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 8,
+      "name": "Errick Lowe",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 9,
+      "name": "Dan Evans",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 10,
+      "name": "Rodney Crayton",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 10,
+      "name": "Jason Palmer",
+      "pos": "FULLBACK"
+    },
+    {
+      "jersey": 11,
+      "name": "Kevin Gentle",
+      "pos": "PLACE KICKER"
+    },
+    {
+      "jersey": 12,
+      "name": "Larry Casher",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 12,
+      "name": "Manoso Foston",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 13,
+      "name": "Antwoine Nolan",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 14,
+      "name": "Jerry Collett",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 14,
+      "name": "Ben Leard",
+      "pos": "QUARTERBACK"
+    },
+    {
+      "jersey": 14,
+      "name": "David McGill",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 15,
+      "name": "David Hill",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 16,
+      "name": "Dameyune Craig",
+      "pos": "QUARTERBACK"
+    },
+    {
+      "jersey": 17,
+      "name": "Markeith Cooper",
+      "pos": "TAILBACK"
+    },
+    {
+      "jersey": 18,
+      "name": "Ryan Hooker",
+      "pos": "QUARTERBACK"
+    },
+    {
+      "jersey": 19,
+      "name": "Jaret Holmes",
+      "pos": "PUNTER/PLACE KICKER"
+    },
+    {
+      "jersey": 20,
+      "name": "Herman Banks",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 21,
+      "name": "Dustin Byrd",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 22,
+      "name": "Tyreece Williams",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 23,
+      "name": "Fred Beasley",
+      "pos": "FULLBACK"
+    },
+    {
+      "jersey": 24,
+      "name": "Meiko Collier",
+      "pos": "QUARTERBACK"
+    },
+    {
+      "jersey": 25,
+      "name": "Martavius Houston",
+      "pos": "STRONG SAFETY"
+    },
+    {
+      "jersey": 26,
+      "name": "Marlon Taylor",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 27,
+      "name": "Andrew Chambers",
+      "pos": "PLACE KICKER"
+    },
+    {
+      "jersey": 27,
+      "name": "Brad Ware",
+      "pos": "FREE SAFETY"
+    },
+    {
+      "jersey": 28,
+      "name": "Sammy Mano",
+      "pos": "PLACE KICKER"
+    },
+    {
+      "jersey": 28,
+      "name": "Larry Melton",
+      "pos": "FREE SAFETY"
+    },
+    {
+      "jersey": 30,
+      "name": "Courtney Rose",
+      "pos": "STRONG SAFETY"
+    },
+    {
+      "jersey": 31,
+      "name": "Rob Pate",
+      "pos": "STRONG SAFETY"
+    },
+    {
+      "jersey": 32,
+      "name": "Adlai Trone",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 33,
+      "name": "Rob Bironas",
+      "pos": "PLACE KICKER"
+    },
+    {
+      "jersey": 33,
+      "name": "Kevin Hawie",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 33,
+      "name": "Clifton Robinson",
+      "pos": "TAILBACK"
+    },
+    {
+      "jersey": 35,
+      "name": "Jeremy Zills",
+      "pos": "PUNTER/HOLDER"
+    },
+    {
+      "jersey": 36,
+      "name": "Asa Francis",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 37,
+      "name": "Terrance Crowder",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 38,
+      "name": "Roman Nelsen",
+      "pos": "FULLBACK"
+    },
+    {
+      "jersey": 39,
+      "name": "Roderick Chambers",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 39,
+      "name": "Jonathan Sledge",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 40,
+      "name": "Cencade Pennington",
+      "pos": "TAILBACK"
+    },
+    {
+      "jersey": 41,
+      "name": "Tyrone Dillard",
+      "pos": "TIGHT END"
+    },
+    {
+      "jersey": 42,
+      "name": "Whit Smith",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 43,
+      "name": "Kevin McLeod",
+      "pos": "FULLBACK"
+    },
+    {
+      "jersey": 44,
+      "name": "Heath Evans",
+      "pos": "FULLBACK"
+    },
+    {
+      "jersey": 45,
+      "name": "Adrian Weeks",
+      "pos": "CORNERBACK"
+    },
+    {
+      "jersey": 46,
+      "name": "Cardova Hall",
+      "pos": "TAILBACK"
+    },
+    {
+      "jersey": 47,
+      "name": "Tavarreus Pounds",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 48,
+      "name": "Tellie Embery",
+      "pos": "FULLBACK"
+    },
+    {
+      "jersey": 49,
+      "name": "Steve Davis",
+      "pos": "FREE SAFETY"
+    },
+    {
+      "jersey": 50,
+      "name": "Ricky Neal",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 51,
+      "name": "James Callier",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 52,
+      "name": "Shawn Shaw",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 53,
+      "name": "Alex McRee",
+      "pos": "SNAPPER"
+    },
+    {
+      "jersey": 54,
+      "name": "Haven Fields",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 54,
+      "name": "Jonathan McWhorter",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 55,
+      "name": "Takeo Spikes",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 56,
+      "name": "Manning Sumner",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 57,
+      "name": "Karl Lavine",
+      "pos": "CENTER"
+    },
+    {
+      "jersey": 58,
+      "name": "Nathan Gardner",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 59,
+      "name": "Dave Beasley",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 60,
+      "name": "Hart McGarry",
+      "pos": "CENTER"
+    },
+    {
+      "jersey": 61,
+      "name": "Cole Cubelic",
+      "pos": "CENTER"
+    },
+    {
+      "jersey": 62,
+      "name": "Brent Turner",
+      "pos": "SNAPPER"
+    },
+    {
+      "jersey": 63,
+      "name": "Larkin Deason",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 63,
+      "name": "Josh Weldon",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 64,
+      "name": "Blake Carruthers",
+      "pos": "CENTER"
+    },
+    {
+      "jersey": 65,
+      "name": "Kendall Mack",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 67,
+      "name": "Marcus Autry",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 68,
+      "name": "Victor Riley",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 69,
+      "name": "DeMarcus Curry",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 70,
+      "name": "Mike Pucillo",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 70,
+      "name": "Anthony Van Deusen",
+      "pos": "NOSE TACKLE"
+    },
+    {
+      "jersey": 71,
+      "name": "Colin Sears",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 72,
+      "name": "Jeremy Toungett",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 72,
+      "name": "Andre Williams",
+      "pos": "NOSE TACKLE"
+    },
+    {
+      "jersey": 73,
+      "name": "Kendall Simmons",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 74,
+      "name": "Ben Elliott",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 75,
+      "name": "T.J. Meers",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 76,
+      "name": "Jeff Dunlap",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 77,
+      "name": "T.J. Dunigan",
+      "pos": "OFFENSIVE GUARD"
+    },
+    {
+      "jersey": 78,
+      "name": "Jeno James",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 79,
+      "name": "Brandon Taylor",
+      "pos": "OFFENSIVE TACKLE"
+    },
+    {
+      "jersey": 80,
+      "name": "Reid Tankersley",
+      "pos": "TIGHT END"
+    },
+    {
+      "jersey": 81,
+      "name": "Joey Miller",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 81,
+      "name": "Paul Owen",
+      "pos": "TIGHT END"
+    },
+    {
+      "jersey": 82,
+      "name": "John Cordonis",
+      "pos": "TIGHT END"
+    },
+    {
+      "jersey": 82,
+      "name": "Marcus Washington",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 83,
+      "name": "Tyrone Goodson",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 84,
+      "name": "Mark Sharpe",
+      "pos": "TIGHT END"
+    },
+    {
+      "jersey": 85,
+      "name": "Jeremy Hand",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 86,
+      "name": "Chris Kelly",
+      "pos": "LINEBACKER"
+    },
+    {
+      "jersey": 86,
+      "name": "Quinton Reese",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 87,
+      "name": "Brad Bourne",
+      "pos": "TIGHT END"
+    },
+    {
+      "jersey": 89,
+      "name": "Hicks Poor",
+      "pos": "WIDE RECEIVER"
+    },
+    {
+      "jersey": 90,
+      "name": "Ezell Powell",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 91,
+      "name": "Charles Dorsey",
+      "pos": "NOSE TACKLE"
+    },
+    {
+      "jersey": 92,
+      "name": "Bobby Daffin",
+      "pos": "OUTSIDE LINEBACKER"
+    },
+    {
+      "jersey": 93,
+      "name": "Thomas Pittman",
+      "pos": "NOSE TACKLE"
+    },
+    {
+      "jersey": 94,
+      "name": "Nate Smith",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 95,
+      "name": "Leonardo Carson",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 96,
+      "name": "Jimmy Brumbaugh",
+      "pos": "NOSE TACKLE"
+    },
+    {
+      "jersey": 97,
+      "name": "Brent Mueller",
+      "pos": "NOSE TACKLE"
+    },
+    {
+      "jersey": 98,
+      "name": "Jeremy Banks",
+      "pos": "DEFENSIVE END"
+    },
+    {
+      "jersey": 99,
+      "name": "Shannon Suttle",
+      "pos": "DEFENSIVE END"
+    }
+  ]
+}

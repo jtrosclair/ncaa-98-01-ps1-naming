@@ -1,0 +1,477 @@
+{
+  "school": "YALE",
+  "season": 2000,
+  "source": "https://yalebulldogs.com/sports/football/roster/2000",
+  "players": [
+    {
+      "jersey": 39,
+      "name": "Jalaal Abdullah",
+      "pos": "DB"
+    },
+    {
+      "jersey": 5,
+      "name": "Cuttler Adams",
+      "pos": "RB"
+    },
+    {
+      "jersey": 77,
+      "name": "Aderian Adelabu",
+      "pos": "LT"
+    },
+    {
+      "jersey": 72,
+      "name": "Bennett Anderson",
+      "pos": "OL"
+    },
+    {
+      "jersey": 1,
+      "name": "Lucius Anderson",
+      "pos": "WR"
+    },
+    {
+      "jersey": 99,
+      "name": "Cooper Austin",
+      "pos": "DL"
+    },
+    {
+      "jersey": 59,
+      "name": "Zavier Avera",
+      "pos": "OL"
+    },
+    {
+      "jersey": 81,
+      "name": "Thomas Bacon Jr.",
+      "pos": "WR"
+    },
+    {
+      "jersey": 9,
+      "name": "Brandon Banks",
+      "pos": "DB"
+    },
+    {
+      "jersey": 14,
+      "name": "Charles Barkley-Smith",
+      "pos": "DB"
+    },
+    {
+      "jersey": 34,
+      "name": "Joseph Barry",
+      "pos": "LB"
+    },
+    {
+      "jersey": 22,
+      "name": "Jackson Boone",
+      "pos": "DL"
+    },
+    {
+      "jersey": 75,
+      "name": "Elijah Brown",
+      "pos": "OL"
+    },
+    {
+      "jersey": 17,
+      "name": "Brady Carson",
+      "pos": "S"
+    },
+    {
+      "jersey": 71,
+      "name": "Kevin Cassidy",
+      "pos": "OL"
+    },
+    {
+      "jersey": 33,
+      "name": "James Cave",
+      "pos": "DL"
+    },
+    {
+      "jersey": 88,
+      "name": "Hutch Chipman",
+      "pos": "TE"
+    },
+    {
+      "jersey": 23,
+      "name": "Xavier Coleman",
+      "pos": "DE"
+    },
+    {
+      "jersey": 8,
+      "name": "Chase Collyer",
+      "pos": "WR"
+    },
+    {
+      "jersey": 52,
+      "name": "Colby Connell",
+      "pos": "LS"
+    },
+    {
+      "jersey": 20,
+      "name": "Tyler Cunningham",
+      "pos": "LB"
+    },
+    {
+      "jersey": 0,
+      "name": "Osize Daniyan",
+      "pos": "DB"
+    },
+    {
+      "jersey": 91,
+      "name": "Jamel Dew",
+      "pos": "DL"
+    },
+    {
+      "jersey": 6,
+      "name": "Hugo Djeumeni Kemeni",
+      "pos": "RB"
+    },
+    {
+      "jersey": 5,
+      "name": "Billy Eastep",
+      "pos": "DB"
+    },
+    {
+      "jersey": 95,
+      "name": "Erik Ekens",
+      "pos": "DT"
+    },
+    {
+      "jersey": 54,
+      "name": "Babawale Fadeyibi",
+      "pos": "DL"
+    },
+    {
+      "jersey": 55,
+      "name": "Joey Fortner",
+      "pos": "LS"
+    },
+    {
+      "jersey": 55,
+      "name": "Dylan Garrity",
+      "pos": "OL"
+    },
+    {
+      "jersey": 57,
+      "name": "Cooper Gentle",
+      "pos": "LB"
+    },
+    {
+      "jersey": 38,
+      "name": "Andruw Gist",
+      "pos": "DB"
+    },
+    {
+      "jersey": 8,
+      "name": "Phoenix Grant",
+      "pos": "LB"
+    },
+    {
+      "jersey": 7,
+      "name": "Charlie Hewitt",
+      "pos": "QB"
+    },
+    {
+      "jersey": 76,
+      "name": "Thomas Hoey",
+      "pos": "OL"
+    },
+    {
+      "jersey": 28,
+      "name": "Vann Hopping",
+      "pos": "RB"
+    },
+    {
+      "jersey": 78,
+      "name": "Charlie Humphreys",
+      "pos": "OL"
+    },
+    {
+      "jersey": 45,
+      "name": "Jevidi Hutton",
+      "pos": "DE"
+    },
+    {
+      "jersey": 35,
+      "name": "Malachi Igharo",
+      "pos": "DB"
+    },
+    {
+      "jersey": 21,
+      "name": "Ty Ingram-Eiser",
+      "pos": "DB"
+    },
+    {
+      "jersey": 1,
+      "name": "Zairion Jackson-Bass",
+      "pos": "DL"
+    },
+    {
+      "jersey": 93,
+      "name": "Mack Johnson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 4,
+      "name": "Reid Jones",
+      "pos": "WR"
+    },
+    {
+      "jersey": 21,
+      "name": "Brice June",
+      "pos": "WR"
+    },
+    {
+      "jersey": 4,
+      "name": "Abu Kamara",
+      "pos": "DB"
+    },
+    {
+      "jersey": 27,
+      "name": "Reese Keeney",
+      "pos": "K/P"
+    },
+    {
+      "jersey": 16,
+      "name": "Garon Kemp",
+      "pos": "WR"
+    },
+    {
+      "jersey": 29,
+      "name": "John Kemp",
+      "pos": "DB"
+    },
+    {
+      "jersey": 79,
+      "name": "Tru Kendrick",
+      "pos": "LT"
+    },
+    {
+      "jersey": 15,
+      "name": "Brayden Knight",
+      "pos": "QB"
+    },
+    {
+      "jersey": 10,
+      "name": "Alex Kraus",
+      "pos": "LB"
+    },
+    {
+      "jersey": 74,
+      "name": "Chris Layman",
+      "pos": "OL"
+    },
+    {
+      "jersey": 69,
+      "name": "Quinton Lewis",
+      "pos": "OL"
+    },
+    {
+      "jersey": 10,
+      "name": "Kyle Maltarich",
+      "pos": "WR"
+    },
+    {
+      "jersey": 41,
+      "name": "Liam Marley",
+      "pos": "DL"
+    },
+    {
+      "jersey": 26,
+      "name": "Jason Mathews",
+      "pos": "LB"
+    },
+    {
+      "jersey": 42,
+      "name": "Joe McCord",
+      "pos": "LB"
+    },
+    {
+      "jersey": 92,
+      "name": "Sam McGivern",
+      "pos": "DL"
+    },
+    {
+      "jersey": 73,
+      "name": "Grayson McGown",
+      "pos": "OT"
+    },
+    {
+      "jersey": 11,
+      "name": "Donovan McKoy",
+      "pos": "WR"
+    },
+    {
+      "jersey": 19,
+      "name": "Evan Morton",
+      "pos": "WR"
+    },
+    {
+      "jersey": 32,
+      "name": "Cameron Nelson",
+      "pos": "S"
+    },
+    {
+      "jersey": 98,
+      "name": "Jordan Ohakawa",
+      "pos": "DL"
+    },
+    {
+      "jersey": 3,
+      "name": "Chenna Onwuasoanya",
+      "pos": "DB"
+    },
+    {
+      "jersey": 44,
+      "name": "Eddie Palumbo",
+      "pos": "LB"
+    },
+    {
+      "jersey": 31,
+      "name": "Adam Pandolfi",
+      "pos": "RB"
+    },
+    {
+      "jersey": 12,
+      "name": "Steven Partin",
+      "pos": "LB"
+    },
+    {
+      "jersey": 36,
+      "name": "Noah Piper",
+      "pos": "K/P"
+    },
+    {
+      "jersey": 13,
+      "name": "Lucas Price",
+      "pos": "LB"
+    },
+    {
+      "jersey": 53,
+      "name": "John Prokapus",
+      "pos": "OL"
+    },
+    {
+      "jersey": 62,
+      "name": "Jimmy Randazzo",
+      "pos": "OL"
+    },
+    {
+      "jersey": 2,
+      "name": "Dante Reno",
+      "pos": "QB"
+    },
+    {
+      "jersey": 6,
+      "name": "Dillon Rickenbacker",
+      "pos": "DB"
+    },
+    {
+      "jersey": 87,
+      "name": "Cooke Riney",
+      "pos": "TE"
+    },
+    {
+      "jersey": 56,
+      "name": "Xavier Rivers",
+      "pos": "DL"
+    },
+    {
+      "jersey": 90,
+      "name": "Max Ruedebusch",
+      "pos": "DE"
+    },
+    {
+      "jersey": 85,
+      "name": "Colton Sanders",
+      "pos": "TE"
+    },
+    {
+      "jersey": 18,
+      "name": "Jaxton Santiago",
+      "pos": "WR"
+    },
+    {
+      "jersey": 15,
+      "name": "JP Schmidt",
+      "pos": "DB"
+    },
+    {
+      "jersey": 50,
+      "name": "Jesse Schutzman",
+      "pos": "LB"
+    },
+    {
+      "jersey": 3,
+      "name": "Callum Schweitzer",
+      "pos": "QB"
+    },
+    {
+      "jersey": 9,
+      "name": "Graham Smith",
+      "pos": "TE"
+    },
+    {
+      "jersey": 51,
+      "name": "Atticus Snow",
+      "pos": "DL"
+    },
+    {
+      "jersey": 25,
+      "name": "Clayton Sobecki",
+      "pos": "WR"
+    },
+    {
+      "jersey": 54,
+      "name": "Jackson St. Aubyn",
+      "pos": "OL"
+    },
+    {
+      "jersey": 96,
+      "name": "Jaylin Tate",
+      "pos": "DL"
+    },
+    {
+      "jersey": 17,
+      "name": "Robby Tattersall",
+      "pos": "TE"
+    },
+    {
+      "jersey": 30,
+      "name": "Major Taylor",
+      "pos": "DL"
+    },
+    {
+      "jersey": 65,
+      "name": "Cruz Trujillo",
+      "pos": "OL"
+    },
+    {
+      "jersey": 97,
+      "name": "Lota Ugokwe",
+      "pos": "DL"
+    },
+    {
+      "jersey": 24,
+      "name": "Brennan Wack",
+      "pos": "RB"
+    },
+    {
+      "jersey": 22,
+      "name": "Brady Wagner",
+      "pos": "TE"
+    },
+    {
+      "jersey": 7,
+      "name": "Brandon Webster",
+      "pos": "DB"
+    },
+    {
+      "jersey": 11,
+      "name": "Chris White",
+      "pos": "DB"
+    },
+    {
+      "jersey": 86,
+      "name": "Davis Wong",
+      "pos": "WR"
+    }
+  ]
+}

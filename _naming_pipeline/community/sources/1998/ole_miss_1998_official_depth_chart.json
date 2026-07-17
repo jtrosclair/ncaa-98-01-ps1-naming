@@ -1,0 +1,18 @@
+{
+  "school": "OLE MISS",
+  "season": 1998,
+  "gameSeason": 99,
+  "source": "https://olemisssports.com/news/1999/6/21/1998_ole_miss_football_depth_chart",
+  "sourceType": "Ole Miss Athletics official 1998 football depth chart",
+  "applyMode": "supplemental-exact",
+  "evidenceRule": "The official depth chart supplies each retained player's full name, exact jersey number, and position. Each row below was independently dry-run against the NCAA 99 target and passed exact jersey plus normalized position-family matching; no transformed jersey values or inferred positions are included.",
+  "players": [
+    {"jersey":22,"name":"Deuce McAllister","pos":"RB"},
+    {"jersey":85,"name":"Cory Peterson","pos":"FL"},
+    {"jersey":62,"name":"Jeff Nichols","pos":"RT"},
+    {"jersey":63,"name":"German Bello","pos":"LG"},
+    {"jersey":78,"name":"Augustus Carwell","pos":"RT"},
+    {"jersey":79,"name":"Terrence Metcalf","pos":"LG"},
+    {"jersey":81,"name":"Adam Bettis","pos":"TE"}
+  ]
+}

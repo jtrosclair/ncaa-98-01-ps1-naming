@@ -1,0 +1,372 @@
+{
+  "school": "UAB",
+  "season": 1999,
+  "source": "https://s3.amazonaws.com/sidearm.sites/conferenceusa.com/documents/2019/7/25/1999_Football.pdf",
+  "players": [
+    {
+      "jersey": 67,
+      "name": "Adrian Abrams",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 48,
+      "name": "Avery Actman",
+      "pos": "CB"
+    },
+    {
+      "jersey": 81,
+      "name": "Tanner Allen",
+      "pos": "DT"
+    },
+    {
+      "jersey": 32,
+      "name": "Bernard Anderson",
+      "pos": "FB"
+    },
+    {
+      "jersey": 27,
+      "name": "Jake Arians",
+      "pos": "PK"
+    },
+    {
+      "jersey": 17,
+      "name": "Johnni Arrington",
+      "pos": "TE"
+    },
+    {
+      "jersey": 10,
+      "name": "Tommi Babakitis",
+      "pos": "QB"
+    },
+    {
+      "jersey": 80,
+      "name": "Kenneth Borders",
+      "pos": "FL"
+    },
+    {
+      "jersey": 21,
+      "name": "Ro d r s Brooks",
+      "pos": "CB"
+    },
+    {
+      "jersey": 31,
+      "name": "Chris Brown",
+      "pos": "CB"
+    },
+    {
+      "jersey": 90,
+      "name": "Marlon Bush",
+      "pos": "DT"
+    },
+    {
+      "jersey": 48,
+      "name": "Jeremy Carter",
+      "pos": "FB"
+    },
+    {
+      "jersey": 7,
+      "name": "Lee Carter",
+      "pos": "P"
+    },
+    {
+      "jersey": 76,
+      "name": "Josh Case",
+      "pos": "OT"
+    },
+    {
+      "jersey": 8,
+      "name": "Derrick Cloud",
+      "pos": "DE"
+    },
+    {
+      "jersey": 25,
+      "name": "Percy Coleman",
+      "pos": "RB"
+    },
+    {
+      "jersey": 3,
+      "name": "Cory Conley",
+      "pos": "FB"
+    },
+    {
+      "jersey": 60,
+      "name": "Jeff Cowley",
+      "pos": "OT"
+    },
+    {
+      "jersey": 14,
+      "name": "Thomas Cox",
+      "pos": "QB"
+    },
+    {
+      "jersey": 86,
+      "name": "Da vid -Cra-w ford",
+      "pos": "FL"
+    },
+    {
+      "jersey": 87,
+      "name": "Undrae Crosby",
+      "pos": "TE"
+    },
+    {
+      "jersey": 63,
+      "name": "Aron Dickerson",
+      "pos": "OG"
+    },
+    {
+      "jersey": 16,
+      "name": "Daniel Dixon",
+      "pos": "QB/P"
+    },
+    {
+      "jersey": 24,
+      "name": "Jegil Dugger",
+      "pos": "RB"
+    },
+    {
+      "jersey": 4,
+      "name": "Tyson Eason",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 50,
+      "name": "Chad Ferraez",
+      "pos": "SN"
+    },
+    {
+      "jersey": 44,
+      "name": "Wes Foss",
+      "pos": "TS"
+    },
+    {
+      "jersey": 65,
+      "name": "Preston Fra y",
+      "pos": "OG"
+    },
+    {
+      "jersey": 89,
+      "name": "Eddie Freeman",
+      "pos": "OE"
+    },
+    {
+      "jersey": 70,
+      "name": "Rhett Gallego",
+      "pos": "PK"
+    },
+    {
+      "jersey": 20,
+      "name": "Maurice Gallery",
+      "pos": "FL"
+    },
+    {
+      "jersey": 78,
+      "name": "Philip Gambrell",
+      "pos": "OT"
+    },
+    {
+      "jersey": 58,
+      "name": "Jam es Godfr e y",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 41,
+      "name": "Tyrone Griffin",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 33,
+      "name": "Leroy Harris",
+      "pos": "CB"
+    },
+    {
+      "jersey": 55,
+      "name": "Brandon Herring",
+      "pos": "C"
+    },
+    {
+      "jersey": 61,
+      "name": "Benjie Hines",
+      "pos": "OG"
+    },
+    {
+      "jersey": 88,
+      "name": "Josh Holden",
+      "pos": "TE"
+    },
+    {
+      "jersey": 45,
+      "name": "Scotty Hollins",
+      "pos": "FS"
+    },
+    {
+      "jersey": 42,
+      "name": "Reggie Jenkins",
+      "pos": "RB"
+    },
+    {
+      "jersey": 82,
+      "name": "Daryl Johnson",
+      "pos": "SE"
+    },
+    {
+      "jersey": 13,
+      "name": "Matt Johnson",
+      "pos": "QB"
+    },
+    {
+      "jersey": 19,
+      "name": "Travis Johnson",
+      "pos": "SE"
+    },
+    {
+      "jersey": 12,
+      "name": "Lee Jolly",
+      "pos": "QB"
+    },
+    {
+      "jersey": 34,
+      "name": "Rodney Jones",
+      "pos": "NG"
+    },
+    {
+      "jersey": 54,
+      "name": "Scott King",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 15,
+      "name": "Andrew Kopecky",
+      "pos": "CB"
+    },
+    {
+      "jersey": 49,
+      "name": "Eric Lampley",
+      "pos": "OE"
+    },
+    {
+      "jersey": 2,
+      "name": "Oarrius Malone",
+      "pos": "SE"
+    },
+    {
+      "jersey": 96,
+      "name": "Hassan McKerthan",
+      "pos": "NG"
+    },
+    {
+      "jersey": 28,
+      "name": "Joe Meadow",
+      "pos": "FB"
+    },
+    {
+      "jersey": 71,
+      "name": "Tim Medders",
+      "pos": "OG"
+    },
+    {
+      "jersey": 26,
+      "name": "O rtavious- M- iles",
+      "pos": "FB"
+    },
+    {
+      "jersey": 40,
+      "name": "Patrick Murrah",
+      "pos": "FL"
+    },
+    {
+      "jersey": 79,
+      "name": "James Orrick",
+      "pos": "OT"
+    },
+    {
+      "jersey": 72,
+      "name": "B o Perry",
+      "pos": "OT"
+    },
+    {
+      "jersey": 10,
+      "name": "Dwight Platt",
+      "pos": "CB"
+    },
+    {
+      "jersey": 30,
+      "name": "Jeremy Pompey",
+      "pos": "CB"
+    },
+    {
+      "jersey": 81,
+      "name": "Brett Richards",
+      "pos": "C"
+    },
+    {
+      "jersey": 51,
+      "name": "Starlin Ridley",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 6,
+      "name": "Ernest Ross",
+      "pos": "FL"
+    },
+    {
+      "jersey": 11,
+      "name": "T.J. Simmons",
+      "pos": "SE"
+    },
+    {
+      "jersey": 35,
+      "name": "Adrian Singleton",
+      "pos": "TS"
+    },
+    {
+      "jersey": 43,
+      "name": "Jonathan Sledge",
+      "pos": "MLB"
+    },
+    {
+      "jersey": 36,
+      "name": "Nick Stewart",
+      "pos": "WLB"
+    },
+    {
+      "jersey": 92,
+      "name": "Ross Stewart",
+      "pos": "P"
+    },
+    {
+      "jersey": 23,
+      "name": "Darnell Stiel",
+      "pos": "SLB"
+    },
+    {
+      "jersey": 46,
+      "name": "Bryan Thomas",
+      "pos": "OE"
+    },
+    {
+      "jersey": 64,
+      "name": "Kevin Thomas",
+      "pos": "OT"
+    },
+    {
+      "jersey": 68,
+      "name": "Kirk Tuck",
+      "pos": "OG"
+    },
+    {
+      "jersey": 38,
+      "name": "James Williams",
+      "pos": "CB"
+    },
+    {
+      "jersey": 39,
+      "name": "Sentell Winston",
+      "pos": "TS"
+    },
+    {
+      "jersey": 93,
+      "name": "Jason York",
+      "pos": "NG"
+    }
+  ]
+}

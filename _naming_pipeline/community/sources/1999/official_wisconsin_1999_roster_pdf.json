@@ -1,0 +1,240 @@
+{
+  "school": "WISCONSIN",
+  "season": 1999,
+  "gameSeason": 2000,
+  "source": "https://uwbadgers.com/documents/download/2019/8/15/1999_Football_Roster_001.pdf",
+  "sourceType": "Wisconsin Athletics official 1999 numerical roster PDF",
+  "evidenceRule": "Every retained source row is visibly printed with jersey number and position in the rendered official PDF; unreadable or absent rows are omitted.",
+  "players": [
+    {
+      "jersey": 12,
+      "name": "Scott Kavanagh",
+      "pos": "QB"
+    },
+    {
+      "jersey": 5,
+      "name": "Brooks Bollinger",
+      "pos": "QB"
+    },
+    {
+      "jersey": 33,
+      "name": "Ron Dayne",
+      "pos": "RB"
+    },
+    {
+      "jersey": 39,
+      "name": "Carlos Daniels",
+      "pos": "RB"
+    },
+    {
+      "jersey": 38,
+      "name": "Matt Unertl",
+      "pos": "RB"
+    },
+    {
+      "jersey": 41,
+      "name": "Chad Kuhns",
+      "pos": "FB"
+    },
+    {
+      "jersey": 25,
+      "name": "Marcus Carpenter",
+      "pos": "FB"
+    },
+    {
+      "jersey": 88,
+      "name": "Chris Chambers",
+      "pos": "WR"
+    },
+    {
+      "jersey": 1,
+      "name": "Ahmad Merritt",
+      "pos": "WR"
+    },
+    {
+      "jersey": 21,
+      "name": "Lance Young",
+      "pos": "WR"
+    },
+    {
+      "jersey": 22,
+      "name": "Nick Davis",
+      "pos": "WR"
+    },
+    {
+      "jersey": 87,
+      "name": "Dague Retzlaff",
+      "pos": "TE"
+    },
+    {
+      "jersey": 85,
+      "name": "John Sigmund",
+      "pos": "TE"
+    },
+    {
+      "jersey": 75,
+      "name": "Chris McIntosh",
+      "pos": "OL"
+    },
+    {
+      "jersey": 56,
+      "name": "Jason Jowers",
+      "pos": "OL"
+    },
+    {
+      "jersey": 60,
+      "name": "Bill Ferrario",
+      "pos": "OL"
+    },
+    {
+      "jersey": 53,
+      "name": "Rob Roell",
+      "pos": "OL"
+    },
+    {
+      "jersey": 70,
+      "name": "Casey Rabach",
+      "pos": "OL"
+    },
+    {
+      "jersey": 65,
+      "name": "Luke Hilgemann",
+      "pos": "OL"
+    },
+    {
+      "jersey": 54,
+      "name": "Dave Costa",
+      "pos": "OL"
+    },
+    {
+      "jersey": 52,
+      "name": "Terry Stephan",
+      "pos": "OL"
+    },
+    {
+      "jersey": 71,
+      "name": "Brian Lamont",
+      "pos": "OL"
+    },
+    {
+      "jersey": 64,
+      "name": "Ben Johnson",
+      "pos": "OL"
+    },
+    {
+      "jersey": 96,
+      "name": "John Favret",
+      "pos": "Rush"
+    },
+    {
+      "jersey": 43,
+      "name": "Delante McGrew",
+      "pos": "Rush"
+    },
+    {
+      "jersey": 78,
+      "name": "Ross Kolodziej",
+      "pos": "LE"
+    },
+    {
+      "jersey": 9,
+      "name": "Sam Mueller",
+      "pos": "DE"
+    },
+    {
+      "jersey": 77,
+      "name": "Wendell Bryant",
+      "pos": "DE"
+    },
+    {
+      "jersey": 58,
+      "name": "Chris Janek",
+      "pos": "NT"
+    },
+    {
+      "jersey": 99,
+      "name": "Jake Sprague",
+      "pos": "LE"
+    },
+    {
+      "jersey": 45,
+      "name": "Dan Lisowski",
+      "pos": "OLB"
+    },
+    {
+      "jersey": 32,
+      "name": "Bryson Thompson",
+      "pos": "OLB"
+    },
+    {
+      "jersey": 44,
+      "name": "Donnell Thompson",
+      "pos": "LB"
+    },
+    {
+      "jersey": 49,
+      "name": "Nick Greisen",
+      "pos": "LB"
+    },
+    {
+      "jersey": 16,
+      "name": "Chris Ghidorzi",
+      "pos": "LB"
+    },
+    {
+      "jersey": 19,
+      "name": "Roger Knight",
+      "pos": "LB"
+    },
+    {
+      "jersey": 2,
+      "name": "Jamar Fletcher",
+      "pos": "DB"
+    },
+    {
+      "jersey": 6,
+      "name": "Joey Boese",
+      "pos": "DB"
+    },
+    {
+      "jersey": 24,
+      "name": "Roosevelt Williams",
+      "pos": "DB"
+    },
+    {
+      "jersey": 36,
+      "name": "Mike Echols",
+      "pos": "DB"
+    },
+    {
+      "jersey": 8,
+      "name": "Jason Doering",
+      "pos": "DB"
+    },
+    {
+      "jersey": 11,
+      "name": "Devery Hughes",
+      "pos": "DB"
+    },
+    {
+      "jersey": 26,
+      "name": "Bobby Myers",
+      "pos": "DB"
+    },
+    {
+      "jersey": 10,
+      "name": "Bret Burlingame",
+      "pos": "DB"
+    },
+    {
+      "jersey": 20,
+      "name": "Vitaly Pisetsky",
+      "pos": "K"
+    },
+    {
+      "jersey": 14,
+      "name": "Kevin Stemke",
+      "pos": "P"
+    }
+  ]
+}

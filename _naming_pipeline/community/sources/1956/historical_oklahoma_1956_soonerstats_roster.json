@@ -1,0 +1,11 @@
+{
+  "school": "56 OKLAHOMA",
+  "season": 1956,
+  "gameSeason": 2001,
+  "source": "https://soonerstats.com/football/players/roster.cfm?seasonid=1956&sortby=number",
+  "sourceType": "SoonerStats reputable historical Oklahoma football statistics roster",
+  "evidenceRule": "The historical statistics roster prints jersey number, full name, and position together. This retained row is the only verified current target intersection with an exact jersey and normalized position-family match; all other source entries are omitted rather than inferred.",
+  "players": [
+    {"jersey":19,"name":"Benton O'Neal","pos":"QB"}
+  ]
+}

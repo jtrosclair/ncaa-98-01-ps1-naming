@@ -1,0 +1,15 @@
+{
+  "school": "'59 MISSISSIPPI",
+  "season": 1959,
+  "gameSeason": 2000,
+  "source": "https://cdn.mississippitoday.org/wp-content/uploads/2019/03/07021806/1959-Ole-Miss-roster-1.pdf | https://mississippitoday.org/2019/03/05/bigger-stronger-faster-just-compare-metcalf-sweat-to-1959-ole-miss-titans/",
+  "sourceType": "Mississippi Today reproduction of a contemporaneous 1959 Ole Miss numerical roster",
+  "evidenceRule": "The one-page source table is headed OLE MISS ROSTER and prints JERSEY NO., PLAYERS, and POS. Only rows whose printed position has an unambiguous normalized family are retained. Historical LH/RH are normalized as halfbacks; undifferentiated End rows are intentionally excluded.",
+  "players": [
+    {"jersey":10,"name":"Bobby Franklin","pos":"QB"},{"jersey":12,"name":"Jake Gibbs","pos":"QB"},{"jersey":16,"name":"Billy Brewer","pos":"QB"},{"jersey":19,"name":"Doug Elmore","pos":"QB"},
+    {"jersey":21,"name":"Charles Taylor","pos":"LH"},{"jersey":22,"name":"George Blair","pos":"LH"},{"jersey":24,"name":"Jimmy Hall","pos":"LH"},{"jersey":25,"name":"Jimmy Champion","pos":"HB"},{"jersey":30,"name":"Charles Laird","pos":"RH"},{"jersey":31,"name":"Bobby Crespino","pos":"RH"},{"jersey":32,"name":"Cowboy Woodruff","pos":"LH"},{"jersey":33,"name":"Johnny Robinson","pos":"RH"},{"jersey":34,"name":"Frank Halbert","pos":"RH"},{"jersey":35,"name":"Art Doty","pos":"RH"},{"jersey":43,"name":"Dewey Partridge","pos":"RH"},
+    {"jersey":40,"name":"Billy Ray Adams","pos":"FB"},{"jersey":41,"name":"Charlie Flowers","pos":"FB"},{"jersey":42,"name":"James Anderson","pos":"FB"},{"jersey":45,"name":"Reggie Robertson","pos":"FB"},
+    {"jersey":50,"name":"Billy Ray Jones","pos":"C"},{"jersey":51,"name":"Fred Lentjes","pos":"C"},{"jersey":52,"name":"Allen Green","pos":"C"},{"jersey":53,"name":"Ken Kirk","pos":"C"},
+    {"jersey":60,"name":"Warner Alford","pos":"LG"},{"jersey":62,"name":"Charles Kempinska","pos":"LT"},{"jersey":63,"name":"Marvin Terrell","pos":"RG"},{"jersey":65,"name":"Shed Roberson","pos":"RG"},{"jersey":68,"name":"Wayne Lamar","pos":"LG"},{"jersey":69,"name":"Richard Price","pos":"LG"},{"jersey":71,"name":"James Roberts","pos":"LT"},{"jersey":74,"name":"Jerry Brown","pos":"RT"},{"jersey":75,"name":"Rush McKay","pos":"LT"},{"jersey":77,"name":"Robert Benton","pos":"RT"},{"jersey":78,"name":"Robert Owens","pos":"RT"},{"jersey":79,"name":"Joe Robertson","pos":"LT"}
+  ]
+}

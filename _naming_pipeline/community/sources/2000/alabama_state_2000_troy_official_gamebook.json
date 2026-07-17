@@ -1,0 +1,12 @@
+{
+  "school": "ALABAMA STATE",
+  "season": 2000,
+  "gameSeason": 2001,
+  "source": "https://static.troytrojans.com/custompages/stats/fb/2000/game3.htm",
+  "sourceType": "Troy University Athletics official September 16, 2000 Alabama State vs. Troy State gamebook",
+  "evidenceRule": "The official starters report prints Alabama State player's jersey number, full name, and position. SE/FL are normalized as WR and defensive line labels as DL. The participation-only section is excluded because it contains no positions. Each emitted name still requires an exact jersey and normalized position-family match.",
+  "players": [
+    {"jersey":4,"name":"Darnell Kennedy","pos":"QB"},{"jersey":26,"name":"Michael Sager","pos":"FB"},{"jersey":32,"name":"Larry Bias","pos":"HB"},{"jersey":6,"name":"Kevin Taylor","pos":"FL"},{"jersey":88,"name":"Lamar Benson","pos":"TE"},{"jersey":77,"name":"Phillip Lee","pos":"LT"},{"jersey":67,"name":"Marcus Autry","pos":"LG"},{"jersey":75,"name":"Lloyd Carlton","pos":"C"},{"jersey":78,"name":"Vince Gonzalez","pos":"RG"},{"jersey":71,"name":"Terrance Brumfield","pos":"RT"},{"jersey":15,"name":"Kenneth Watson","pos":"SE"},
+    {"jersey":29,"name":"Freddie Parker","pos":"LE"},{"jersey":86,"name":"Robert Malone","pos":"LT"},{"jersey":96,"name":"Antwoine Wellington","pos":"RT"},{"jersey":45,"name":"Keith Scissum","pos":"NT"},{"jersey":55,"name":"Marquay Smith","pos":"RE"},{"jersey":56,"name":"Al Walker","pos":"LB"},{"jersey":48,"name":"Chris Daniel","pos":"LB"},{"jersey":22,"name":"Shawn Dillworth","pos":"RCB"},{"jersey":19,"name":"Roderick Cade","pos":"LCB"},{"jersey":27,"name":"Izra Brown","pos":"SS"},{"jersey":7,"name":"Machion Sanders","pos":"FS"}
+  ]
+}

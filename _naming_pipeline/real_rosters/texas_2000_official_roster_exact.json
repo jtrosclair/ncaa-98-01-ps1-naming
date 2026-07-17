@@ -1,0 +1,12 @@
+{
+  "school": "TEXAS",
+  "season": 2000,
+  "gameSeason": 2001,
+  "applyMode": "supplemental-exact",
+  "source": "https://texaslonghorns.com/sports/2013/6/28/FB_2000_Roster.aspx",
+  "sourceType": "University of Texas Athletics official 2000 numerical roster",
+  "players": [
+    { "jersey": 62, "name": "Matt Anderson", "pos": "C" },
+    { "jersey": 98, "name": "Ryan Haywood", "pos": "DT" }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "school": "OHIO STATE",
+  "season": 1997,
+  "source": "https://ohiostatebuckeyes.com/documents/download/2023/5/20/1997_Roster.pdf",
+  "sourceType": "official_pdf_numerical_roster",
+  "players": [
+    {
+      "jersey": 94,
+      "name": "Rodney Bailey",
+      "pos": "DL"
+    },
+    {
+      "jersey": 41,
+      "name": "Brent Bartholomew",
+      "pos": "P"
+    },
+    {
+      "jersey": 71,
+      "name": "John Bates",
+      "pos": "OL"
+    },
+    {
+      "jersey": 95,
+      "name": "Jimmy Bell",
+      "pos": "DL"
+    },
+    {
+      "jersey": 1,
+      "name": "Gary Berry",
+      "pos": "DB"
+    },
+    {
+      "jersey": 9,
+      "name": "David Boston",
+      "pos": "WR"
+    },
+    {
+      "jersey": 92,
+      "name": "Paul Breed",
+      "pos": "DL"
+    },
+    {
+      "jersey": 73,
+      "name": "Joe Brown",
+      "pos": "DL"
+    },
+    {
+      "jersey": 18,
+      "name": "Che' Bryant",
+      "pos": "DB"
+    },
+    {
+      "jersey": 58,
+      "name": "Courtland Bullard",
+      "pos": "LB"
+    },
+    {
+      "jersey": 28,
+      "name": "Mike Burden",
+      "pos": "DB"
+    },
+    {
+      "jersey": 67,
+      "name": "Brooks Burris",
+      "pos": "OL"
+    },
+    {
+      "jersey": 98,
+      "name": "Kelly Burton",
+      "pos": "TE"
+    },
+    {
+      "jersey": 20,
+      "name": "Chad Cacchio",
+      "pos": "WR"
+    },
+    {
+      "jersey": 49,
+      "name": "Tim Cheatwood",
+      "pos": "DB"
+    },
+    {
+      "jersey": 70,
+      "name": "Mike Collins",
+      "pos": "DL"
+    },
+    {
+      "jersey": 53,
+      "name": "Sean Colosimo",
+      "pos": "LB"
+    },
+    {
+      "jersey": 39,
+      "name": "Joe Cooper",
+      "pos": "DB"
+    },
+    {
+      "jersey": 97,
+      "name": "Day",
+      "pos": "DL"
+    },
+    {
+      "jersey": 32,
+      "name": "Diggs",
+      "pos": "LB"
+    },
+    {
+      "jersey": 96,
+      "name": "Eisenhard",
+      "pos": "DL"
+    },
+    {
+      "jersey": 78,
+      "name": "Elford",
+      "pos": "OL"
+    },
+    {
+      "jersey": 75,
+      "name": "Fleming",
+      "pos": "OL"
+    },
+    {
+      "jersey": 24,
+      "name": "Fulton",
+      "pos": "FB"
+    },
+    {
+      "jersey": 82,
+      "name": "Furrey",
+      "pos": "WR"
+    },
+    {
+      "jersey": 16,
+      "name": "Garcia",
+      "pos": "QB"
+    },
+    {
+      "jersey": 68,
+      "name": "Garnett",
+      "pos": "DL"
+    },
+    {
+      "jersey": 13,
+      "name": "Gehlert",
+      "pos": "QB"
+    },
+    {
+      "jersey": 7,
+      "name": "Germaine",
+      "pos": "QB"
+    },
+    {
+      "jersey": 80,
+      "name": "Germany",
+      "pos": "WR"
+    },
+    {
+      "jersey": 64,
+      "name": "Gilbert",
+      "pos": "OL"
+    },
+    {
+      "jersey": 50,
+      "name": "Gohlstin",
+      "pos": "OL"
+    },
+    {
+      "jersey": 37,
+      "name": "Goings",
+      "pos": "FB"
+    },
+    {
+      "jersey": 42,
+      "name": "Griffin",
+      "pos": "WR"
+    },
+    {
+      "jersey": 65,
+      "name": "Gurr",
+      "pos": "OL"
+    },
+    {
+      "jersey": 93,
+      "name": "Homa",
+      "pos": "DL"
+    },
+    {
+      "jersey": 55,
+      "name": "Hopkins",
+      "pos": "OL"
+    },
+    {
+      "jersey": 87,
+      "name": "Houser",
+      "pos": "TE"
+    },
+    {
+      "jersey": 10,
+      "name": "Hoying",
+      "pos": "TE"
+    },
+    {
+      "jersey": 44,
+      "name": "Huitger",
+      "pos": "FB"
+    },
+    {
+      "jersey": 25,
+      "name": "Jackson",
+      "pos": "RB"
+    },
+    {
+      "jersey": 8,
+      "name": "Jackson",
+      "pos": "QB"
+    },
+    {
+      "jersey": 60,
+      "name": "Johnson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 98,
+      "name": "B. Johnson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 52,
+      "name": "Johnson N.",
+      "pos": "LB"
+    },
+    {
+      "jersey": 18,
+      "name": "Johnson",
+      "pos": "QB"
+    },
+    {
+      "jersey": 19,
+      "name": "Jones",
+      "pos": "WR"
+    },
+    {
+      "jersey": 45,
+      "name": "Andy Katzenmoyer",
+      "pos": "LB"
+    },
+    {
+      "jersey": 23,
+      "name": "Matt Keller",
+      "pos": "FB"
+    },
+    {
+      "jersey": 76,
+      "name": "Jefferson Kelley",
+      "pos": "OL"
+    },
+    {
+      "jersey": 17,
+      "name": "Percy King",
+      "pos": "DB"
+    },
+    {
+      "jersey": 44,
+      "name": "Chris Kirk",
+      "pos": "LB"
+    },
+    {
+      "jersey": 62,
+      "name": "Jason Kozar",
+      "pos": "OL"
+    },
+    {
+      "jersey": 48,
+      "name": "Matt LaVrar",
+      "pos": "DL"
+    },
+    {
+      "jersey": 28,
+      "name": "Leandre Liggins",
+      "pos": "DB"
+    },
+    {
+      "jersey": 59,
+      "name": "Paris Long",
+      "pos": "OL"
+    },
+    {
+      "jersey": 85,
+      "name": "John Lumpkin",
+      "pos": "TE"
+    },
+    {
+      "jersey": 69,
+      "name": "Jim Massey",
+      "pos": "OL"
+    },
+    {
+      "jersey": 20,
+      "name": "Central McClellion",
+      "pos": "DB"
+    },
+    {
+      "jersey": 15,
+      "name": "Dee Miller",
+      "pos": "WR"
+    },
+    {
+      "jersey": 3,
+      "name": "David Mitchell",
+      "pos": "DB"
+    },
+    {
+      "jersey": 12,
+      "name": "Austin Moherman",
+      "pos": "QB"
+    },
+    {
+      "jersey": 33,
+      "name": "Joe Montgomery",
+      "pos": "RB"
+    },
+    {
+      "jersey": 13,
+      "name": "Damon Moore",
+      "pos": "DB"
+    },
+    {
+      "jersey": 63,
+      "name": "Kurt Murphy",
+      "pos": "OL"
+    },
+    {
+      "jersey": 56,
+      "name": "Rob Murphy",
+      "pos": "OL"
+    },
+    {
+      "jersey": 30,
+      "name": "Jason Ott",
+      "pos": "LB"
+    },
+    {
+      "jersey": 70,
+      "name": "William Pawlikowski",
+      "pos": "OL"
+    },
+    {
+      "jersey": 29,
+      "name": "Pepe Pearson",
+      "pos": "RB"
+    },
+    {
+      "jersey": 26,
+      "name": "Sean Penny",
+      "pos": "RB"
+    },
+    {
+      "jersey": 72,
+      "name": "Marcus Perez",
+      "pos": "WR"
+    },
+    {
+      "jersey": 19,
+      "name": "Ahmed Plummer",
+      "pos": "DB"
+    },
+    {
+      "jersey": 14,
+      "name": "David Priestly",
+      "pos": "QB"
+    },
+    {
+      "jersey": 83,
+      "name": "Vanness Provitt",
+      "pos": "WR"
+    },
+    {
+      "jersey": 71,
+      "name": "Ben Pulfer",
+      "pos": "DL"
+    },
+    {
+      "jersey": 86,
+      "name": "Mike Pulsfort",
+      "pos": "K"
+    },
+    {
+      "jersey": 99,
+      "name": "Queen",
+      "pos": "DL"
+    },
+    {
+      "jersey": 4,
+      "name": "Ken-Yon Rambo",
+      "pos": "WR"
+    },
+    {
+      "jersey": 6,
+      "name": "Redrnond",
+      "pos": "WR"
+    },
+    {
+      "jersey": 35,
+      "name": "Rudzinski",
+      "pos": "LB"
+    },
+    {
+      "jersey": 21,
+      "name": "Sanders",
+      "pos": "FB"
+    },
+    {
+      "jersey": 89,
+      "name": "Sanders",
+      "pos": "TE"
+    },
+    {
+      "jersey": 95,
+      "name": "Simindinger",
+      "pos": "WR"
+    },
+    {
+      "jersey": 34,
+      "name": "Simpson",
+      "pos": "DB"
+    },
+    {
+      "jersey": 74,
+      "name": "Smith",
+      "pos": "OL"
+    },
+    {
+      "jersey": 68,
+      "name": "Spiess",
+      "pos": "OL"
+    },
+    {
+      "jersey": 17,
+      "name": "Stamp",
+      "pos": "K"
+    },
+    {
+      "jersey": 2,
+      "name": "Steele",
+      "pos": "DB"
+    },
+    {
+      "jersey": 47,
+      "name": "Stultz",
+      "pos": "K"
+    },
+    {
+      "jersey": 79,
+      "name": "Waldon",
+      "pos": "OL"
+    },
+    {
+      "jersey": 41,
+      "name": "Walker",
+      "pos": "DB"
+    },
+    {
+      "jersey": 77,
+      "name": "Walter",
+      "pos": "OL"
+    },
+    {
+      "jersey": 81,
+      "name": "Warnke",
+      "pos": "WR"
+    },
+    {
+      "jersey": 90,
+      "name": "Wayne",
+      "pos": "DL"
+    },
+    {
+      "jersey": 26,
+      "name": "Webb",
+      "pos": "DB"
+    },
+    {
+      "jersey": 27,
+      "name": "Westbrooks",
+      "pos": "FB"
+    },
+    {
+      "jersey": 5,
+      "name": "Wiley",
+      "pos": "RB"
+    },
+    {
+      "jersey": 46,
+      "name": "Willis",
+      "pos": "LB"
+    },
+    {
+      "jersey": 91,
+      "name": "Wilson",
+      "pos": "DL"
+    },
+    {
+      "jersey": 84,
+      "name": "Wisniewski",
+      "pos": "TE"
+    }
+  ]
+}

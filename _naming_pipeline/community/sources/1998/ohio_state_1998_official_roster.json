@@ -1,0 +1,31 @@
+{
+  "school": "OHIO STATE",
+  "season": 1998,
+  "gameSeason": 99,
+  "applyMode": "supplemental-exact",
+  "source": "https://ohiostatebuckeyes.com/documents/download/2023/5/20/1998_Roster-1.pdf",
+  "sourceType": "official athletics exact-season roster PDF",
+  "players": [
+    {"jersey":7,"name":"Joe Germaine","pos":"QB"}, {"jersey":5,"name":"Michael Wiley","pos":"TB"},
+    {"jersey":23,"name":"Matt Keller","pos":"FB"}, {"jersey":9,"name":"David Boston","pos":"SE"},
+    {"jersey":15,"name":"Dee Miller","pos":"FL"}, {"jersey":85,"name":"John Lumpkin","pos":"TE"},
+    {"jersey":77,"name":"Tyson Walter","pos":"OT"}, {"jersey":56,"name":"Rob Murphy","pos":"OG"},
+    {"jersey":63,"name":"Kurt Murphy","pos":"C"}, {"jersey":64,"name":"Ben Gilbert","pos":"OG"},
+    {"jersey":67,"name":"Brooks Burris","pos":"OT"}, {"jersey":94,"name":"Rodney Bailey","pos":"DE"},
+    {"jersey":48,"name":"Matt LaVrar","pos":"DE"}, {"jersey":32,"name":"Na'il Diggs","pos":"LB"},
+    {"jersey":45,"name":"Andy Katzenmoyer","pos":"LB"}, {"jersey":30,"name":"Jason Ott","pos":"LB"},
+    {"jersey":35,"name":"Jerry Rudzinski","pos":"LB"}, {"jersey":11,"name":"Antoine Winfield","pos":"CB"},
+    {"jersey":19,"name":"Ahmed Plummer","pos":"DB"}, {"jersey":1,"name":"Gary Berry","pos":"FS"},
+    {"jersey":13,"name":"Damon Moore","pos":"SS"}, {"jersey":47,"name":"Dan Stultz","pos":"PK"},
+    {"jersey":41,"name":"Brent Bartholomew","pos":"P"}, {"jersey":16,"name":"Mark Garcia","pos":"QB"},
+    {"jersey":43,"name":"Derek Combs","pos":"TB"}, {"jersey":33,"name":"Joe Montgomery","pos":"TB"},
+    {"jersey":36,"name":"Sean Penny","pos":"FB"}, {"jersey":4,"name":"Ken-Yon Rambo","pos":"FL"},
+    {"jersey":80,"name":"Reggie Germany","pos":"SE"}, {"jersey":42,"name":"Kevin Griffin","pos":"FL"},
+    {"jersey":84,"name":"Steve Wisniewski","pos":"TE"}, {"jersey":69,"name":"Jim Massey","pos":"OT"},
+    {"jersey":55,"name":"Tom Hopkins","pos":"OG"}, {"jersey":75,"name":"Henry Fleming","pos":"OT"},
+    {"jersey":96,"name":"Tony Eisenhard","pos":"DE"}, {"jersey":91,"name":"Jeff Wilson","pos":"DE"},
+    {"jersey":58,"name":"Courtland Bullard","pos":"LB"}, {"jersey":3,"name":"David Mitchell","pos":"CB"},
+    {"jersey":2,"name":"Rolland Steele","pos":"CB"}, {"jersey":17,"name":"Percy King","pos":"FS"},
+    {"jersey":20,"name":"Central McClellion","pos":"DB"}
+  ]
+}
